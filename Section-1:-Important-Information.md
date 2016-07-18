@@ -10,7 +10,7 @@
 
 - Anything else in the game involving a timer potentially being broken (training dwellers, explorer time, etc.)
 
-#1.2
+##1.2
 
 **Q:** *I haven't logged in for weeks and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
 
@@ -34,13 +34,13 @@
 
 - **[Example 9](https://en.reddit.com/r/foshelter/comments/4esazd/i_think_my_game_bugged_out/)** (Bluescope99)
 
-#1.3
+##1.3
 
 **Q:** *Are there other good sources of information for this game?*
 
 **A:** There indeed are. A good place to check is the **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter#See_also)**. If you're looking for lists of weapons, rooms, or what have you, it's probably got you covered as they keep it fairly up to date.
 
-#1.4
+##1.4
 
 **Q:** *How do I transfer my vault between Android, iOS, and Windows?*
 
@@ -54,7 +54,7 @@
 
 There are plenty of methods of moving files between devices, so look those up if you don't know any for your device.
 
-#1.5
+##1.5
 
 **Q:** *What are some good layout tips?*
 
