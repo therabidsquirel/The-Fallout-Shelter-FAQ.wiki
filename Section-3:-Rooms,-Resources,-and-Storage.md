@@ -58,7 +58,7 @@
 
 **A:** Changed in the version 1.5 update, the chance for rush failure now follows this formula:
 
-    { 40 - 1.5(average room stat + average luck) } minimum 10%, + 10(# of recent rushes, max 6)
+> { 40 - 1.5(average room stat + average luck) } minimum 10%, + 10(# of recent rushes, max 6)
 
 Because it considers only average room stat and average luck (outfits included), that means one dweller with 10 room stat and 10 luck in a 3 wide room will have a better rush chance compared to six dwellers each with 9 room stat and 9 luck (10% failure rate compared to 13%).
 
