@@ -1,4 +1,4 @@
-Last updated in version 1.6 of Fallout Shelter on July 17th, 2016.
+Last updated in version 1.6 of Fallout Shelter on July 18th, 2016.
 
 Welcome to the Fallout Shelter FAQ! There are a lot of common questions that get asked over and over, and there are also many hidden and unintuitive mechanics in the game, so I've put together a guide/FAQ. If you've come from reddit, **please check the first section before posting**. I've included incredibly common questions there. Otherwise if you have a specific question or just want to browse use the section break down to find things. If you want to link to a specific question, just mouse over the number on the page. A link symbol will appear to the left of it and if you click it it will link for you. All you need to do is copy the URL then.
 
