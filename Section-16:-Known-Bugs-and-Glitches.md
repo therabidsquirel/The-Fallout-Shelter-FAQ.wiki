@@ -2,7 +2,7 @@
 
 **Q:** *I haven't logged in for weeks and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
 
-**A:** This is what I refer to as the long exploration time glitch. See **[1.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#12)** for details.
+**A:** This is what I refer to as the long exploration time glitch. See **[1.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#12)** for details.
 
 ## 16.2
 
@@ -14,7 +14,7 @@
 
 **Q:** *Why do my objectives keep resetting?*
 
-**A:** This is a common glitch that has been in the game since day one. People have done all sorts of speculation as to the cause, but nothing conclusive has been found so far. There's no real fix either. Regularly manually backing up your vault and restoring whenever a reset occurs might help (see **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#151)**), and keeping track of the objective yourself and using an editor (see **[15.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#152)**) to mark it as complete when you would have normally gotten it works well.
+**A:** This is a common glitch that has been in the game since day one. People have done all sorts of speculation as to the cause, but nothing conclusive has been found so far. There's no real fix either. Regularly manually backing up your vault and restoring whenever a reset occurs might help (see **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**), and keeping track of the objective yourself and using an editor (see **[15.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#152)**) to mark it as complete when you would have normally gotten it works well.
 
 ## 16.4
 
@@ -50,4 +50,4 @@
 
 **Q:** *I'm on Android/iOS and the game keeps crashing, can I do anything?*
 
-**A:** I've seen a great deal of people saying disabling cloud saving fixes it, so try that. If you were relying on cloud saving as your only means of backing up your vault, I'd take a look at other means of doing so (**[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#151)**).
+**A:** I've seen a great deal of people saying disabling cloud saving fixes it, so try that. If you were relying on cloud saving as your only means of backing up your vault, I'd take a look at other means of doing so (**[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**).
