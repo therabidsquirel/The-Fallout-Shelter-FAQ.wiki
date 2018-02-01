@@ -8,7 +8,7 @@
 
 - *P:* Slows the arrows down during the crit mini-game (makes it easier to do more critical damage).
 
-- *E:* Good for health as always, check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)** for details.
+- *E:* Good for health as always, check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for details.
 
 - *C:* Currently no known effect.
 
@@ -34,11 +34,11 @@ Note as well that animations are usually unreliable. .32 pistols for example are
 
 For random quests though as you only have the one explorer, I would advise against giving them an AOE weapon (if you want them to do random quests). The other two categories are fine. Focusing fire is even more important here due to enemies sometimes being much tougher and dwellers usually needing to save stimpaks and RadAway for continued exploration.
 
-For outfits refer to SPECIAL breakdown in **[20.1](#201)**. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are likely best. An exclusive focus on agility (so an Expert Jumpsuit at +7A) is probably best for the extra DPS, though I've found a spread to work just as well (so Heavy Merc Gear at +2P, +3A, +2L). Finally, the best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/10.-The-Wasteland#103)** to this:
+For outfits refer to SPECIAL breakdown in **[20.1](#201)**. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are likely best. An exclusive focus on agility (so an Expert Jumpsuit at +7A) is probably best for the extra DPS, though I've found a spread to work just as well (so Heavy Merc Gear at +2P, +3A, +2L). Finally, the best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** to this:
 
 > Health > Damage Resistance > Damage > Return Speed
 
-Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*8.-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal to even prepared dwellers.
+Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal to even prepared dwellers.
 
 ## 20.3
 
@@ -102,7 +102,7 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
 **Q:** *What determines how hard a quest is?*
 
-**A:** Dweller level. For all random quests there are different difficulty variants that the game picks from depending on the explorer's level. Harder variants of the same random quest also provide greater rewards. For normal quests pay close attention to the required level. A required level in the single digits will be able to be done with low level dwellers and weak weapons, while a level 50 quest means whoever you're sending should definitely have good max health by having leveled with good endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)**). Same goes for level 50 explorers, if they don't have high max health it might be impossible for them to complete some of the random quests (even if they're max SPECIAL with good gear).
+**A:** Dweller level. For all random quests there are different difficulty variants that the game picks from depending on the explorer's level. Harder variants of the same random quest also provide greater rewards. For normal quests pay close attention to the required level. A required level in the single digits will be able to be done with low level dwellers and weak weapons, while a level 50 quest means whoever you're sending should definitely have good max health by having leveled with good endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Same goes for level 50 explorers, if they don't have high max health it might be impossible for them to complete some of the random quests (even if they're max SPECIAL with good gear).
 
 ## 20.11
 
@@ -150,7 +150,7 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
     - Will be larger than normal.
 
-    - The special attack involves raising its arms above it as an orange glow appears, which will causes its next attack to deal massive damage. This is the strongest attack in the game, and will one hit full health dwellers that don't have good max health because they weren't leveled with high endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)**). Definitely heal the target of the boss up just before being hit by this.
+    - The special attack involves raising its arms above it as an orange glow appears, which will causes its next attack to deal massive damage. This is the strongest attack in the game, and will one hit full health dwellers that don't have good max health because they weren't leveled with high endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Definitely heal the target of the boss up just before being hit by this.
 
 ## 20.13
 
