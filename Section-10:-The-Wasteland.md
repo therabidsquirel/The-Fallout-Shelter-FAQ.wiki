@@ -4,7 +4,7 @@
 
 **A:** There are a couple basics that are a constant:
 
-- Endurance is by far the most important, see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)** on dweller health. Having high health from having leveled with high endurance will greatly increase the survivability of an explorer. Endurance also provides radiation resistance in the wasteland (only the wasteland, not in the vault or while questing), and at 11+ endurance a dweller is immune, though even then it still might be good to give them RadAway in case they stumble upon a random quest and need it (rad immunity is only during text-based exploration).
+- Endurance is by far the most important, see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on dweller health. Having high health from having leveled with high endurance will greatly increase the survivability of an explorer. Endurance also provides radiation resistance in the wasteland (only the wasteland, not in the vault or while questing), and at 11+ endurance a dweller is immune, though even then it still might be good to give them RadAway in case they stumble upon a random quest and need it (rad immunity is only during text-based exploration).
 
 - Luck is the stat used for determining how many caps an explorer finds. The amount of caps found linearly increases with luck, so focus on it if you really want caps.
 
@@ -12,21 +12,21 @@
 
 - All SPECIAL play a role in survivability. Explorers are put against many combat events on their trip, and all SPECIAL contribute in some way to success during these events. Dweller health and weapon damage are also obviously very key to survivability. Luck is actually the most important for survivability, with agility a near second. These two have a noticeable effect even when a dweller has a strong weapon. If a dweller has a weak weapon all SPECIAL have a noticeable effect, with agility and luck still being the most prominent. So ultimately if you're concerned about survivability try to max all SPECIAL with a focus on luck and agility (and don't forget about endurance for health).
 
-It gets more complicated though when you look at junk, and the answer is actually different depending on a normal or survival vault. In late game the only thing most players are concerned about is legendary junk for crafting, so this is also the most important part. The short is that endurance, charisma, and luck (ECL) are critical for legendary junk in a normal vault (charisma is good at 10 while endurance and luck excel when as high as possible), while survivability is the only real concern in survival and as long as an explorer can make the full trip SPECIAL doesn't matter too much. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*9.-Junk-and-Crafting#96)** for more information on this.
+It gets more complicated though when you look at junk, and the answer is actually different depending on a normal or survival vault. In late game the only thing most players are concerned about is legendary junk for crafting, so this is also the most important part. The short is that endurance, charisma, and luck (ECL) are critical for legendary junk in a normal vault (charisma is good at 10 while endurance and luck excel when as high as possible), while survivability is the only real concern in survival and as long as an explorer can make the full trip SPECIAL doesn't matter too much. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on this.
 
 ## 10.2
 
 **Q:** *How do weapons and outfits affect exploration?*
 
-**A:** Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration. Weapons only matter during combat events in the wasteland, and the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*7.-Weapons-and-Outfits#76)** for weapon damage). Weapon damage is a huge determinant in how far an explorer will make it, so try to give your explorers the best you can. If you're curious about what enemies can be encountered in the wasteland see **[here](https://en.reddit.com/r/foshelter/comments/4aqo90/so_they_couldnt_kill_a_scavengers_dog_but_a_yao/d12ywku)** for a table I made (huge thanks to TunderProsum for a lot of the information). I never got around to completing it, but the information that is there should still be accurate.
+**A:** Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration. Weapons only matter during combat events in the wasteland, and the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). Weapon damage is a huge determinant in how far an explorer will make it, so try to give your explorers the best you can. If you're curious about what enemies can be encountered in the wasteland see **[here](https://en.reddit.com/r/foshelter/comments/4aqo90/so_they_couldnt_kill_a_scavengers_dog_but_a_yao/d12ywku)** for a table I made (huge thanks to TunderProsum for a lot of the information). I never got around to completing it, but the information that is there should still be accurate.
 
 ## 10.3
 
 **Q:** *What's the best weapon/outfit/pet for exploration?*
 
-**A:** For weapon, the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*7.-Weapons-and-Outfits#76)** for weapon damage).
+**A:** For weapon, the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage).
 
-For outfit, that greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity (though radiation can be otherwise dealt with by giving an explorer a couple RadAway). The biggest concern though is legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*9.-Junk-and-Crafting#96)** for information there. To summarize outfit really doesn't matter in survival so long as a dweller can survive the trip. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. If a dweller has low SPIA and maxed ECL the following is good:
+For outfit, that greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity (though radiation can be otherwise dealt with by giving an explorer a couple RadAway). The biggest concern though is legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize outfit really doesn't matter in survival so long as a dweller can survive the trip. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. If a dweller has low SPIA and maxed ECL the following is good:
 
 > Lucky Formal Wear > Detective Outfit (not craftable, can only get 1) > Heavy Wasteland Gear > Sheriff's Duster > T-60f Power Armor > Piper's Outfit ...
 
@@ -34,7 +34,7 @@ If a dweller has all max SPECIAL though, the following is good:
 
 > Tunnel Snake's Outfit > Eulogy Jones' Suit > Heavy Wasteland Gear > Tenpenny's Suit > Piper's Outfit > Abraham's Relaxedwear > Lucky Formal Wear > Lucky Nightwear ...
 
-Finally, for pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*8.-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival, and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability.
+Finally, for pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival, and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability.
 
 ## 10.4
 
@@ -46,7 +46,7 @@ Finally, for pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-She
 
 **Q:** *How many explorers can I have?*
 
-**A:** 25 is the limit, plus 5 Mr. Handy robots (see **[12.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/12.-Mr.-Handy#123)**).
+**A:** 25 is the limit, plus 5 Mr. Handy robots (see **[12.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-12:-Mr.-Handy#123)**).
 
 ## 10.6
 
@@ -58,7 +58,7 @@ Finally, for pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-She
 
 **Q:** *My explorer just equipped a worse weapon/outfit they found, why did they do that?*
 
-**A:** Their definition of what's better is different from yours. For weapons, as I say in **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*7.-Weapons-and-Outfits#76)**, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average. For outfits, they only look at total SPECIAL, and switch out if whatever they just found offers more total SPECIAL. So if you have someone with an outfit that provides +3 total and they find something with +5 total, they'll equip what they found. To avoid this, send explorers out with at least +5 total SPECIAL on their outfit. The highest total SPECIAL that can be found in the wasteland are +5 outfits, and they don't switch out if the total SPECIAL is tied. Switching out outfits can be a much larger pain than weapons, as they might switch out that +3E you gave them for health while they level up for some +5C pajamas they found, and you might not realize it right away. Even only a day out an explorer will probably find at least one rare outfit, and they definitely will if it's a 100 item trip, so be wary of what you give them.
+**A:** Their definition of what's better is different from yours. For weapons, as I say in **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)**, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average. For outfits, they only look at total SPECIAL, and switch out if whatever they just found offers more total SPECIAL. So if you have someone with an outfit that provides +3 total and they find something with +5 total, they'll equip what they found. To avoid this, send explorers out with at least +5 total SPECIAL on their outfit. The highest total SPECIAL that can be found in the wasteland are +5 outfits, and they don't switch out if the total SPECIAL is tied. Switching out outfits can be a much larger pain than weapons, as they might switch out that +3E you gave them for health while they level up for some +5C pajamas they found, and you might not realize it right away. Even only a day out an explorer will probably find at least one rare outfit, and they definitely will if it's a 100 item trip, so be wary of what you give them.
 
 ## 10.8
 
