@@ -2,7 +2,7 @@
 
 **Q:** *Where can I find a list of weapons/outfits?*
 
-**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, give **[this post](https://en.reddit.com/r/foshelter/comments/4wjj95/vdsg_weapons_and_outfits/)** of mine a look.
+**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, give **[this post](https://en.reddit.com/r/foshelter/comments/4wjj95/vdsg_weapons_and_outfits/)** of mine a look.
 
 ## 7.2
 
@@ -14,13 +14,13 @@
 
 **Q:** *What's the best outfit?*
 
-**A:** The answer to that depends on what the dweller is doing, as outfits only provide SPECIAL bonuses. For the wasteland it becomes a much more difficult question, so see **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/10.-The-Wasteland#103)** for that. Questing isn't near as complicated for best SPECIAL compared to exploration, but it still isn't straightforward (check out **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/20.-Quests#202)**). In the vault, outfits that provide more in a single SPECIAL are almost always more useful than outfits that provide less spread out over multiple SPECIAL. There's an outfit for each kind of SPECIAL that provides a bonus to just that stat, and each comes in three forms, common (+3), rare (+5), and legendary (+7). You'll likely start trying to get everyone +3 outfits depending on the room they're working in, then +5, and only much later in the game when you're able to craft legendaries with ease will you really work towards those +7 outfits. See **[2.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*2.-SPECIAL#21)** for a quick breakdown of SPECIAL.
+**A:** The answer to that depends on what the dweller is doing, as outfits only provide SPECIAL bonuses. For the wasteland it becomes a much more difficult question, so see **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** for that. Questing isn't near as complicated for best SPECIAL compared to exploration, but it still isn't straightforward (check out **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)**). In the vault, outfits that provide more in a single SPECIAL are almost always more useful than outfits that provide less spread out over multiple SPECIAL. There's an outfit for each kind of SPECIAL that provides a bonus to just that stat, and each comes in three forms, common (+3), rare (+5), and legendary (+7). You'll likely start trying to get everyone +3 outfits depending on the room they're working in, then +5, and only much later in the game when you're able to craft legendaries with ease will you really work towards those +7 outfits. See **[2.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#21)** for a quick breakdown of SPECIAL.
 
 ## 7.4
 
 **Q:** *How do weapons and outfits affect wasteland exploration?*
 
-**A:** See **[10.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/10.-The-Wasteland#102)**.
+**A:** See **[10.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#102)**.
 
 ## 7.5
 
