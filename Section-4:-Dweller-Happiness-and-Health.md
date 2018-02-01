@@ -32,7 +32,7 @@
 
 **A:** There a number of things that can cause this. An important thing to note is that any present source of decreasing happiness trumps all sources of increasing happiness. In other words if you do two room rushes, where one is a failure and the other is a success, regardless of which occurs first the decrease in happiness takes priority. Here's the full list of sources:
 
-- Being in the same room as a dead dweller is a huge hit to happiness. Either revive the dweller or remove them. If dwellers are complaining about a dead body when clearly none are present, that's a known glitch (see **[16.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/16.-Known-Bugs-and-Glitches#162)**).
+- Being in the same room as a dead dweller is a huge hit to happiness. Either revive the dweller or remove them. If dwellers are complaining about a dead body when clearly none are present, that's a known glitch (see **[16.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#162)**).
 
 - Being heavily injured or irradiated will decrease happiness. Be sure to have enough food and water to avoid either of those things happening, and also be sure to heal dwellers after an attack if they get very injured.
 
