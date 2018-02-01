@@ -10,7 +10,7 @@
 
 - Anything else in the game involving a timer potentially being broken (training dwellers, explorer time, etc.)
 
-If you've done this already and are looking for a way to fix it, check out **[15.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#154)**.
+If you've done this already and are looking for a way to fix it, check out **[15.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#154)**.
 
 Note though that you have to open a vault while a negative amount of time has passed for it to break; if you move time forward then backward without opening a vault it won't know what happened.
 
@@ -18,7 +18,7 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **Q:** *I haven't logged in for weeks and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
 
-**A:** As I said in **[1.1](#11)** the game generates everything when you load it up based on the current and last played times, and this includes wasteland encounters and loot drops. The game does not handle absences more than 24 days properly though. If you've been away for 24+ days, then it generates encounters and loot drops only from around the current time and not from when they started exploring. This can result in tonnes of legendary (junk and recipes) and rare loot drops. They may have also been killed by the encounters generated out that far, so you may have to revive them. If you don't want to wait however many days, weeks, or more it will take them to return, check out **[15.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#153)** on how to return them quickly.
+**A:** As I said in **[1.1](#11)** the game generates everything when you load it up based on the current and last played times, and this includes wasteland encounters and loot drops. The game does not handle absences more than 24 days properly though. If you've been away for 24+ days, then it generates encounters and loot drops only from around the current time and not from when they started exploring. This can result in tonnes of legendary (junk and recipes) and rare loot drops. They may have also been killed by the encounters generated out that far, so you may have to revive them. If you don't want to wait however many days, weeks, or more it will take them to return, check out **[15.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#153)** on how to return them quickly.
 
 - **[Example 1](https://en.reddit.com/r/foshelter/comments/3y2bkc/not_a_bug_nope_not_at_all_finally_able_to_play/)** (Murdock07)
 
@@ -48,7 +48,7 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **Q:** *How do I transfer my vault between platforms?*
 
-**A:** The format of the saves is the same between platforms, so all you have to do is transfer the save file itself. There are plenty of methods of moving files between devices, so look those up if you don't know any for your device. The Vault#.sav.bkp files are backup files for the vault. I would strongly recommend manually creating backups though, info on that in **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#151)**. Here's where the saves are located:
+**A:** The format of the saves is the same between platforms, so all you have to do is transfer the save file itself. There are plenty of methods of moving files between devices, so look those up if you don't know any for your device. The Vault#.sav.bkp files are backup files for the vault. I would strongly recommend manually creating backups though, info on that in **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**. Here's where the saves are located:
 
 - *Android:* Android/data/com.bethsoft.falloutshelter/files/Vault#.sav
 
@@ -82,9 +82,9 @@ Once you're in that directory you should see three files. Two will have a size o
 
 - Plan ahead for your elevators, and try to keep them tidy. On each floor you can fit two 3 wide rooms, one 2 wide room, and two elevators. Making two elevator shafts going from top to bottom in your vault works very well then, as it makes building and reorganizing your vault considerably easier. Having elevators willy nilly all over the place makes for difficult vault planning. On that note though plan where you want your elevator shafts. If later say you want to move an elevator shaft from the middle right to the far right of your vault, you'll have to destroy the original elevator shaft as well as all of the rooms on the far right. This can obviously be both expensive and a pain with moving dwellers around.
 
-- Remember that most rooms are most efficient as 3 wide. This includes power rooms (they used to be more efficient 2 wide, that was fixed) and storage rooms. The only rooms it doesn't include are medbays and science labs. For production both are most efficient as 2 wide, and for stimpak and RadAway storage width doesn't matter. Regardless of room size or level, each medbay/science lab cell provides storage for 10 stimpaks/RadAway. For this reason medbays and science labs are very good rooms to use as your 2 wides in your vault, while everything else is good for 3 wide. Barbershops and the overseer's office have to be 2 wide, so those of course work as well. Rooms you don't use too much could work well as 2 wides as well to save 3 wides for more important rooms. A lot of people use radio rooms just for objective grinding for example, so they make okay 2 wides as you're not using them that much. Regardless, try to avoid 1 wide rooms unless you have good reason. 1 wide rooms of any type are very inefficient. An exception to this is with objective grinding, in which having a single 1 wide, level 1 room makes rush spamming very effective (more in bullet 4 of **[11.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/11.-Objectives#112)**).
+- Remember that most rooms are most efficient as 3 wide. This includes power rooms (they used to be more efficient 2 wide, that was fixed) and storage rooms. The only rooms it doesn't include are medbays and science labs. For production both are most efficient as 2 wide, and for stimpak and RadAway storage width doesn't matter. Regardless of room size or level, each medbay/science lab cell provides storage for 10 stimpaks/RadAway. For this reason medbays and science labs are very good rooms to use as your 2 wides in your vault, while everything else is good for 3 wide. Barbershops and the overseer's office have to be 2 wide, so those of course work as well. Rooms you don't use too much could work well as 2 wides as well to save 3 wides for more important rooms. A lot of people use radio rooms just for objective grinding for example, so they make okay 2 wides as you're not using them that much. Regardless, try to avoid 1 wide rooms unless you have good reason. 1 wide rooms of any type are very inefficient. An exception to this is with objective grinding, in which having a single 1 wide, level 1 room makes rush spamming very effective (more in bullet 4 of **[11.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-11:-Objectives#112)**).
 
-- If you really don't like mole rats, you might want to mole rat proof your vault. **[6.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*6.-Incidents#64)** covers how that works if you're interested. 1.6 added radscorpions that are definitely more annoying than mole rats, but no layout will prevent them from attacking (though some layouts will let you respond better of course).
+- If you really don't like mole rats, you might want to mole rat proof your vault. **[6.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#64)** covers how that works if you're interested. 1.6 added radscorpions that are definitely more annoying than mole rats, but no layout will prevent them from attacking (though some layouts will let you respond better of course).
 
 - ShardisWolfe took the time to write out a **[very detailed and good comment](https://www.reddit.com/r/foshelter/comments/4kyne1/vault_defence/d3ivwhu)** on vault design, so feel free to give it a look as well.
 
@@ -94,13 +94,13 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 **Q:** *Why are my dwellers dying really quickly during quests, exploration, or in the vault?*
 
-**A:** This is a very common problem that comes from misunderstanding how health works in the game. It's a hidden mechanic that has barely any explanation (the only one being a brief loading screen tip), and so a lot of people end up screwing themselves over on it without even realizing. Check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)**, it explains everything including what you can do to have dwellers with high health.
+**A:** This is a very common problem that comes from misunderstanding how health works in the game. It's a hidden mechanic that has barely any explanation (the only one being a brief loading screen tip), and so a lot of people end up screwing themselves over on it without even realizing. Check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**, it explains everything including what you can do to have dwellers with high health.
 
 ## 1.7
 
 **Q:** *I haven't played in a while, what's been added and what have I missed?*
 
-**A:** A good summary would be the changelogs. First is **[1.1 to 1.5](https://community.bethesda.net/thread/2828)**, then **[1.6](https://community.bethesda.net/thread/57749)**, **[1.7](https://community.bethesda.net/thread/76815)**, and **[1.8](https://community.bethesda.net/thread/87197)**. They cover all of the major changes and additions.
+**A:** A good summary would be the changelogs. As of editing, **[this post](https://bethesda.net/community/topic/154/fallout-shelter-updates/5)** has the patch notes for almost every update in the game, from 1.1 to 1.12. Only 1.13 is missing, but all it really did was add a few quests.
 
 ## 1.8
 
@@ -118,7 +118,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 - If none of that works you can check out robot9706's **[save editor](http://robot9706.github.io/FSSE/)**, it's very reliable and has some features for fixing corrupted saves.
 
-- If there's *still* no luck, then you can always use a JSON converter and editor (**[15.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/15.-Save-Files-and-Editing#152)**) to dig around in your save to try to fix it. That or you can use one or a save editor to make a new vault and rebuild it to what you remember your vault was.
+- If there's *still* no luck, then you can always use a JSON converter and editor (**[15.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#152)**) to dig around in your save to try to fix it. That or you can use one or a save editor to make a new vault and rebuild it to what you remember your vault was.
 
 ## 1.9
 
