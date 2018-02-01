@@ -2,7 +2,7 @@
 
 **Q:** *What's been done before?*
 
-**A:** Check **[1.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#12)** for a list of screenshots all about the long exploration time glitch, otherwise here's a list of screenshots that have been done:
+**A:** Check **[1.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#12)** for a list of screenshots all about the long exploration time glitch, otherwise here's a list of screenshots that have been done:
 
 - **[(+)](http://i.imgur.com/rytO3x9.jpg)** Stupidly high rush failure rate.
 
