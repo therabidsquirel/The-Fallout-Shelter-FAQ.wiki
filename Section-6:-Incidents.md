@@ -2,7 +2,7 @@
 
 **Q:** *How does combat work in the vault?*
 
-**A:** There are only two things that affect your dweller's performance, and that's their health and weapon damage. Pets can also affect combat if it's a relevant effect (+X damage, +X% damage resistance, etc.). Weapon damage is what you see, and health is explained in **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)**. SPECIALs do not affect combat, and outfits do not act as armor in any shape or form.
+**A:** There are only two things that affect your dweller's performance, and that's their health and weapon damage. Pets can also affect combat if it's a relevant effect (+X damage, +X% damage resistance, etc.). Weapon damage is what you see, and health is explained in **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**. SPECIALs do not affect combat, and outfits do not act as armor in any shape or form.
 
 ## 6.2
 
@@ -32,7 +32,7 @@ Radscorpions are the exception to this though. They appear randomly like the oth
 
 **Q:** *My vault just got wiped by (insert incident here), what the hell?*
 
-**A:** Refer to **[6.2](#62)** on incident strength. In the case of internal incidents you probably had level three rooms with low health, low weapon damage dwellers in them, or in the case of external incidents you probably had similar dwellers in your top rooms and a high average dweller level. For internal incidents, avoid leveling up rooms until the dwellers in them have better weapons and more health. For external incidents, deathclaws are really the only problem, and they only appear at 61 population or higher. A very common tactic is to sit just at 60 population and make the dwellers in the top of your vault tough (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*4.-Dweller-Happiness-and-Health#41)** on health), that way they can handle the beating deathclaws dish out.
+**A:** Refer to **[6.2](#62)** on incident strength. In the case of internal incidents you probably had level three rooms with low health, low weapon damage dwellers in them, or in the case of external incidents you probably had similar dwellers in your top rooms and a high average dweller level. For internal incidents, avoid leveling up rooms until the dwellers in them have better weapons and more health. For external incidents, deathclaws are really the only problem, and they only appear at 61 population or higher. A very common tactic is to sit just at 60 population and make the dwellers in the top of your vault tough (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on health), that way they can handle the beating deathclaws dish out.
 
 ## 6.6
 
