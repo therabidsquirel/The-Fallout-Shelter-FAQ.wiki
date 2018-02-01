@@ -12,7 +12,7 @@ The game's method of doing so is cloud saving (not available on Bethesda Launche
 
 - *Bethesda Launcher:* It's easy enough to just manually copy files, copy the vault saves to wherever you want.
 
-For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)** for where the game files are located.
+For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for where the game files are located.
 
 ## 15.2
 
@@ -26,9 +26,9 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Bethesda Launcher:* rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** is a good and reliable option. It doesn't quite have all of the features of the Android editor, but it still has a lot. It also has a JSON decrypt/encrypt if you want to manually edit things yourself. robot9706 also has a **[Windows save editor](http://robot9706.github.io/FSSE/)** that covers a lot.
 
-- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)**) and use the Bethesda Launcher method.
+- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
-- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)** for how to go about file location and transfer.
+- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
 
 ## 15.3
 
@@ -42,9 +42,9 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Bethesda Launcher:* Same as iOS. You can use the JSON decrypt/encrypt of rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** to manually edit explorer time values.
 
-- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)**) and use the Bethesda Launcher method.
+- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
-- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)** for how to go about file location and transfer.
+- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
 
 ## 15.4
 
@@ -58,9 +58,9 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
 
-- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)**) and use the Bethesda Launcher method.
+- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
-- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*1.-Important-Information#14)** for how to go about file location and transfer.
+- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
 
 ## 15.5
 
