@@ -32,7 +32,7 @@ Henrietta is currently the only non-craftable weapon, and is only obtainable by 
 
 **Q:** *How do I get recipes?*
 
-**A:** They can occasionally be dropped by raiders as the loot drop instead of a weapon or outfit, and they can occasionally be found as loot during quests, but you'll find most of your recipes in the wasteland. Note that recipes do not count towards the 100 item explorer carry limit (see **[10.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/10.-The-Wasteland#106)**).
+**A:** They can occasionally be dropped by raiders as the loot drop instead of a weapon or outfit, and they can occasionally be found as loot during quests, but you'll find most of your recipes in the wasteland. Note that recipes do not count towards the 100 item explorer carry limit (see **[10.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#106)**).
 
 ## 9.4
 
@@ -92,7 +92,7 @@ Wasteland Junk pets add their percent chance of getting a second piece of junk i
 
 **Q:** *I want to fill out the weapons and outfits tabs in the VDSG, what can't I craft?*
 
-**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/*7.-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in the game, only one of which isn't craftable. That weapon is Henrietta, and comes with Old Longfellow in lunchboxes. There are currently 138 outfits in the game, 119 of which can be crafted. Of the missing 19:
+**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in the game, only one of which isn't craftable. That weapon is Henrietta, and comes with Old Longfellow in lunchboxes. There are currently 138 outfits in the game, 119 of which can be crafted. Of the missing 19:
 
 - 6 are lunchbox only commons with 4 SPECIAL each.
 
@@ -162,7 +162,7 @@ Old Longfellow's weapon (Henrietta) and outfit (Tattered Longcoat) are a special
 
 **Q:** *If I wanted to craft one of everything, how much junk would I need?*
 
-**A:** thetoastmonster made two great posts for exactly this. They are correct as of version 1.12.
+**A:** thetoastmonster made two great posts for exactly this. They are correct as of version 1.13.
 
 - **[Weapons](https://en.reddit.com/r/foshelter/comments/4xnvpr/if_you_wanted_to_craft_one_of_every_weapon_youd/)**
 
