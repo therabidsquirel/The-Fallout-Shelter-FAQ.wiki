@@ -54,7 +54,7 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time dependencies button for this.
 
-- *iOS:* You'd have to manually edit time values using a JSON converter/editor (see **[15.2](#152)**). I don't know the specifics of what you'd have to edit though.
+- *iOS:* You'd have to manually edit time values using a JSON converter/editor (see **[15.2](#152)**). I don't know the specifics of what you'd have to edit though. Alternatively you might be able to get the vault from your device and transfer it to a computer, use an editor there (like the Bethesda Launcher method), then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for the best I've got on accessing files on an iOS device.
 
 - *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
 
