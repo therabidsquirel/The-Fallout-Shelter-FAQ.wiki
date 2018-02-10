@@ -54,7 +54,7 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time dependencies button for this.
 
-- *iOS:* You'd have to manually edit time values using a JSON converter/editor. I don't know the specifics of what you'd have to edit though.
+- *iOS:* You'd have to manually edit time values using a JSON converter/editor (see **[15.2](#152)**). I don't know the specifics of what you'd have to edit though.
 
 - *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
 
