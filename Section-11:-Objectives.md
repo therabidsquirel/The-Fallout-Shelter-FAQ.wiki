@@ -2,7 +2,7 @@
 
 **Q:** *I got an objective completion pet, what do they do?*
 
-**A:** The only current effects are x2 and x3, and they don't stack (see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). When you equip one to a dweller, **any** objective that dweller contributes to will have their contribution multiplied by the pet's modifier. Collect water? Put the pet in a water room to double or triple how much collecting from that room counts. Survive deathclaw attacks without casualties? Have the pet on a dweller in the room where the attack ends. Stop incidents? Have the pet in the same room the incident is stopped in. Craft weapons? Have the pet in the crafting room when you collect the crafted weapon. The possibilities are endless, and this is probably the most useful pet in the game for this reason.
+**A:** They're insanely useful for completing objectives faster, see **[8.8](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#88)** for how they work.
 
 ## 11.2
 
