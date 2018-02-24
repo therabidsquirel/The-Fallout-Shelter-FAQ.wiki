@@ -65,3 +65,9 @@ In addition to the above, there are also some breeds with a Rare version but no 
 - Per room you can only have pets equipped to half the room's dweller capacity. A single room can only have one pet, a double two, and a triple three (compared to two, four, and six dwellers respectively). The one and only exception is the vault door, which can have both two dwellers and two pets in it.
 
 - There is a hard pet equip limit of 100. Across all explorers, questers, and dwellers in the vault you are only allowed to have a maximum of 100 equipped. You can have as many as you want in storage as long as you have the storage space, but only 100 equipped. Here's a **[picture](http://i.imgur.com/WucQtNU.png)** (DanEngler) of the notification you get when you reach that limit.
+
+## 8.8
+
+**Q:** *I got an objective completion pet, what do they do?*
+
+**A:** The only current effects are x2 and x3, and they don't stack (see **[8.4](#84)**). When you equip one to a dweller, **any** objective that dweller contributes to will have their contribution multiplied by the pet's modifier. Collect water? Put the pet in a water room to double or triple how much collecting from that room counts. Survive deathclaw attacks without casualties? Have the pet on a dweller in the room where the attack ends. Stop incidents? Have the pet in the same room the incident is stopped in. Craft weapons? Have the pet in the crafting room when you collect the crafted weapon. The possibilities are endless, and this is probably the most useful pet in the game for this reason.
