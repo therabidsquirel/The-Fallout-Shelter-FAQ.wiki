@@ -2,17 +2,19 @@
 
 **Q:** *How can I protect my vault from corruption, if I have to reinstall the game, or move to a new device?*
 
-**A:** The following is for the Android, iOS, and Bethesda Launcher versions of the game, the Windows 10, Xbox One, and Steam versions of the game should have no issues with cloud saving and syncing between devices.
-
-The game's method of doing so is cloud saving (not available on Bethesda Launcher though). Simply check the box next to your vault in the vault list, and you will enable it. If you've reinstalled the game or are playing on a new device, check the box in the empty slot where your vault was, and a loading bar should come up as it downloads your vault from the cloud. That being said, I would **strongly** recommend manually backing up your vault every once in a while as well. People have had problems recovering their vaults from the cloud before, and if your game corrupts it's easy for the corrupt version to get saved to the cloud (and if you're not using the cloud or can't and it corrupts then you're screwed if you don't have a backup).
+**A:** The game's method of doing so is cloud saving (not available on Bethesda Launcher version, available everywhere else I believe). Simply check the box next to your vault in the vault list, and you will enable it. If you've reinstalled the game or are playing on a new device, check the box in the empty slot where your vault was, and a loading bar should come up as it downloads your vault from the cloud. That being said, I would **strongly** recommend manually backing up your vault every once in a while as well. People have had problems recovering their vaults from the cloud before, and if your game corrupts it's easy for the corrupt version to get saved to the cloud (and if you're not using the cloud or can't and it corrupts then you're screwed if you don't have a backup).
 
 - *Android:* Give robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** a look as it has a backup feature (along with many other useful editing features). There's also Zara's **[Backup for Fallout Shelter](https://play.google.com/store/apps/details?id=br.com.genial.falloutshelterbackup&hl=en)** app in the Google Play Store.
 
 - *iOS:* Give the Apple App Store a look, there's probably something there (I would like to be able to link something here for iOS users).
 
-- *Bethesda Launcher:* It's easy enough to just manually copy files, copy the vault saves to wherever you want.
+- *Bethesda Launcher, Steam, and Windows 10:* It's easy enough to just manually copy files, copy the vault saves to wherever you want.
 
-For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for where the game files are located.
+- *Xbox One:* The only way would be to sync your Xbox with a Windows 10 computer and then backup from there.
+
+- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you don't have access to the save files.
+
+For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for where the game files are located.
 
 ## 15.2
 
@@ -30,6 +32,8 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
 
+- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you're out of luck here.
+
 ## 15.3
 
 **Q:** *I've been away from the game for a while and my explorers will take many days/weeks to return, can I speed that up?*
@@ -46,6 +50,8 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 
 - *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
 
+- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you're out of luck here.
+
 ## 15.4
 
 **Q:** *I've messed with my device/PC time and things are broken now! Can I fix them?*
@@ -61,6 +67,8 @@ For all platforms (including Windows 10 and Xbox One) see **[1.4](https://github
 - *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
 - *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
+
+- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you're out of luck here.
 
 ## 15.5
 
