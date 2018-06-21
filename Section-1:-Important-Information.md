@@ -72,6 +72,8 @@ The parts in <angle brackets> will be different for each user. Here's an example
 
 Once you're in that directory you should see three files. Two will have a size of about 1kb, while the third will be much larger (about 64kb for an early game). All you need to do is rename and swap out your vault (say "Vault1.sav") with this large file (which might be something like "BB81E4B38B64413D9D5C886B7F9B580B"). This should work both ways. Note the Play Anywhere file doesn't have an extension, so you'll have to remove or add the ".sav" extension for transferring to or from respectively.
 
+- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you don't have access to the save files.
+
 ## 1.5
 
 **Q:** *What are some good layout tips?*
