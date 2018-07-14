@@ -80,7 +80,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
-- *Bethesda Launcher:* Same as iOS. You can use the JSON decrypt/encrypt of rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** to manually edit explorer time values.
+- *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient return explorers button that instantly returns all explorers (even those not heading on their way back).
 
 - *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
@@ -94,7 +94,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **A:** It's fixable, but as always I don't recommend messing with device/PC in the first place. Here's the platform breakdown:
 
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time dependencies button for this.
+- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
