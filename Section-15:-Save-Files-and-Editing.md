@@ -62,7 +62,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
-- *Bethesda Launcher:* rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** is a good and reliable option. It doesn't quite have all of the features of the Android editor, but it still has a lot. It also has a JSON decrypt/encrypt if you want to manually edit things yourself. robot9706 also has a **[Windows save editor](http://robot9706.github.io/FSSE/)** that covers a lot.
+- *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** is a good and reliable option for a web-based editor. It doesn't have all of the features of robot9706's, but it still has a lot. It also has a JSON decrypt/encrypt if you want to manually edit things yourself.
 
 - *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
