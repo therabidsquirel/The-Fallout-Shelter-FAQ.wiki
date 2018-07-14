@@ -6,9 +6,7 @@
 
 - *Android:* Give robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** a look as it has a backup feature (along with many other useful editing features). There's also Zara's **[Backup for Fallout Shelter](https://play.google.com/store/apps/details?id=br.com.genial.falloutshelterbackup&hl=en)** app in the Google Play Store.
 
-- *iOS:*
-
-    I've got two methods here for transferring to and from thanks to two iOS users. The first, from Chelly:
+- *iOS:* I've got two methods here for transferring to and from thanks to two iOS users. The first, from Chelly:
 
     - Do a device backup via iTunes.
     - The filename will be hashed, that is, it will be some long string of letters and numbers. Using a backup explorer of your choice you can view what the hashes are for the actual filenames to find out which is the file you want.
