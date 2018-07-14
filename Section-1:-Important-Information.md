@@ -56,7 +56,43 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 - *iOS:* User App Files/Fallout Shelter/Documents/Vault#.sav
 
-    (jailbreak is not necessary, apparently you can use something like iBackupBot or **[iMazing](https://imazing.com/guides/how-to-access-your-iphone-apps-files-and-data)**)
+    I've got two methods here for transferring to and from thanks to two iOS users. The first, from Chelly:
+
+    - Do a device backup via iTunes.
+    - The filename will be hashed, that is, it will be some long string of letters and numbers. Using a backup explorer of your choice you can view what the hashes are for the actual filenames to find out which is the file you want.
+    - Grab the save file. If you're doing this to use a save editor you'll want to rename it to `Vault1.sav`, do your stuff, then rename it back to exactly the same long string of letters and numbers.
+    - Put the save you want back in the backup, with the correct hash as its filename.
+    - Restore your device via iTunes.
+
+    The other method is from an anonymous user. They've provided a detailed step-by-step, which they did on iOS version 11.4:
+
+    - Backup your save to the cloud, just in case
+    - Install the free **[iMazing](https://imazing.com/download)** for Windows or macOS
+    - Temporarily disable Find My iPhone
+    - Connect your iPhone to the computer
+    - Unlock the phone and grant access to the computer
+    - Open iMazing, but do not perform a full backup
+    - Select Manage Apps
+    - Click Device
+    - Locate Fallout Shelter
+    - Click Backup
+    - Select Backup Destination
+    - Click Next and let the backup complete
+    - Rename the backup from iMazingapp to .zip
+    - Extract the files from the backup
+    - Open Documents
+    - Grab any vault save file(s) and do any save editing you want at this point
+    - Replace the vault save file(s), re-compress the files into a .zip, and rename it back to iMazingapp
+    - Delete Fallout Shelter from your iOS device
+    - Reinstall and launch the app, but don't start a new game or download any cloud saves
+    - Close Fallout Shelter
+    - Open iMazing
+    - Select Manage Apps
+    - Click Device
+    - Locate Fallout Shelter
+    - Restore App Data, choosing the Fallout Shelter.iMazingApp
+    - Restore App
+    - Open Fallout Shelter and you're good to go
 
 - *Bethesda Launcher:* C:/Users/\<your username\>/Documents/My Games/Fallout Shelter/Vault#.sav
 
