@@ -60,7 +60,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 - *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable.
 
-- *iOS:* You'll have to convert to JSON and manually edit things. **[This post](https://en.reddit.com/r/foshelter/comments/3i9xq0/javascripthtml5_fallout_shelter_save_decryptor/)** (Xeth137) has links to a JSON converter and editor, while **[this post](https://en.reddit.com/r/foshelter/comments/483bjh/fix_for_crash_on_startup/)** (DudeintheMoon514) has step-by-step instructions using the converter and editor to fix a common issue with incident/objective corruption.
+- *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
 - *Bethesda Launcher:* rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** is a good and reliable option. It doesn't quite have all of the features of the Android editor, but it still has a lot. It also has a JSON decrypt/encrypt if you want to manually edit things yourself. robot9706 also has a **[Windows save editor](http://robot9706.github.io/FSSE/)** that covers a lot.
 
@@ -78,7 +78,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 - *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient return explorers button that instantly returns all explorers (even those not heading on their way back).
 
-- *iOS:* You'd have to manually edit explorer time values using a JSON converter/editor.
+- *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
 - *Bethesda Launcher:* Same as iOS. You can use the JSON decrypt/encrypt of rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** to manually edit explorer time values.
 
@@ -96,7 +96,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 - *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time dependencies button for this.
 
-- *iOS:* You'd have to manually edit time values using a JSON converter/editor (see **[15.2](#152)**). I don't know the specifics of what you'd have to edit though. Alternatively you might be able to get the vault from your device and transfer it to a computer, use an editor there (like the Bethesda Launcher method), then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for the best I've got on accessing files on an iOS device.
+- *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
 - *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
 
