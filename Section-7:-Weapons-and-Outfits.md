@@ -8,7 +8,7 @@
 
 **Q:** *What's the highest damage weapon?*
 
-**A:** Dragon's Maw at 22-29 damage. It's craftable only though, so if you're looking for the strongest weapon you can get from a lunchbox it'd be the third strongest weapon in the game, the MIRV at 22-27 damage. The Fire Hydrant Bat at 19-31 is second strongest, is craftable only, and is the strongest melee weapon.
+**A:** Dragon's Maw at 22-29 damage. It's craftable only though, so if you're looking for the strongest weapon you can get from a lunchbox it'd be the third strongest weapon in the game, the MIRV at 22-27 damage. The Fire Hydrant Bat at 19-31 is second strongest, is craftable only (though one is a reward for the "Duo of Destruction: Glowing Radscorpions" quest), and is the strongest melee weapon.
 
 ## 7.3
 
