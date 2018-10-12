@@ -6,7 +6,7 @@
 
 - 1 Quantum per 2 hours of time skipped. Any amount over 2 hours will take an extra Quantum. Remaining crafting time at 2h 1m for example will take 2 Quantums to skip, but 1h 59m will only take 1. Use this to your advantage and wait a couple minutes to use Quantums if you're that close to a 2 hour mark.
 
-- 2 Quantums to skip an objective.
+- 2+ Quantums to skip an objective. The first skip after your free skip always costs 2, and any skips after that are 150% the price of the previous skip cost rounded up. This results in the pattern 2, 3, 5, 8, 12, 18, 27, 41, 62. The cost does not increase past 62 and the cost resets back to 2 once you get another free skip.
 
 - 1 Quantum to skip a quest (daily, weekly, and blue quests only).
 
