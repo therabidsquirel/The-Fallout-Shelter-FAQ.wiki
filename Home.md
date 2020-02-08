@@ -1,4 +1,4 @@
-Last updated in version 1.13.8 of Fallout Shelter on October 12th, 2018.
+Last updated in version 1.13.8 of Fallout Shelter on February 8th, 2020.
 
 Welcome to the Fallout Shelter FAQ! There are a lot of common questions that get asked over and over, and there are also many hidden and unintuitive mechanics in the game, so I've put together a guide/FAQ. If you're brand new to the game I would strongly recommend reading through the help section in-game first. It covers a lot of the basics which I don't bother covering here for that reason. To access it tap the Pip-Boy icon in the bottom right, then tap the wallet-looking icon (above the gears). This opens the VDSG, and near the top is a help tab. The game will run in the background as you're reading, but if you do it in a brand new vault before dragging dwellers in then you won't have to worry about resources draining or anything.
 
