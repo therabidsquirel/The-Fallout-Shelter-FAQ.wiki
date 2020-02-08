@@ -69,3 +69,9 @@ Radscorpions are the exception to this though. They appear randomly like the oth
 **Q:** *When does each incident occur in both normal and survival vaults?*
 
 **A:** There's an excellent post **[here](https://en.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe) attempting to find all of the limits.
+
+## 6.12
+
+**Q:** *Does intelligence help for putting out fires faster?*
+
+**A:** No, no SPECIAL stat does. In **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)** I link to a post I made on testing whether strength increases damage, **[post here](https://en.reddit.com/r/foshelter/comments/8lyinz/testing_for_strength_and_damage/)**. As a result of that though I found that no SPECIAL directly helps with incidents in the vault. I had two groups, one with all SPECIAL at 1 and no outfit, and the other with all SPECIAL at 10 and the +7 strength outfit. I used a save editor to do this, and to give them all the same health despite having different endurance. I timed them against fires, radroaches, and mole rats, and none of the numbers suggest any significant difference.
