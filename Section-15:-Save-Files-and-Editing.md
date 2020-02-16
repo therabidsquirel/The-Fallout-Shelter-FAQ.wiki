@@ -99,9 +99,3 @@ If anyone knows of anything else that is trustworthy I could include it here.
 **Q:** *Is there anywhere I can find a dump of game data and IDs?*
 
 **A:** robot9706 has once again done a great job and done so **[here](http://robot9706.github.io/FSSE/game_data.html)**. It includes dwellers, weapons, outfits, pets, and quests. You can even sort by any of the columns.
-
-## 15.7
-
-**Q:** *How can I see how much health my dwellers have?*
-
-**A:** There's no way in-game unfortunately, you'll have to rely on a save editor of some kind just to view the numbers. See **[15.2](#152)**.
