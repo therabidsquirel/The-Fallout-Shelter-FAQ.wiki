@@ -53,3 +53,9 @@ When you put any dweller in a radio room it increases the happiness of everyone 
 The magnitude of the boost depends on how many other dwellers are in the same radio room. If they're alone it's the minimum 0.5%, while if they're with five others in a triple room it's the maximum 1%. How full a room is doesn't matter, just how many dwellers are in the room (meaning single and double rooms are limited just because you can't put as many in them as triples). This means for optimal happiness boosts you're best filling triple rooms with dwellers as opposed to filling single or double rooms or scattering dwellers around different radio rooms. For example, six dwellers in six different rooms provides a 3% boost. Six dwellers filling three single rooms provides a ~4% boost, four dwellers in a double and two in a single provides ~5%, while six in a triple provides 6%.
 
 Happiness boosts from radio rooms can be stacked as much as you want. Remember though that they're a one time effect when you put a dweller into the room, and you'll have to deal with losing happiness when removing any dwellers. Since a filled triple room provides a total of 6% upon moving the dwellers in, you could for example fill four triple rooms for 24%.
+
+## 4.6
+
+**Q:** *How can I see how much health my dwellers have?*
+
+**A:** There's no way in-game unfortunately, you'll have to rely on a save editor of some kind just to view the numbers. See **[15.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#152)**.
