@@ -58,7 +58,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **A:** Yes:
 
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable.
+- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. Among many features it includes a button to return all explorers from the wasteland, and a button to fix the game if you've messed with time.
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
@@ -74,37 +74,13 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **Q:** *I've been away from the game for a while and my explorers will take many days/weeks to return, can I speed that up?*
 
-**A:** For all platforms you can edit yourself a tonne of quantums and use those to return the dweller(s) (see **[15.2](#152)**). If you don't want to deal with that though here's the platform breakdown:
-
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient return explorers button that instantly returns all explorers (even those not heading on their way back).
-
-- *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
-
-- *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient return explorers button that instantly returns all explorers (even those not heading on their way back).
-
-- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
-
-- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
-
-- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you're out of luck here.
+**A:** See **[15.2](#152)**.
 
 ## 15.4
 
 **Q:** *I've messed with my device/PC time and things are broken now! Can I fix them?*
 
-**A:** It's fixable, but as always I don't recommend messing with device/PC in the first place. Here's the platform breakdown:
-
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
-
-- *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
-
-- *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has a convenient fix time glitch button for this.
-
-- *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
-
-- *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
-
-- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you're out of luck here.
+**A:** It's fixable, but as always I don't recommend messing with device/PC in the first place. Check **[15.2](#152)**.
 
 ## 15.5
 
