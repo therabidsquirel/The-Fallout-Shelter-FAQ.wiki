@@ -32,7 +32,7 @@
 
 **Q:** *How much production and storage should I have for my resources?*
 
-**A:** You'll notice a little tick in each of your three resource bars. Those ticks represent what the minimum consumption level of that resource is relative to how much storage you have. If a bar drops below that line, bad things start happening (see **[3.2](#32)** through **[3.4](#34)**). The closer that tick is to the left then, the safer you are. Having consumption increase moves the tick to the right, while increasing your storage moves the tick to the left. As a good rule of thumb, having the ticks at least halfway to the left is good for storage, and having production be at least double consumption is good for production.
+**A:** You'll notice a little tick in each of your three resource bars. Those ticks represent what the minimum consumption level of that resource is relative to how much storage you have. If a bar drops below that line, bad things start happening (see **[3.2](#32)** through **[3.4](#34)**). The closer that tick is to the left then, the safer you are. Increasing consumption moves the tick to the right, while increasing your storage moves the tick to the left. As a good rule of thumb, having the ticks at least halfway to the left is good for storage, and having production be at least double consumption is good for production.
 
 ## 3.7
 
@@ -58,9 +58,11 @@
 
 **A:** Changed in the version 1.5 update, the chance for rush failure now follows this formula:
 
-> { 40 - 1.5(average room stat + average luck) } minimum 10%, + 10(# of recent rushes, max 6)
+> 40 - 1.5(average room stat + average luck), minimum 10%
 
-Because it considers only average room stat and average luck (outfits included), that means one dweller with 10 room stat and 10 luck in a 3 wide room will have a better rush chance compared to six dwellers each with 9 room stat and 9 luck (10% failure rate compared to 13%).
+> Add 10% for each recent rush, to a max of 6 recent rushes
+
+Since it considers only average room stat and average luck (outfits included), that means one dweller with 10 room stat and 10 luck in a 3 wide room will have a better rush chance compared to six dwellers each with 9 room stat and 9 luck (10% failure rate compared to 13%). Both the room stat and luck have an equal effect, so if you're just trying to lower fail chance it doesn't matter which you add more of to the room. While outfits count, an average of 10 room stat and 10 luck is all that's needed to reach the minimum 10%. Also, the 10% addition for each recent rush can really penalize you for spamming rushes. It's generally a better idea to rush only once or twice, then wait for those 10% penalties to go away.
 
 ## 3.11
 
