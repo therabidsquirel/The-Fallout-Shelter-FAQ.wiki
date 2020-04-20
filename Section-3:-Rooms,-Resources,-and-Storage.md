@@ -62,7 +62,7 @@
 
 > Add 10% for each recent rush, to a max of 6 recent rushes
 
-Since it considers only average room stat and average luck (outfits included), that means one dweller with 10 room stat and 10 luck in a 3 wide room will have a better rush chance compared to six dwellers each with 9 room stat and 9 luck (10% failure rate compared to 13%). Both the room stat and luck have an equal effect, so if you're just trying to lower fail chance it doesn't matter which you add more of to the room. While outfits count, an average of 10 room stat and 10 luck is all that's needed to reach the minimum 10%. Also, the 10% addition for each recent rush can really penalize you for spamming rushes. It's generally a better idea to rush only once or twice, then wait for those 10% penalties to go away.
+Since it considers only average room stat and average luck (outfits included), that means one dweller with 10 room stat and 10 luck in a 3 wide room will have a better rush chance compared to six dwellers each with 9 room stat and 9 luck (10% failure rate compared to 13%). Both the room stat and luck have an equal effect, so if you're just trying to lower fail chance it doesn't matter which you add more of to the room. While outfits count, an average of 10 room stat and 10 luck is all that's needed to reach the minimum 10%. Also, the 10% addition for each recent rush can really penalize you for spamming rushes. It's generally a better idea to rush only once or twice, then wait for those 10% penalties to go away before rushing again.
 
 ## 3.11
 
