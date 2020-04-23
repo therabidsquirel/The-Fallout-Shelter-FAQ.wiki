@@ -12,7 +12,7 @@
 
 If you've done this already and are looking for a way to fix it, check out **[15.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#154)**.
 
-Note though that you have to open a vault while a negative amount of time has passed for it to break; if you move time forward then backward without opening a vault it won't know what happened.
+Note though that you have to open a vault while a negative amount of time has passed for it to break; if you move time forward then backward without opening a vault it won't know what happened. If you also "catch up" to however far forward you went that should resolve the issues as well. This is why travelling across time zones shouldn't break things (for long at least) since it's a short time difference.
 
 ## 1.2
 
