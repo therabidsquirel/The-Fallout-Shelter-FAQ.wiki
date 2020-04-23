@@ -1,10 +1,10 @@
 ## 1.1
 
-**Q:** *Should I change my device/computer time to speed things up in my vault?*
+**Q:** *Why aren't my explorers finding anything? **OR:** Should I change my device/computer time to speed things up in my vault?*
 
 **A:** Do **not** mess with your device time. The game calculates everything when you load it up based on the current device time and the time recorded from when you exited last. If you move your device time forward the game will just think a lot of time has passed, but if you **ever** move your device time back (such as resetting it to the correct time after moving it forward), the game will think a negative amount of time has passed, and that **will** break things. Do **not** mess with your device time. Known side effects of messing with device time include:
 
-- Explorers not ever finding anything.
+- Explorers not finding anything.
 
 - Room timers being broken in the way of taking hundreds of hours to finish instead of several minutes.
 
