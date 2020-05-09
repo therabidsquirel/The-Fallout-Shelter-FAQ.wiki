@@ -44,7 +44,7 @@ Finally, the best pets are similar to the best pets for explorers. I would reorg
 
 > Health > Damage Resistance > Damage > Return Speed
 
-Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal even to prepared dwellers.
+Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal even to prepared dwellers.
 
 ## 20.3
 
@@ -74,7 +74,7 @@ Return speed affects all members of a quest while returning as they travel toget
 
 **A:** It differs drastically from vault combat. Dwellers only attack one enemy at a time (and enemies only attack one dweller at a time). Dwellers automatically attack different enemies when combat starts, but you can retarget dwellers at any time. You can tap and drag on a dweller to get a target and drag it onto an enemy (which I've found works very well on PC), and you can also tap a dweller to bring up their info sheet and from there just tap an enemy (which I've found works very well on a mobile device). In both cases the enemy should flash a red outline to let you know they were targeted.
 
-As mentioned **[20.2](#202)** different weapons behave a little differently, but the core of it is that dwellers attack in intervals at a set rate based on their agility and deal damage based on their weapon. All you have to do is direct fire if you don't like how they auto-attack, be sure to apply stimpaks and RadAway as needed, and use crits when you deem it necessaray. Be careful, as some bosses in particular can be very powerful (alpha deathclaws can one hit level 50 dwellers if they were leveled poorly and have low health).
+As mentioned in **[20.2](#202)** different weapon types behave a little differently, but the core of it is that dwellers attack in intervals at a set rate based on their agility and deal damage based on their weapon. All you have to do is change targets if you don't like how they auto-attack, be sure to apply stimpaks and RadAway as needed, and use crits when you deem it necessary. Be careful, as some bosses in particular can be very powerful (alpha deathclaws can one hit level 50 dwellers if they were leveled poorly and have low health).
 
 ## 20.6
 
@@ -120,7 +120,7 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
 **Q:** *Why are some enemies really strong?*
 
-**A:** It's probably a boss enemy. All bosses will have a skull next to their health bar to indicate this. It's usually best to focus fire on the bosses to take them down as quick as possible, both because they can deal a lot more damage and they all have special attacks. As soon as you enter a room so you can see the enemies (or start to see them coming up from the ground), but the fight won't start until everyone is fully in the room, so you can't see the health bars right away. You can use visual cues to determine if an enemy is a boss. Here's a breakdown of the visuals and special attacks of all the bosses:
+**A:** It's probably a boss enemy. All bosses will have a skull next to their health bar to indicate this. It's usually best to focus fire on the bosses to take them down as quick as possible, both because they can deal a lot more damage and they all have special attacks. As soon as you enter a room you can see the enemies (or start to see them coming up from the ground). The fight won't start until everyone is fully in the room though, meaning you can't see the health bars right away. You can instead use visual cues to determine if an enemy is a boss. Here's a breakdown of the visuals and special attacks of all the bosses:
 
 - **Radroach:**
 
@@ -144,7 +144,7 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
     - Will be larger than normal and glowing green.
 
-    - The special attack involves raising its claws above it as an orange glow appears, which will cause its next attack to deal massive damage. It might be wise to heal the target of the boss up before being hit by this.
+    - The special attack involves raising its claws above it as an orange glow appears, which will cause its next attack to deal massive damage. This is one of two strongest attacks in the game and can one hit full health dwellers that don't have good max health (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Having at least E13 leveled questers is a very good idea, as is healing the target of the boss to full before being hit.
 
 - **Raider:**
 
@@ -156,7 +156,7 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
     - Will be larger than normal.
 
-    - The special attack involves raising its arms above it as an orange glow appears, which will causes its next attack to deal massive damage. This is the strongest attack in the game, and will one hit full health dwellers that don't have good max health because they weren't leveled with high endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Definitely heal the target of the boss up just before being hit by this.
+    - The special attack involves raising its arms above it as an orange glow appears, which will causes its next attack to deal massive damage. This is one of two strongest attacks in the game and can one hit full health dwellers that don't have good max health (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Having at least E13 leveled questers is a very good idea, as is healing the target of the boss to full before being hit.
 
 ## 20.13
 
