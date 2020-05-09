@@ -47,4 +47,4 @@ While it's an understandable theory given intelligence increases experience earn
 
 **Q:** *I've heard that strength increases damage, is this true?*
 
-**A:** No it's not. I've got a **[post here](https://en.reddit.com/r/foshelter/comments/8lyinz/testing_for_strength_and_damage/)** that covers combat in the vault, quests, and exploration, with testing and links to sources. There's summaries in the post, but to summarize those it's a no for the vault (no SPECIAL contributes to combat, just endurance for health), a no for quests, and a minor role in exploration next to PECI (with AL being by far the most important).
+**A:** I've yet to see any evidence it's true. I've got a **[post here](https://en.reddit.com/r/foshelter/comments/8lyinz/testing_for_strength_and_damage/)** that covers combat in the vault, quests, and exploration, with testing and links to sources. There's summaries in the post, but to summarize those it's nothing for the vault (no SPECIAL contributes to combat, just endurance for health), nothing for quests, and a minor role in exploration next to PECI (with AL being by far the most important).
