@@ -74,7 +74,7 @@ Return speed affects all members of a quest while returning as they travel toget
 
 **A:** It differs drastically from vault combat. Dwellers only attack one enemy at a time (and enemies only attack one dweller at a time). Dwellers automatically attack different enemies when combat starts, but you can retarget dwellers at any time. You can tap and drag on a dweller to get a target and drag it onto an enemy (which I've found works very well on PC), and you can also tap a dweller to bring up their info sheet and from there just tap an enemy (which I've found works very well on a mobile device). In both cases the enemy should flash a red outline to let you know they were targeted.
 
-As mentioned in **[20.2](#202)** different weapon types behave a little differently, but the core of it is that dwellers attack in intervals at a set rate based on their agility and deal damage based on their weapon. All you have to do is change targets if you don't like how they auto-attack, be sure to apply stimpaks and RadAway as needed, and use crits when you deem it necessary. Be careful, as some bosses in particular can be very powerful. Boss radscorpions and deathclaws in particular can one hit level 50 dwellers if they weren't leveled with high endurance.
+As mentioned in **[20.2](#202)** different weapon types behave a little differently, but the core of it is that dwellers attack in intervals at a set rate based on their agility and deal damage based on their weapon. All you have to do is change targets if you don't like how they auto-attack, be sure to apply stimpaks and RadAway as needed, and use crits when you deem it necessary. Be careful, as some bosses in particular can be very powerful. Boss radscorpions and deathclaws in particular can one hit level 50 dwellers if they weren't leveled with high endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**).
 
 ## 20.6
 
@@ -104,7 +104,7 @@ If they succeed at the quest they will add what they found to their inventory an
 
 **Q:** *Why didn't I get the reward from a quest?*
 
-**A:** Any boxes (lunchboxes, pet carriers, Mr. Handy) and quantums are carried with your explorer/questers, but will not show up anywhere in the UI. You will get them when you finally collect back at the vault. The same thing goes for the random quest where you find someone and they tell you they'll meet you back at the vault, they only show up when your explorer returns (they're very likely treated as loot).
+**A:** Any boxes (lunchboxes, pet carriers, Mr. Handy), Quantums, and dwellers are carried with your explorer/questers, but will not show up anywhere in their inventory. You will get them when you finally collect back at the vault. Dwellers you got from a quest will only appear in the vault line once you've collected your explorer or quest team.
 
 Also keep in mind that a lot of the time the rewards for quests have to be looted. The reward will be in the same room where the objective is completed, but it's still a very good idea to loot every single shining object and dead enemy. You can often find stimpaks and RadAway in loot too, and especially in the case of random quests that can really help.
 
@@ -112,7 +112,9 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
 **Q:** *What determines how hard a quest is?*
 
-**A:** Dweller level. For all random quests there are different difficulty variants that the game picks from depending on the explorer's level. Harder variants of the same random quest also provide greater rewards. For normal quests pay close attention to the required level. A required level in the single digits will be able to be done with low level dwellers and weak weapons, while a level 50 quest means whoever you're sending should definitely have good max health by having leveled with good endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Same goes for level 50 explorers, if they don't have high max health it might be impossible for them to complete some of the random quests (even if they're max SPECIAL with good gear).
+**A:** For all random quests there are different difficulty variants that the game picks from depending on the explorer's level. Harder variants of the same random quest also provide greater rewards. This means that your early game explorer that's hit level 50 but has very low SPECIAL will probably get demolished because they're getting the hardest variant of the quest.
+
+For normal quests it's the listed required level. A required level in the single digits will be able to be done with low level dwellers and weak weapons, while a level 50 quest means whoever you're sending should definitely be prepared.
 
 ## 20.11
 
@@ -130,13 +132,13 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
     - Will be larger than normal and glowing green.
 
-    - The special attack involves raising its head in a roar, which after a short while then summons 1-4 additional radroaches into the fight. It is unknown if there is a limit to how many it can summon, and though it shouldn't use the attack too often, it's still a good idea as always to focus the boss.
+    - The special attack involves raising its head in a roar, which after a short while then summons 1-4 additional radroaches into the fight. It is unknown if there is a limit to how many it can summon, and though it shouldn't use the attack too often, it's best to kill it quick.
 
 - **Mole Rat:**
 
     - Will be larger than normal.
 
-    - The special attack involves raising its head in a roar, which after a short while then summons 1-2 additional mole rats into the fight. It is unknown if there is a limit to how many it can summon, and though it shouldn't use the attack too often, it's still a good idea as always to focus the boss.
+    - The special attack involves raising its head in a roar, which after a short while then summons 1-2 additional mole rats into the fight. It is unknown if there is a limit to how many it can summon, and though it shouldn't use the attack too often, it's best to kill it quick.
 
 - **Ghoul:**
 
