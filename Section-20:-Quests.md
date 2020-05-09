@@ -24,7 +24,7 @@ A common claim is that strength increases damage, not just in quests, but everyw
 
 **Q:** *What's the best weapon/outfit/pet for questing?*
 
-**A:** Weapons actually behave differently while questing according to three main types:
+**A:** Weapons actually behave differently while questing. In exploration and the vault it's just weapon damage, but quests have an additional mechanic separating weapons into three main types:
 
 - **Single Shot:** Most weapons fall under this category, with the best being the Dragon's Maw (22-29). On each attack interval they deal all of their damage in one chunk to one enemy.
 
