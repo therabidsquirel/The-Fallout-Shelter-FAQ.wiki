@@ -28,6 +28,8 @@
 
 **A:** For weapon, the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). If you care about random wasteland quests though, you might want to avoid giving them an AOE weapon (see **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)**) so they can focus fire if needed.
 
+For pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival, and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability.
+
 For outfit, that greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity. With E10 they only need a few RadAway, but there is a glitch that seems to happen randomly where explorers don't use RadAway (see **[16.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1610)**).
 
 The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. Agility and luck help the most with surviving, so focus those. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. If a dweller has low SPIA and maxed ECL the following is good:
@@ -37,8 +39,6 @@ The biggest concern for outfits otherwise is often legendary junk, see **[9.6](h
 If a dweller has all max SPECIAL though, the following is good:
 
 > Tunnel Snake's Outfit > Eulogy Jones' Suit > Heavy Wasteland Gear > Tenpenny's Suit > Piper's Outfit > Abraham's Relaxedwear > Lucky Formal Wear > Lucky Nightwear ...
-
-Finally, for pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival, and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability.
 
 ## 10.4
 
