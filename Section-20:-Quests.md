@@ -56,7 +56,7 @@ Return speed affects all members of a quest while returning as they travel toget
 
 **Q:** *What are the requirements for questing?*
 
-**A:** First, for every requirement it applies to every dweller that you want to bring along. There are four kinds of requirements:
+**A:** First, for every requirement it applies to every dweller that you want to bring along. There are five kinds of requirements:
 
 - Level requirements. Every dweller must be at least the level specified.
 
@@ -90,9 +90,7 @@ Crits build independent of fire rate meaning agility does not affect it, see **[
 
 **A:** As explorers do their thing they can stumble upon random quests. A lot of people just refer to them as random locations or the like because that's what they are, but I call them random quests to emphasize that they behave exactly like quests. Discovering them is real time and you have to be in-game to get the notification, so if you're only checking for short periods of time your chances of getting a random quest are fairly low even with a lot of explorers. If you do get lucky you'll see a notification in the top left of your screen, and you can tap it and choose to enter what the explorer has discovered.
 
-If you accept, then at this point everything functions like a quest. Since you're only one person and it's spontaneous the explorable area will be much smaller than regular quests, but enemies can still be very tough, sometimes tougher. During the quest you can swap gear out on the explorer with anything they found up until that point, but be sure they're equipped with what you want them to explore with before you end the quest. Random quests are harder the higher the level of the explorer, but they also reward more, and random quests can reward very well. You might need to use a good number of stimpaks and RadAway, so for this reason it is advised that even if your explorers have 11+ endurance for exploration rad immunity that they still carry some RadAway in case they get a random quest.
-
-If they succeed at the quest they will add what they found to their inventory and keep exploring (or auto-return if it put them at the limit). Loot only counts to their limit if it requires vault storage, so recipes, Quantums, dwellers, lunchboxes, pet carriers, and Mr. Handy all don't count. You'll only see weapons, outfits, junk, and recipes in their inventory in the explorer GUI, but everything else is still there and you'll get it when you collect the explorer back at your vault.
+If you accept, then at this point everything functions like a quest. The explorable area will only ever be one to a few rooms, but enemies can still be very tough, sometimes tougher than normal quests. During the quest you can swap gear out on the explorer with anything they found up until that point, but be sure they're equipped with what you want them to explore with before you end the quest. Random quests are harder the higher the level of the explorer, but they also reward more, and random quests can reward very well. You might need to use a good number of stimpaks and RadAway, so for this reason it is advised that even if your explorers have 11+ endurance for exploration rad immunity that they still carry some RadAway in case they get a random quest. If they succeed at the quest they will add what they found to their inventory and keep exploring (or auto-return if it put them at the limit).
 
 ## 20.8
 
