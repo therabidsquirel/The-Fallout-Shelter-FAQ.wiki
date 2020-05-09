@@ -58,7 +58,7 @@ However, if you care about random wasteland quests, you'll want high agility and
 
 **Q:** *How many items can an explorer carry?*
 
-**A:** 100, at which point they auto-return to the vault and you can't keep them exploring. You also can't tell them to drop all those stupid BB guns they decided would be useful. A small note, recipes for crafting do **not** count towards the carry limit. I did some testing on that **[here](https://en.reddit.com/r/foshelter/comments/4btgaf/explorer_carry_limit_does_not_include_recipes/)**.
+**A:** 100, at which point they auto-return to the vault and you can't keep them exploring. You also can't tell them to drop all those stupid BB guns they decided would be useful. A small note, recipes for crafting do **not** count towards the carry limit. I did some testing on that **[here](https://en.reddit.com/r/foshelter/comments/4btgaf/explorer_carry_limit_does_not_include_recipes/)**. Only items that take storage space in your vault count towards the limit.
 
 ## 10.7
 
