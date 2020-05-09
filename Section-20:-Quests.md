@@ -2,43 +2,49 @@
 
 **Q:** *How do SPECIALs affect questing?*
 
-**A:** So far we only know what the game has told us. Here's a **[good comment](https://en.reddit.com/r/foshelter/comments/4tbfme/there_was_a_hint_in_the_loading_screens_that_said/d5g7b95)** (SlowbroGGOP) on the best evidence I've seen so far that strength, charisma, and intelligence really do have no effect. There's also **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)** for proof that strength does not affect damage. Also note that agility does *not* affect crit build, only luck does, see my post **[here](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**. Here's the summary:
+**A:** Here's what's known:
 
-- *S:* Currently no known effect.
+- *Perception:* Slows the arrows down during the crit mini-game, making it easier to get a higher damage multiplier. Even with very low perception though it's not too hard to reliably get the highest multiplier, x5, it just takes a bit of practice.
 
-- *P:* Slows the arrows down during the crit mini-game (makes it easier to do more critical damage).
+- *Endurance:* Good for health as always, check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for details.
 
-- *E:* Good for health as always, check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for details.
+- *Agility:* Increases attack rate. Here's what this **[looks like](https://gfycat.com/SpiritedMajorAllosaurus)** (GOD-WAS-A-MUFFIN). It does *not* affect crit build, only luck does, see my post **[here](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
 
-- *C:* Currently no known effect.
+- *Luck:* Causes the crit meter to build faster for more frequent critical hits. It does **not** affect the loot you get, loot is fixed. You can check **[15.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#156)** out yourself to see the breakdown for all (or at least most) quests. While sometimes loot is fixed exactly, it's usually only fixed in two ways:
 
-- *I:* Currently no known effect.
+  - Whether it's a weapon, outfit, junk, or recipe.
 
-- *A:* Increases attack rate. Here's what this **[looks like](https://gfycat.com/SpiritedMajorAllosaurus)** (GOD-WAS-A-MUFFIN).
+  - Whether it's common, rare, or legendary.
 
-- *L:* Causes the crit meter to build faster (more frequent critical hits).
+The effects of PAL are given in the game's help menu, but nothing is said about SCI. When quests were added in 1.6 a year after the game's release, there was plenty of debate about whether SCI did anything. Initially **[this comment](https://en.reddit.com/r/foshelter/comments/4tbfme/there_was_a_hint_in_the_loading_screens_that_said/d5g7b95)** (SlowbroGGOP) from a notable member of the community was the best evidence that SCI really do have no effect. Over time people agreed on it, and I've never seen any evidence SCI do anything on quests. If you do have any sort of evidence I would be very interested.
+
+A common claim is that strength increases damage, not just in quests, but everywhere. Sometimes the claim is that it's just melee weapon damage. I've only ever seen claims though, never any data or evidence. The linked comment in the previous paragraph has mention of some testing of strength with melee weapons in quests and noticing no difference. There's also **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)** with further testing I did of strength in general and finding nothing compelling. If you do have any evidence or testing I would again be very interested.
 
 ## 20.2
 
 **Q:** *What's the best weapon/outfit/pet for questing?*
 
-**A:** Weapons actually behave differently while questing according to three types:
+**A:** Weapons actually behave differently while questing according to three main types:
 
-- **Single Shot:** Most weapons fall under this category. The best weapon in this category is the Dragon's Maw (22-29). On each attack interval they deal all of their damage in one chunk to one enemy.
+- **Single Shot:** Most weapons fall under this category, with the best being the Dragon's Maw (22-29). On each attack interval they deal all of their damage in one chunk to one enemy.
 
-- **Multi-Shot:** Typically rapid fire weapons like Miniguns and Gatling Lasers fall under this category. The best weapon in this category is Vengeance (21-26). On each attack interval they split their damage between a number of shots they fire in quick succession. If they kill their target but haven't fired all the shots from the interval yet, then they will switch targets mid-attack. This is good because it does not waste extra damage on enemies near death like single shot weapons do, and as a consequence these weapons may be better than single shot weapons that have slightly more damage (such as Vengeance compared to Dragon's Maw).
+- **Melee:** Self-explanatory what weapons are in this category, with the best being the Fire Hydrant Bat (19-31). I consider this a subcategory of single shot. These function exactly the same as single shot weapons but with one important exception, enemies can only be attacked by one melee dweller at a time. If there's only one melee dweller in your group then this doesn't matter, the other dwellers can still shoot the enemy being engaged by your melee dweller. With multiple melee weapons on a quest though, melee dwellers with no free target will do absolutely nothing.
 
-- **AOE:** Missile Launchers and Fat Men fall under this category. The best weapon in this category is the MIRV (22-27). On each attack interval they split their weapon damage among all the enemies in the room. This means the more enemies the less damage to each enemy, and they cannot focus fire on enemies. Critical hits from them still hit single targets though.
+- **Multi-Shot:** Typically rapid fire weapons like Miniguns and Gatling Lasers fall under this category, with the best being the Vengeance (21-26). On each attack interval they split their damage between a number of shots they fire in quick succession. If they kill their target but haven't fired all the shots from the interval yet, then they will switch targets mid-attack. This is good because it doesn't waste extra damage on enemies near death like single shot weapons do, and as a consequence these weapons may be better than single shot weapons that have slightly more damage (such as Vengeance compared to Dragon's Maw).
 
-Note as well that animations are usually unreliable. .32 pistols for example are animated as firing multiple shots, but only deal one chunk of damage and so would be considered single shot. You should definitely consider higher damage weapons as always, but you might want to mix types up. I would not recommend all AOE for example, as this means you would be unable to focus fire on tougher enemies like bosses that really should be focused. Some people prefer all single shot or all multi-shot, while others prefer mixes like one AOE and either two single shot or two multi-shot.
+- **Area of Effect (AOE):** Only Missile Launchers and Fat Men fall under this category, with the best being the MIRV (22-27). On each attack interval they split their weapon damage among all the enemies in the room. This means the more enemies the less damage to each enemy, and they cannot focus fire on enemies. Critical hits from them still hit single targets though.
 
-For random quests though as you only have the one explorer, I would advise against giving them an AOE weapon (if you want them to do random quests). The other two categories are fine. Focusing fire is even more important here due to enemies sometimes being much tougher and dwellers usually needing to save stimpaks and RadAway for continued exploration.
+Note as well that animations are usually unreliable. .32 pistols for example are animated as firing multiple shots, but only deal one chunk of damage and so would be considered single shot. Higher damage weapons should very often be priority, but sometimes you might want to sacrifice a bit of damage to have certain weapon types. I would not recommend all AOE for example, as this means you would be unable to focus fire on tougher enemies like bosses that really should be focused. Some people prefer all single shot or all multi-shot, while others prefer mixes like one AOE and either two single shot or two multi-shot. I would highly recommend against having more than one melee though, as one or two dwellers standing there doing nothing while the other engages a boss by themselves is a very bad situation.
 
-For outfits refer to SPECIAL breakdown in **[20.1](#201)**. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are likely best. An exclusive focus on agility (so an Expert Jumpsuit at +7A) is probably best for the extra DPS, though I've found a spread to work just as well (so Heavy Merc Gear at +2P, +3A, +2L). Finally, the best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** to this:
+For random quests, as you only have the one explorer I would advise against giving them an AOE weapon (if you want them to do random quests of course). The other types are fine. Focusing fire is even more important here due to enemies sometimes being much tougher and dwellers sometimes needing to save stimpaks and RadAway for continued exploration.
+
+For outfits refer to SPECIAL breakdown in **[20.1](#201)**. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are best. An exclusive focus on agility (Expert Jumpsuit at +7A) is probably best for the extra DPS, but spread out stats work well too, like Heavy Merc Gear at +2P, +3A, +2L. For random quests and explorers though you also have to consider what outfit you might want for exploration. As long as an explorer has max agility and luck from training that should be sufficient, letting you tailor their outfit to exploration instead.
+
+Finally, the best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** to this:
 
 > Health > Damage Resistance > Damage > Return Speed
 
-Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal to even prepared dwellers.
+Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal even to prepared dwellers.
 
 ## 20.3
 
