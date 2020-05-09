@@ -8,7 +8,7 @@
 
 - *Endurance:* Good for health as always, check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for details.
 
-- *Agility:* Increases attack rate. Here's what this **[looks like](https://gfycat.com/SpiritedMajorAllosaurus)** (GOD-WAS-A-MUFFIN). It does *not* affect crit build, only luck does, see my post **[here](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
+- *Agility:* Increases attack rate. Here's what this **[looks like](https://gfycat.com/SpiritedMajorAllosaurus)** (GOD-WAS-A-MUFFIN). It does **not** affect crit build, only luck does, see my post **[here](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
 
 - *Luck:* Causes the crit meter to build faster for more frequent critical hits. It does **not** affect the loot you get, loot is fixed. You can check **[15.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#156)** out yourself to see the breakdown for all (or at least most) quests. While sometimes loot is fixed exactly, it's usually only fixed in two ways:
 
