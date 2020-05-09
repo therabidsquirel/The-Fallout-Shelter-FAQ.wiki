@@ -2,7 +2,7 @@
 
 **Q:** *How do SPECIALs affect exploration?*
 
-**A:** There are a couple basics that are a constant:
+**A:** Here are all the main points:
 
 - Random quests found by explorers use quest mechanics, so PAL are your stats if you care about those. See **[20.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)** for the breakdown of SPECIAL during quests.
 
@@ -14,7 +14,7 @@
 
 - All SPECIAL play a role in survivability. Explorers are put against many combat events on their trip, and all SPECIAL contribute in some way to success during these events. Dweller health and weapon damage are also obviously very key to survivability. Luck is actually the most important for survivability, with agility a near second. These two have a noticeable effect even when a dweller has a strong weapon. If a dweller has a weak weapon all SPECIAL have a noticeable effect, with agility and luck still being the most prominent. So ultimately if you're concerned about survivability try to max all SPECIAL with a focus on luck and agility (and don't forget about endurance for health).
 
-- For junk the answer is different depending on a normal or survival vault. In late game the only thing most players are concerned about is legendary junk for crafting, so this is also the most important part. The short is that endurance, charisma, and luck (ECL) are critical for legendary junk in a normal vault (charisma is good at 10 while endurance and luck excel when as high as possible), while survivability is the only real concern in survival and as long as an explorer can make the full trip SPECIAL doesn't matter too much. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on this.
+- For junk the answer is different depending on a normal or survival vault. In the late game you'll probably only care about legendary junk for crafting. The short is that ECL are critical for legendary junk in a normal vault, where charisma is good at 10 and endurance and luck excel when as high as possible. Survivability is the only real concern for legendary junk in a survival vault, and as long as an explorer can make the full trip SPECIAL doesn't matter too much. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on legendary junk from exploration in normal and survival.
 
 ## 10.2
 
