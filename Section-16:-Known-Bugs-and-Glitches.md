@@ -51,3 +51,9 @@
 **Q:** *I'm on Android/iOS and the game keeps crashing, can I do anything?*
 
 **A:** I've seen a great deal of people saying disabling cloud saving fixes it, so try that. If you were relying on cloud saving as your only means of backing up your vault, I'd take a look at other means of doing so (**[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**).
+
+## 16.10
+
+**Q:** *My explorers aren't using any RadAway, so their health bar fills with rads and they die while still holding stimpaks and RadAway. What gives?*
+
+**A:** This has been posted about many times on the game's subreddits, and unfortunately I've never seen any explanation for why it happens. I've unfortunately also never seen a fix to make them use their RadAway. You can however work around it by making sure they have at least 11 endurance for exploration rad immunity. Even if you haven't experienced this glitch, preparing for it with E11+ explorers is never a bad idea.
