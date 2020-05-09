@@ -4,7 +4,7 @@
 
 **A:** Here are all the main points:
 
-- Random quests found by explorers use quest mechanics, so PAL are your stats if you care about those. See **[20.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)** for the breakdown of SPECIAL during quests.
+- Random quests found by explorers use quest mechanics, so PAL are your stats if you care about those, mostly AL. See **[20.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)** for the breakdown of SPECIAL during quests.
 
 - Endurance is by far the most important, see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on dweller health. Having high health from having leveled with high endurance will greatly increase the survivability of any explorer. Endurance also provides radiation resistance in the wasteland (only the wasteland, not in the vault or while questing), and at 11+ endurance a dweller is immune. Even with rad immunity though it's still good to give them a few RadAway in case they stumble upon a random quest and need it.
 
@@ -32,13 +32,15 @@ For pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/
 
 For outfit, that greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity. With E10 they only need a few RadAway, but there is a glitch that seems to happen randomly where explorers don't use RadAway (see **[16.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1610)**).
 
-The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. Agility and luck help the most with surviving, so focus those. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. If a dweller has low SPIA and maxed ECL the following is good:
+The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. Agility and luck help the most with surviving, so focus those. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. Furthermore, explorers can actually find more legendary junk with maxed ECL and minimum SPIA. For low SPIA and max ECL the following is good:
 
 > Lucky Formal Wear > Detective Outfit (not craftable, can only get 1) > Heavy Wasteland Gear > Sheriff's Duster > T-60f Power Armor > Piper's Outfit ...
 
-If a dweller has all max SPECIAL though, the following is good:
+For max SPECIAL the following is good:
 
 > Tunnel Snake's Outfit > Eulogy Jones' Suit > Heavy Wasteland Gear > Tenpenny's Suit > Piper's Outfit > Abraham's Relaxedwear > Lucky Formal Wear > Lucky Nightwear ...
+
+However, if you care about random wasteland quests, you'll want high agility and luck. Perception doesn't really matter as with a bit of practice you can still get the x5 crit multiplier with low perception, but luck and especially agility are necessary to complete harder quests. In normal you might want to instead do low SPI and max ECAL.
 
 ## 10.4
 
