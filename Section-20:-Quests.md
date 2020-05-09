@@ -82,7 +82,7 @@ As mentioned in **[20.2](#202)** different weapon types behave a little differen
 
 **A:** As dwellers fight their critical hit meter builds up, and it builds up faster with higher luck. When it reaches full a yellow check mark will appear over the enemy that dweller is attacking. Tapping it will freeze time for the critical hit mini-game. Tap the arrows closer to the center to do more damage, up to x5 bonus damage. Note that regardless of the weapon type, even those that deal AOE damage, critical hits only inflict bonus damage on the selected enemy. Higher perception makes the arrows go slower to make it easier for you. A very important mechanic is that you can save critical hits. If you see a check mark appear but in the current fight there's only weak or near dead enemies, then just don't tap the check mark. It'll keep appearing over enemies across fights until you tap it, so rather than wasting it on radroaches you can save it for a radscorpion, deathclaw, any boss enemy, or whatever is tougher.
 
-Crits build independent of fire rate meaning agility does not affect it, see **[here](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)** (the_rabidsquirel).
+Crits build independent of fire rate meaning agility does not affect it, see **[my post](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
 
 ## 20.7
 
