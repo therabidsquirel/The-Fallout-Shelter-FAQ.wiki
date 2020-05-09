@@ -4,7 +4,7 @@
 
 **A:** Here are all the main points:
 
-- Random quests found by explorers use quest mechanics, so PAL are your stats if you care about those, mostly AL. See **[20.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)** for the breakdown of SPECIAL during quests.
+- Random quests found by explorers use quest mechanics, so PAL are your stats if you care about those, agility and luck being more important. See **[20.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)** for the breakdown of SPECIAL during quests.
 
 - Endurance is by far the most important, see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on dweller health. Having high health from having leveled with high endurance will greatly increase the survivability of any explorer. Endurance also provides radiation resistance in the wasteland (only the wasteland, not in the vault or while questing), and at 11+ endurance a dweller is immune. Even with rad immunity though it's still good to give them a few RadAway in case they stumble upon a random quest and need it.
 
