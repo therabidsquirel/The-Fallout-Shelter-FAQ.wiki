@@ -20,17 +20,21 @@
 
 **Q:** *How do weapons and outfits affect exploration?*
 
-**A:** Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration. Weapons only matter during combat events in the wasteland, and the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). Weapon damage is a huge determinant in how far an explorer will make it, so try to give your explorers the best you can. If you're curious about what enemies can be encountered in the wasteland see **[here](https://en.reddit.com/r/foshelter/comments/4aqo90/so_they_couldnt_kill_a_scavengers_dog_but_a_yao/d12ywku)** for a table I made (huge thanks to TunderProsum for a lot of the information). I never got around to completing it, but the information that is there should still be accurate.
+**A:** Weapons only matter during combat events and random quests in the wasteland, and the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). Weapon damage is a huge determinant in how far an explorer will make it or how well they'll do on random quests, so try to give your explorers the best you can. See **[10.3](#103)** for a little more on the best weapon. Also, if you're curious about what enemies can be encountered in exploration see **[here](https://en.reddit.com/r/foshelter/comments/4aqo90/so_they_couldnt_kill_a_scavengers_dog_but_a_yao/d12ywku)** for a table I made (huge thanks to TunderProsum for a lot of the information). I never got around to completing it, but the information that is there should still be accurate.
+
+Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration, and **[10.4](#104)** for the breakdown on what outfits are best.
 
 ## 10.3
 
-**Q:** *What's the best weapon/outfit/pet for exploration?*
+**Q:** *What's the best weapon for exploration?*
 
-**A:** For weapon, the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). If you care about random wasteland quests though, you might want to avoid giving them an AOE weapon (see **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)**) so they can focus fire if needed.
+**A:** The more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). If you care about random wasteland quests though, you might want to avoid giving them an AOE weapon so they can focus fire if needed (see **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)** for quest weapon types).
 
-For pet, see **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival, and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability.
+## 10.4
 
-For outfit, that greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity. With E10 they only need a few RadAway, but there is a glitch that seems to happen randomly where explorers don't use RadAway (see **[16.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1610)**).
+**Q:** *What's the best outfit for exploration?*
+
+**A:** That greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity. With E10 they only need a few RadAway, but there is a glitch that seems to happen randomly where explorers don't use RadAway (see **[16.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1610)**). 11 or more endurance ensures that glitch won't affect you.
 
 The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. Agility and luck help the most with surviving, so focus those. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. Furthermore, explorers can actually find more legendary junk with maxed ECL and minimum SPIA. For low SPIA and max ECL the following is good:
 
@@ -42,37 +46,43 @@ For max SPECIAL the following is good:
 
 However, if you care about random wasteland quests, you'll want high agility and luck. Perception doesn't really matter as with a bit of practice you can still get the x5 crit multiplier with low perception, but luck and especially agility are necessary to complete harder quests. In normal you might want to instead do low SPI and max ECAL.
 
-## 10.4
+## 10.5
+
+**Q:** *What's the best pet for exploration?*
+
+**A:** See **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival (not so much in normal), and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability. You can also use Objective Completion pets on explorers to help with any exploration related objectives.
+
+## 10.6
 
 **Q:** *Is it possible to find legendaries in the wasteland?*
 
 **A:** It used to be possible and there were glitches that let you find them as well, however, **currently in the game it is 100% impossible to find legendary weapons and outfits in the wasteland**. You do however find legendary junk and recipes in the wasteland. You can sometimes find legendary weapons and outfits during high level quests, but not in random wasteland quests.
 
-## 10.5
+## 10.7
 
 **Q:** *How many explorers can I have?*
 
 **A:** 25 is the limit, plus 5 Mr. Handy robots (see **[12.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-12:-Mr.-Handy#123)**).
 
-## 10.6
+## 10.8
 
 **Q:** *How many items can an explorer carry?*
 
 **A:** 100, at which point they auto-return to the vault and you can't keep them exploring. You also can't tell them to drop all those stupid BB guns they decided would be useful. A small note, recipes for crafting do **not** count towards the carry limit. I did some testing on that **[here](https://en.reddit.com/r/foshelter/comments/4btgaf/explorer_carry_limit_does_not_include_recipes/)**. Only items that take storage space in your vault count towards the limit.
 
-## 10.7
+## 10.9
 
 **Q:** *My explorer just equipped a worse weapon/outfit they found, why did they do that?*
 
 **A:** Their definition of what's better is different from yours. For weapons, as I say in **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)**, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average. For outfits, they only look at total SPECIAL, and switch out if whatever they just found offers more total SPECIAL. So if you have someone with an outfit that provides +3 total and they find something with +5 total, they'll equip what they found. To avoid this, send explorers out with at least +5 total SPECIAL on their outfit. The highest total SPECIAL that can be found in the wasteland are +5 outfits, and they don't switch out if the total SPECIAL is tied. Switching out outfits can be a much larger pain than weapons, as they might switch out that +3E you gave them for health while they level up for some +5C pajamas they found, and you might not realize it right away. Even only a day out an explorer will probably find at least one rare outfit, and they definitely will if it's a 100 item trip, so be wary of what you give them.
 
-## 10.8
+## 10.10
 
 **Q:** *I saw my explorer find an item, but it's not in their inventory. What's going on?*
 
-**A:** They auto-equipped it (see **[10.7](#107)**), and their old weapon/outfit will be in their inventory.
+**A:** They auto-equipped it (see **[10.9](#109)**), and their old weapon/outfit will be in their inventory.
 
-## 10.9
+## 10.11
 
 **Q:** *How do encounters work in the wasteland? Are the +X% wasteland weapons and outfits pets worth it?*
 
