@@ -22,7 +22,7 @@ A common claim is that strength increases damage, not just in quests, but everyw
 
 ## 20.2
 
-**Q:** *What's the best weapon/outfit/pet for questing?*
+**Q:** *What's the best weapon for questing?*
 
 **A:** Weapons actually behave differently while questing. In exploration and the vault it's just weapon damage, but quests have an additional mechanic separating weapons into three main types:
 
@@ -38,21 +38,31 @@ Note as well that animations are usually unreliable. .32 pistols for example are
 
 For random quests, as you only have the one explorer I would advise against giving them an AOE weapon (if you want them to do random quests of course). The other types are fine. Focusing fire is even more important here due to enemies sometimes being much tougher and dwellers sometimes needing to save stimpaks and RadAway for continued exploration.
 
-For outfits refer to SPECIAL breakdown in **[20.1](#201)**. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are best. An exclusive focus on agility (Expert Jumpsuit at +7A) is probably best for the extra DPS, but spread out stats work well too, like Heavy Merc Gear (+2PL, +3A). Death's Jacket (+4 PEAL) is amazing for quests, but you can only ever get one. For random quests and explorers though you also have to consider what outfit you want for exploration. As long as an explorer has max agility and luck from training that should be sufficient for quests, letting you tailor their outfit to exploration instead (see **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)**).
+## 20.3
 
-Finally, the best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** to this:
+**Q:** *What's the best outfit for questing?*
+
+**A:** Refer to the SPECIAL breakdown in **[20.1](#201)** for details on the important stats. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are best. An exclusive focus on agility (Expert Jumpsuit at +7A) is probably best for the extra DPS, but spread out stats work well too, like Heavy Merc Gear (+2PL, +3A). Death's Jacket (+4 PEAL) is amazing for quests, but you can only ever get one.
+
+For random quests and explorers though you also have to consider what outfit you want for exploration. As long as an explorer has max agility and luck from training that should be sufficient for quests, letting you tailor their outfit to exploration instead (see **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)**).
+
+## 20.4
+
+**Q:** *What's the best pet for questing?*
+
+**A:** The best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** to this:
 
 > Health > Damage Resistance > Damage > Return Speed
 
-Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, cause some enemies and bosses in quests can be brutal even to prepared dwellers.
+Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, as some enemies and bosses in quests can be brutal even to prepared dwellers.
 
-## 20.3
+## 20.5
 
 **Q:** *How does the overseer's office work?*
 
 **A:** You must first build an overseer's office to enable questing, which is its only purpose. You can only build one of them, it has to be 2 wide, and you cannot assign any dwellers to it (though incidents can still start and spread in them). You can destroy the room even with dwellers questing, and this will not influence them at all. Destroying the room will just prevent sending dwellers on quests until it is rebuilt again, so feel free to move it even if you have questers out. As soon as you build it for the first time it forces you into a tutorial quest. While it's forcing you through the setup incidents can happen and stuff can go wrong, but because it's during a tutorial it doesn't save. Force quit the game if something bad happens during the tutorial and it will revert. It's a really good tutorial though and covers a lot of basics, so at least do that first before asking questions about questing. At level 1 the overseer's office only lets you do 1 quest at a time, but you can upgrade to do 2 then 3 quests consecutively. You can send 1-3 dwellers on a quest, and more will make it much easier obviously.
 
-## 20.4
+## 20.6
 
 **Q:** *What are the requirements for questing?*
 
@@ -68,7 +78,7 @@ Return speed affects all members of a quest while returning as they travel toget
 
 - Dweller requirements. Sometimes it limits the maximum amount of dwellers you can send to two or even one.
 
-## 20.5
+## 20.7
 
 **Q:** *How does quest combat work?*
 
@@ -76,7 +86,7 @@ Return speed affects all members of a quest while returning as they travel toget
 
 As mentioned in **[20.2](#202)** different weapon types behave a little differently, but the core of it is that dwellers attack in intervals at a set rate based on their agility and deal damage based on their weapon. All you have to do is change targets if you don't like how they auto-attack, be sure to apply stimpaks and RadAway as needed, and use crits when you deem it necessary. Be careful, as some bosses in particular can be very powerful. Boss radscorpions and deathclaws in particular can one hit level 50 dwellers if they weren't leveled with high endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**).
 
-## 20.6
+## 20.8
 
 **Q:** *How do critical hits work?*
 
@@ -84,7 +94,7 @@ As mentioned in **[20.2](#202)** different weapon types behave a little differen
 
 Crits build independent of fire rate meaning agility does not affect it, see **[my post](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
 
-## 20.7
+## 20.9
 
 **Q:** *How do random quests with explorers work?*
 
@@ -92,13 +102,13 @@ Crits build independent of fire rate meaning agility does not affect it, see **[
 
 If you accept, then at this point everything functions like a quest. The explorable area will only ever be one to a few rooms, but enemies can still be very tough, sometimes tougher than normal quests. During the quest you can swap gear out on the explorer with anything they found up until that point, but be sure they're equipped with what you want them to explore with before you end the quest. Random quests are harder the higher the level of the explorer, but they also reward more, and random quests can reward very well. You might need to use a good number of stimpaks and RadAway, so for this reason it is advised that even if your explorers have 11+ endurance for exploration rad immunity that they still carry some RadAway in case they get a random quest. If they succeed at the quest they will add what they found to their inventory and keep exploring (or auto-return if it put them at the limit).
 
-## 20.8
+## 20.10
 
 **Q:** *What if I give up on a quest or any dwellers die during one?*
 
 **A:** If you give up or have everyone die before completing a quest then you don't keep anything you found. You only keep stuff if you complete the objective, it's all or nothing. If a dweller dies you can revive them as per usual after the quest if you want, and if all dwellers die you can choose to revive them and either retry the quest or head home. Death is of course still permanent in survival, so if a dweller dies in a quest, random or not, it's over for them. If there's still a party member left alive after a quest in survival they can carry the gear of their dead comrades back, but if all of them die you lose everything they had. Like with exploration though you can equip pets on them and the pets will return with what they had equipped, so you only lose the dweller(s).
 
-## 20.9
+## 20.11
 
 **Q:** *Why didn't I get the reward from a quest?*
 
@@ -106,7 +116,7 @@ If you accept, then at this point everything functions like a quest. The explora
 
 Also keep in mind that a lot of the time the rewards for quests have to be looted. The reward will be in the same room where the objective is completed, but it's still a very good idea to loot every single shining object and dead enemy. You can often find stimpaks and RadAway in loot too, and especially in the case of random quests that can really help.
 
-## 20.10
+## 20.12
 
 **Q:** *What determines how hard a quest is?*
 
@@ -114,13 +124,13 @@ Also keep in mind that a lot of the time the rewards for quests have to be loote
 
 For normal quests it's the listed required level. A required level in the single digits will be able to be done with low level dwellers and weak weapons, while a level 50 quest means whoever you're sending should definitely be prepared.
 
-## 20.11
+## 20.13
 
 **Q:** *How many stimpaks and RadAway can questers carry?*
 
 **A:** Regardless of how many dwellers are in a quest group, you can only give them a max of 25 each (like with explorers). If you find more in loot though during the quest it can go over, and they can carry as many stimpaks and RadAway as they can find.
 
-## 20.12
+## 20.14
 
 **Q:** *Why are some enemies really strong?*
 
@@ -162,25 +172,25 @@ For normal quests it's the listed required level. A required level in the single
 
     - The special attack involves raising its arms above it as an orange glow appears, which will causes its next attack to deal massive damage. This is one of two strongest attacks in the game and can one hit full health dwellers that don't have good max health (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Having at least E13 leveled questers is a very good idea, as is healing the target of the boss to full before being hit.
 
-## 20.13
+## 20.15
 
 **Q:** *Can I affect which dwellers are attacked more?*
 
 **A:** There doesn't appear to be a way, no. It seems like if there are a different amount of enemies in the room compared to your dwellers that the enemy targeting is random.
 
-## 20.14
+## 20.16
 
 **Q:** *What random wasteland quests are worth it?*
 
 **A:** Check out my post **[here](https://en.reddit.com/r/foshelter/comments/4y3aia/random_wasteland_quests_detailed/)** for a loot summary for all of them.
 
-## 20.15
+## 20.17
 
 **Q:** *Is there somewhere I can easily find the answers for the trivia questions in the Game Show Gauntlet weekly quest?*
 
 **A:** A good compilation of questions with answers is **[here](https://en.reddit.com/r/foshelter/comments/50iljr/game_show_gauntlet_question_bank/)** (istril).
 
-## 20.16
+## 20.18
 
 **Q:** *Does what I pick in a dialogue choice matter?*
 
@@ -190,9 +200,9 @@ For normal quests it's the listed required level. A required level in the single
 
 - Fight or not: You'll come across an NPC and the choices will clearly be friendly to them or start a fight. Something like you'll come across a ghoul and they'll tell you they're friendly, and you'll have choices like "Cool, let's be friends!" and "I don't care, I hate ghouls." I'm not even exaggerating that much, they really do make it obvious.
 
-- Answer the question: I think this only applies to the trivia questions in the Game Show Gauntlet weekly quest. Answer correctly and you'll get a reward, but pick a wrong answer and you'll have to fight. For a list of questions with answers see **[20.15](#2015)**.
+- Answer the question: I think this only applies to the trivia questions in the Game Show Gauntlet weekly quest. Answer correctly and you'll get a reward, but pick a wrong answer and you'll have to fight. For a list of questions with answers see **[20.17](#2017)**.
 
-## 20.17
+## 20.19
 
 **Q:** *Why can I only send one or two questing teams out, I thought the max was three?*
 
