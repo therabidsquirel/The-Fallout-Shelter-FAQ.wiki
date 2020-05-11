@@ -28,7 +28,7 @@ The one exception is quests (including random wasteland quests explorers find, b
 
 - For exploration it becomes a much more difficult question, so see **[10.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#104)** for that.
 
-- Questing isn't nearly as complicated for best SPECIAL compared to exploration, (check out **[20.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#203)**) for the shorter rundown.
+- Questing isn't nearly as complicated for best SPECIAL compared to exploration, check out **[20.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#203)** for the shorter rundown.
 
 ## 7.4
 
