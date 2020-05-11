@@ -6,15 +6,29 @@
 
 ## 7.2
 
-**Q:** *What's the highest damage weapon?*
+**Q:** *What's the best weapon?*
 
-**A:** Dragon's Maw at 22-29 damage. It's craftable only though, so if you're looking for the strongest weapon you can get from a lunchbox it'd be the third strongest weapon in the game, the MIRV at 22-27 damage. The Fire Hydrant Bat at 19-31 is second strongest, is craftable only (though one is a reward for the "Duo of Destruction: Glowing Radscorpions" quest), and is the strongest melee weapon.
+**A:** Almost always that's whatever is the highest damage. The top three are:
+
+- Dragon's Maw at 22-29 damage (25.5 average). Craftable only.
+
+- Fire Hydrant Bat at 19-31 damage (25 average). Craftable only, except for one that's a reward for the "Duo of Destruction: Glowing Radscorpions" quest.
+
+- MIRV at 22-27 damage (24.5 average). Craftable or obtainable from lunchbox.
+
+The one exception is quests (including random wasteland quests explorers find, but not exploration itself). Quests introduce the extra mechanic of how weapons deal their damage. See **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)** for the breakdown of weapons in quests.
 
 ## 7.3
 
 **Q:** *What's the best outfit?*
 
-**A:** The answer to that depends on what the dweller is doing, as outfits only provide SPECIAL bonuses. For the wasteland it becomes a much more difficult question, so see **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** for that. Questing isn't near as complicated for best SPECIAL compared to exploration, but it still isn't straightforward (check out **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)**). In the vault, outfits that provide more in a single SPECIAL are almost always more useful than outfits that provide less spread out over multiple SPECIAL. There's an outfit for each kind of SPECIAL that provides a bonus to just that stat, and each comes in three forms, common (+3), rare (+5), and legendary (+7). You'll likely start trying to get everyone +3 outfits depending on the room they're working in, then +5, and only much later in the game when you're able to craft legendaries with ease will you really work towards those +7 outfits. See **[2.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#21)** for a quick breakdown of SPECIAL.
+**A:** The answer to that depends on what the dweller is doing, as outfits only provide SPECIAL bonuses:
+
+- In the vault, outfits that provide more in a single SPECIAL are almost always more useful than outfits that provide less spread out over multiple SPECIAL. There's an outfit for each kind of SPECIAL that provides a bonus to just that stat, and each comes in three forms, common (+3), rare (+5), and legendary (+7). You'll likely start trying to get everyone +3 outfits depending on the room they're working in, then +5, and only much later in the game when you're able to craft legendaries with ease will you really work towards those +7 outfits. See **[2.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#21)** for a quick breakdown of SPECIAL.
+
+- For exploration it becomes a much more difficult question, so see **[10.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#104)** for that.
+
+- Questing isn't nearly as complicated for best SPECIAL compared to exploration, (check out **[20.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#203)**) for the shorter rundown.
 
 ## 7.4
 
@@ -24,9 +38,11 @@
 
 ## 7.5
 
-**Q:** *Do outfits affect training or combat in the vault, or provide armor or damage resistance?*
+**Q:** *Do outfits affect training or combat in the vault? Do they provide armor or damage/radiation resistance?*
 
-**A:** No to all of that.
+**A:** No to all of that. Endurance does affect health, which of course matters for vault combat, but endurance itself doesn't have a direct effect (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for health). Endurance is useless on level 50 dwellers in the vault as their max health is set at that point, unless of course they're in a room that needs it like bottlers or a crafting room.
+
+There are only two cases of resistance in the game. One is obvious, Damage Resistance pets, they work anywhere. The other is rad resistance in exploration only (not vault or quests). Endurance increases exploration rad resistance, with immunity occurring at 11+ endurance. Despite what you'd think, and what makes logical sense, power armor provides no extra protection from anything and is no different than someone wearing pajamas. All that matters for outfit is their SPECIAL bonus.
 
 ## 7.6
 
