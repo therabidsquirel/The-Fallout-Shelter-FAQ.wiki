@@ -44,17 +44,19 @@ For random quests, as you only have the one explorer I would advise against givi
 
 **A:** Refer to the SPECIAL breakdown in **[20.1](#201)** for details on the important stats. Endurance is only necessary while leveling up, so for level 50 questers outfits that focus PAL are best. An exclusive focus on agility (Expert Jumpsuit at +7A) is probably best for the extra DPS, but spread out stats work well too, like Heavy Merc Gear (+2PL, +3A). Death's Jacket (+4 PEAL) is amazing for quests, but you can only ever get one.
 
-For random quests and explorers though you also have to consider what outfit you want for exploration. As long as an explorer has max agility and luck from training that should be sufficient for quests, letting you tailor their outfit to exploration instead (see **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)**).
+For random quests and explorers though you also have to consider what outfit you want for exploration. As long as an explorer has max agility and luck from training that should be sufficient for quests, letting you tailor their outfit to exploration instead (see **[10.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#104)**).
 
 ## 20.4
 
 **Q:** *What's the best pet for questing?*
 
-**A:** The best pets are similar to the best pets for explorers. I would reorganize the breakdown from **[10.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#103)** to this:
+**A:** The best pets are similar to the best pets for explorers. Anything that helps a quester stay alive is very useful, as some bosses on quests can hit ridiculously hard. I'd break the most useful down like this:
 
 > Health > Damage Resistance > Damage > Return Speed
 
-Return speed affects all members of a quest while returning as they travel together (bonuses don't stack though, only the highest is used, see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**). Really any pet that makes a dweller tougher is good, as some enemies and bosses in quests can be brutal even to prepared dwellers.
+Return speed affects all members of a quest while returning (as they have to travel together). Bonuses don't stack though, only the highest is used, see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)** on pet stacking.
+
+Any kind of pet does also provide a very small damage bonus on quests. The only source for this is one of the game's loading screen tips, but I don't think anyone's ever done an analysis on it. As far as I've seen it's not really noticeable, but if you've got extra pets you have nothing else to use for it wouldn't hurt to give them to questers. Unlike in the vault where rooms can only have a number of pets equal to half the room's dweller capacity, every member on a quest team can have a pet.
 
 ## 20.5
 
