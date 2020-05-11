@@ -2,7 +2,7 @@
 
 **Q:** *How do I get Bottle and Cappy to visit my vault?*
 
-**A:** There was a limited time only quest chain of five quests to find them, and completing the quest chain will cause them to visit your vault. If you've done that then they will randomly visit your vault every once in a while. If you just sit in the game they'll visit after a little while.
+**A:** There is a limited time only quest chain of five quests to find them, and completing the quest chain will cause them to visit your vault. I'm not entirely sure what "limited time" means in this instance, as the quest seems to always be available. If you've done that then they will randomly visit your vault every once in a while whenever you're in the game.
 
 ## 21.2
 
@@ -12,4 +12,4 @@
 
 For the duration of their visit they also provide a temporary +20% happiness boost to everyone in the vault. If a dweller was higher than 80% happiness before the visit (including 100%) they will return to exactly what they were before (unlike the small bonus from radio rooms).
 
-Unfortunately, as they open the vault door when they enter and leave, they are capable of triggering exterior incidents like deathclaws (if you have the population to trigger them of course). You cannot refuse their entry or stop them from coming, so just be extra prepared for attacks.
+Unfortunately, as they open the vault door when they enter and leave, they are capable of triggering exterior incidents like deathclaws (if you have the population to trigger them of course). You cannot refuse their entry or stop them from coming, once you've done their quests they will forever visit your vault with no way to influence it. Them opening the door probably won't be a problem for you anyway, but just so you're aware.
