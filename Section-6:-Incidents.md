@@ -28,6 +28,8 @@ Radscorpions are the exception to this though. They appear randomly like the oth
 
 **A:** Mole rats can appear in any room that is touching any amount of dirt, **except** if it's the dirt that is above the buildable area of the vault. The room itself has to be directly touching dirt, so having elevators in the way blocks it (as incidents can't appear in elevators). Here's an **[example screenshot](http://i.stack.imgur.com/jEdwR.jpg)** (codyman144) of what that might look like.
 
+*However*, I wouldn't recommend mole rat proofing. You might find a lot of discussion about how great it is, but radscorpions weren't added into the game until much later. For a while mole rats were the hardest internal incident, and the only one that drained power. Back then it was great, but with unpreventable and much deadlier radscorpions, mole rat proofing is a lot of extra work (and sacrificing aesthetic) for not much payoff. It might even make things worse by making radscorpions more common, since mole rats can't happen, though I can only say "might" because I don't think I've ever seen any data on it. Either way, if you can deal with radscorpions, you can very likely deal with mole rats.
+
 ## 6.5
 
 **Q:** *My vault just got wiped by (insert incident here), what the hell?*
