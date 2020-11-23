@@ -213,3 +213,17 @@ For normal quests it's the listed required level. A required level in the single
 Room|Level 1|Level 2|Level 3
 :---|:---|:---|:---
 Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
+
+## 20.20
+
+**Q:** *What are quest clues?*
+
+**A:** They're an item you can find on any quests, though they're insanely rare. If one of your teams finds one, when they get back to your vault and you collect them one of five hidden quests will be added to your quest list. They all offer the best loot of any quests by far, and are also some of the hardest quests, all rated level 50. The five are:
+
+- Factory Floor of Fear
+- The Mystery of Vault 666
+- Vault 789
+- Welcome to Paradise
+- With Friends Like These
+
+There is however a guaranteed quest clue as one of the rewards at the very end of the Horsemen of the Post-Apocalypse questline. You're on your own for the other four though, and good luck finding even one, they're that rare.
