@@ -4,7 +4,7 @@
 
 **A:** Yes, but you have limited control. There are only two methods of influencing SPECIAL, one being the chance at getting rare/legendary children with high stat parents (see **[5.4](#54)**), and the other being stat inheritance. Children will always have a "primary" stat, one that just starts off higher than any others. With common children for example this will be the stat that starts at 3 while the others have 2 or 1. Children inherit the primary stat from either parent at a 50/50 chance. The primary stat of the parent is whatever their highest stat is at the time of conception (outfits not included). If a parent has multiple stats tied for highest, the game has a built-in priority list that you can't change that it uses to break the tie, as follows:
 
-Intelligence > Charisma > Luck > Endurance > Agility > Perception > Strength
+> Intelligence > Charisma > Luck > Endurance > Agility > Perception > Strength
 
 This means for example that dwellers with all stats tied, like at max SPECIAL, have intelligence as their primary stat that their child can inherit. For further example, say a max SPECIAL dweller breeds with a dweller that has a SPECIAL distribution of S6-P6-E6-C1-I2-A6-L6. The child's primary stat will be either intelligence from the former parent, or luck from the latter parent.
 
