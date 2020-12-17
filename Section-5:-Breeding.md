@@ -2,7 +2,13 @@
 
 **Q:** *Can I control SPECIALs in the children I breed?*
 
-**A:** Yes, but you have limited control. Basically, it checks the "primary" stats of the parents first. Whatever stat (or stats if tied) is highest for a parent is considered their primary stat, and outfits are **not** included in this case. Taking the primary stats of both parents into account, it then makes the highest stat of the child one of the primary stats of one of the parents. For example, if you breed a father with 5 strength and a mother with 3 agility and 3 luck, the child has an equal chance of having their highest stat be S, A, or L. **[This](https://www.reddit.com/r/foshelter/comments/3jdiao/special_inheritance_and_super_children_vaulttec/)** (IHaveACrystalBall) is a very old post that explains SPECIAL inheritance in full detail, but the mechanics shouldn't have changed since.
+**A:** Yes, but you have limited control. There are only two methods of influencing SPECIAL, one being the chance at getting rare/legendary children with high stat parents (see **[5.4](#54)**), and the other being stat inheritance. Children will always have a "primary" stat, one that just starts off higher than any others. With common children for example this will be the stat that starts at 3 while the others have 2 or 1. Children inherit the primary stat from either parent at a 50/50 chance. The primary stat of the parent is whatever their highest stat is at the time of conception (outfits not included). If a parent has multiple stats tied for highest, the game has a built-in priority list that you can't change that it uses to break the tie, as follows:
+
+Intelligence > Charisma > Luck > Endurance > Agility > Perception > Strength
+
+This means for example that dwellers with all stats tied, like at max SPECIAL, have intelligence as their primary stat that their child can inherit. For further example, say a max SPECIAL dweller breeds with a dweller that has a SPECIAL distribution of S6-P6-E6-C1-I2-A6-L6. The child's primary stat will be either intelligence from the former parent, or luck from the latter parent.
+
+Thanks to omegaoutlier for testing outlined in **[this post](https://www.reddit.com/r/foshelter/comments/kdprr6/can_you_stop_the_charisma_child_meatgrinder/)** on finding the priority order of stats in the event of ties.
 
 ## 5.2
 
@@ -62,3 +68,5 @@ If `value` is in the interval [0.85, 0.95) the child will be rare, while if it i
     max = (70 + 70 - 14) / 126 = 1
 
 This means `value` will be a random number within the interval [0.25, 1). If we look at the possibilities to the hundredth place, 5 are 0.95 or higher, so 5 of 75 possibilities is ~6.67%. Likewise there are 10 possibilities in the interval [0.85, 0.95), so 10 of 75 possibilities is ~13.33%. From these formulae we can also see where the 122+ for rare and 134+ for legendary comes from. The math is less clean at anything but max SPECIAL due to the formula for `max`, but it does check out.
+
+**[This](https://www.reddit.com/r/foshelter/comments/3jdiao/special_inheritance_and_super_children_vaulttec/)** (IHaveACrystalBall) is a very old post that covers it and more in full detail, but the mechanics shouldn't have changed since.
