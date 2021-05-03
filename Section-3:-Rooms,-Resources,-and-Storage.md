@@ -104,7 +104,7 @@ Once you're finally in the clear, expand slowly. Following the rule of thumb I l
 
 Room|Level 1|Level 2|Level 3
 :---|:---|:---|:---
+Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
 Weapon Workshop|22 to unlock|45 to upgrade|75 to upgrade
 Outfit Workshop|32 to unlock|55 to upgrade|90 to upgrade
 Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
-Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
