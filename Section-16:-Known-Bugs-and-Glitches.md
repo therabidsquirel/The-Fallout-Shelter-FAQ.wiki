@@ -20,7 +20,7 @@
 
 **Q:** *Why have my achievements stopped tracking progress?*
 
-**A:**  This is another common glitch that has been in the game since day one, and another glitch that has no known conclusive cause or fix. To clarify, achievements are different from objectives. Objectives are the tasks that give you rewards for completing them, while achievements are for Google Play Games (Android), Game Center (iOS), and now Xbox One and Steam achievements of course (Bethesda Launcher version has no achievements). Just keep playing the game and hope you eventually get them.
+**A:**  This is another common glitch that has been in the game since day one, and another glitch that has no known conclusive cause or fix. To clarify, achievements are different from objectives. Objectives are the tasks that give you rewards for completing them, while achievements are for Google Play Games (Android), Game Center (iOS), Xbox One and Steam achievements, and PS4 trophies (Bethesda Launcher and Switch versions have no achievements). Just keep playing the game and hope you eventually get them.
 
 ## 16.5
 
@@ -63,3 +63,9 @@
 **Q:** *I'm on Android and the game won't go completely fullscreen, are there any fixes?*
 
 **A:** Some people have run into this issue, and report that changing from swipe navigation to button navigation helps somewhat. For more information and pictures **[see here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/3)**.
+
+## 16.12
+
+**Q:** *I'm playing a mobile version and my ad timer is ridiculously high. Why do I have to wait hundreds or thousands of hours for the next one?*
+
+**A:** This is an incredibly common glitch, and has been posted about many, many times on the game's subreddits. I have yet to see a definitive cause for it, though it might be related to another glitch of quests failing to load. While some people report the ad timer fixes itself randomly sometimes, the only fix I know of unfortunately is reinstalling the game. Make sure you back up your saves before reinstalling (see **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**).
