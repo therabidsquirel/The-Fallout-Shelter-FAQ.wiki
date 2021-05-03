@@ -50,13 +50,13 @@
 
 **Q:** *Should I upgrade rooms first then merge them, or merge first then upgrade?*
 
-**A:** You'll save a lot of caps if you merge first then upgrade.
+**A:** You'll save a lot of caps if you merge first then upgrade, but other than that it doesn't matter.
 
 ## 3.10
 
 **Q:** *How do room rushes work?*
 
-**A:** Changed in the version 1.5 update, the chance for rush failure now follows this formula:
+**A:** Changed a long time ago in the version 1.5 update, the chance for rush failure now follows this formula:
 
 > 40 - 1.5(average room stat + average luck), minimum 10%
 
