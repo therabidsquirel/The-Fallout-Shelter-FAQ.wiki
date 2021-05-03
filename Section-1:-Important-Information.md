@@ -114,7 +114,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 - If the .sav is there, try moving it somewhere else for safety and then rename the .sav.bkp to just .sav.
 
-- If you're on Windows, you can try opening the Bethesda launcher and clicking options then "Validate Files", or on Steam opening "Properties -> Local Files" and selecting "Verify integrity of game files". If it's a problem with the game and not your save this could fix it.
+- If you're on a PC, you can try opening the Bethesda launcher and clicking options then "Validate Files", or on Steam opening "Properties -> Local Files" and selecting "Verify integrity of game files". If it's a problem with the game and not your save this could fix it.
 
 - If that also doesn't work you can try completely uninstalling then reinstalling the game (backup the saves and backups first though, as the folder they're in could get removed during uninstall depending on your platform).
 
