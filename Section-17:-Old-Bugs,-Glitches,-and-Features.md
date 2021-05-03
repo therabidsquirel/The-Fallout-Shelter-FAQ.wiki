@@ -2,7 +2,7 @@
 
 **Q:** *What's the point of this section?*
 
-**A:** Information for this game is sometimes hard to find, so as a result people sometimes see outdated things without knowing they're outdated. This is to let you know what is outdated so you don't spend hours trying to replicate an old glitch you saw.
+**A:** Information for this game is sometimes hard to find, so as a result people sometimes see outdated things without knowing they're outdated. This is to let you know of a few outdated things so you don't spend hours trying to replicate an old glitch you saw.
 
 ## 17.2
 
@@ -20,4 +20,4 @@
 
 **Q:** *I see a lot of mention in old threads about the NGD, what's that?*
 
-**A:** The National Guard Depot, a fixed time event in the wasteland occurring at roughly 60 hours out. It used to have a small chance of awarding legendary weapons and outfits, which is why everyone talked about it back then. It no longer does though, and in general it is no longer possible to find legendary weapons and outfits in the wasteland. Crafting and lunchboxes are your only hope, or maybe if you get lucky during quests.
+**A:** The National Guard Depot, a fixed time event in the wasteland occurring at roughly 60 hours out. It used to have a small chance of awarding legendary weapons and outfits, and since this was also before crafting was added to the game, everyone talked about it back then as it was the only reliable way to get legendaries. It no longer awards legendaries, and it is no longer possible to find legendary weapons and outfits in the wasteland period. Crafting and lunchboxes are your only hope, or maybe if you get lucky during quests.
