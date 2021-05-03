@@ -138,7 +138,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 - **[Vault 777 (Survival)](http://i.imgur.com/2eJjWKM.jpg)**
 
-Both screenshots are as of game version 1.9. Here's my **[vault list](http://i.imgur.com/PmijnQL.jpg)** so you can see they are actually different vaults despite looking almost identical. I loved the layout I eventually settled on in my normal vault, so when I eventually started survival I stuck with it.
+Both screenshots are as of game version 1.9. I've made a few changes since, but they're small enough that I don't want to take the screenshots again. Here's my **[vault list](http://i.imgur.com/PmijnQL.jpg)** so you can see they are actually different vaults despite looking almost identical. I loved the layout I eventually settled on in my normal vault, so when I eventually started survival I stuck with it.
 
 Both have the same operational population of 183 with extras being legendary dwellers I've gotten and am collecting (in the radio rooms), throwing out any duplicates. Don't think you need to have close to 200 dwellers to man an end game vault though, in fact you can easily do it with less than 100. A good chunk of those 183 I could evict without any problems. 18 are breeders (3 males and 15 females) that I used to use for pregnancy-related objective grinding, but I stopped getting those objectives a while ago and just haven't bothered to remove the dwellers even though they currently do nothing. I've got 36 crafters and could very easily cut 12. I'm also producing an abundance of resources and could cut back in all departments easily. Having as many dwellers as I do is absolutely excessive for my needs, but I consider having a near fully populated vault an end game goal for myself.
 
