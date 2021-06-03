@@ -46,6 +46,8 @@
 
 **A:** Almost all of them. Almost all rooms are more efficient at 3 wide compared to 1 or 2 wide. The only exceptions are medbays and science labs, where the production per tile is most efficient at 2 wide. Also for medbays and science labs, storage is the same per room tile (10 each) regardless of how wide the room is or how upgraded it is. For both of these reasons, since per floor you can only fit two 3 wides and one 2 wide, it's efficient to make the 2 wides on you floors medbays and science labs.
 
+Merging rooms does make interior incidents harder, but this is mostly offset by being able to put more dwellers in the room. As long as your rooms are full or near-full this shouldn't matter. Unlike in **[3.7](#37)** where I recommend not upgrading rooms in the early game, feel free to merge rooms whenever.
+
 ## 3.9
 
 **Q:** *Should I upgrade rooms first then merge them, or merge first then upgrade?*
