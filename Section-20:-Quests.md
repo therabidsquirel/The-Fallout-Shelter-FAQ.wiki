@@ -218,7 +218,7 @@ Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
 
 **Q:** *What are quest clues?*
 
-**A:** They're an item you can find on any quests, though they're insanely rare. If one of your teams finds one, when they get back to your vault and you collect them one of five hidden quests will be added to your quest list. They all offer the best loot of any quests by far, and are also some of the hardest quests. The five are:
+**A:** They're an item you can find on any quests, though they're insanely rare. If one of your teams finds one, then when they get back to your vault and you collect them one of five hidden quests will be added to your quest list. They all offer the best loot of any quests by far, and are also some of the hardest quests. The five are:
 
 - Factory Floor of Fear
 - The Mystery of Vault 666
