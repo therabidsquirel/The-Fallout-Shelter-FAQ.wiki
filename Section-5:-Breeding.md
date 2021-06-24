@@ -2,13 +2,13 @@
 
 **Q:** *Can I control SPECIALs in the children I breed?*
 
-**A:** Yes, but you have limited control. There are only two methods of influencing SPECIAL, one being the chance at getting rare/legendary children with high stat parents (see **[5.4](#54)**), and the other being stat inheritance. Children will always have a "primary" stat, one that just starts off higher than any others. With common children for example this will be the stat that starts at 3 while the others have 2 or 1. Children inherit the primary stat from either parent at a 50/50 chance. The primary stat of the parent is whatever their highest stat is at the time of conception (outfits not included). If a parent has multiple stats tied for highest, the game has a built-in priority list that you can't change that it uses to break the tie, as follows:
+**A:** Yes, but you have limited control. There are only two methods of influencing SPECIAL, one being the chance at getting rare/legendary children with high stat parents (see **[5.4](#54)**), and the other being highest stat inheritance. Children will always have a "primary" stat, one that just starts off higher than any others. It does not change their total SPECIAL, just which is highest with the points they have. With common children for example this will be the stat that starts at 3 while the others have 2 or 1. Children inherit the primary stat from either parent at a 50/50 chance. The primary stat of the parent is whatever their highest stat is at the time of conception (outfits not included).
 
-> Intelligence > Charisma > Luck > Endurance > Agility > Perception > Strength
+If a parent has multiple stats tied for highest, the game has a built-in algorithm for determining which stat it considers to be the highest for that dweller. While it is deterministic, there unfortunately doesn't seem to be an easy pattern to it, as it seems to depend on the specific combination of tied stats. For example, dwellers with every stat tied (like max SPECIAL) pass on intelligence to their kids. Dwellers with SPIAL tied for highest though pass on agility to their kids, while dwellers with IAL tied for highest pass on intelligence. In all three examples both agility and intelligence are tied, yet which one is considered highest changes based on the other stats that are tied.
 
-This means for example that dwellers with all stats tied, like at max SPECIAL, have intelligence as their primary stat that their child can inherit. For further example, say a max SPECIAL dweller breeds with a dweller that has a SPECIAL distribution of S6-P6-E6-C1-I2-A6-L6. The child's primary stat will be either intelligence from the former parent, or luck from the latter parent.
+It's possible there is some pattern to it, but as there are 120 different combinations of 2-7 stats, that's a whole lot of possibilities to check. It used to be thought that stats had a hierarchy about which wins in ties, and that intelligence for example was at the top and always won, but you can experimentally prove that wrong with the example in the previous paragraph. If anyone knows anything more about this, please let me know.
 
-Thanks to omegaoutlier for testing outlined in **[this post](https://www.reddit.com/r/foshelter/comments/kdprr6/can_you_stop_the_charisma_child_meatgrinder/)** on finding the priority order of stats in the event of ties.
+All this means is that if you really want to control which stat is highest in your kids, you might be better off just ensuring the parents have that stat at least 1 higher than everything else.
 
 ## 5.2
 
