@@ -89,3 +89,9 @@ However, if you care about random wasteland quests, you'll want high agility and
 **A:** Short version, Wasteland Weapons and Outfits pets are **not** worth it.
 
 Basically there are two kinds of events, fixed and repeatable. Repeatable occur roughly every 60 minutes, while fixed occur at fixed times of course. The fixed events have a specific SPECIAL stat associated with them, and the higher that explorer's stat the better the chance of getting a weapon, outfit, or recipe. The hourly event is a guaranteed find. Wasteland Weapons and Outfits pets add their percent chance of getting a second item if an explorer succeeds at an event, so because there are so many events for weapons and outfits during a trip the pet will get an explorer a lot more of each, meaning they hit 100 items and auto-return much sooner. The chance of getting legendary recipes and good rares is highest the further out you are, so if you want the good stuff don't use this pet. The pet is really only good at the start of the game when you're just looking for anything from the wasteland.
+
+## 10.12
+
+**Q:** *How does finding junk in the wasteland work? Are +X% wasteland junk pets worth it?*
+
+**A:** See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)**.
