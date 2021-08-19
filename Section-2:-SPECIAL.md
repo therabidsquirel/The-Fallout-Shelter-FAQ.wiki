@@ -2,21 +2,18 @@
 
 **Q:** *How do SPECIALs affect gameplay?*
 
-**A:** They have a huge effect on explorers in the wasteland, see **[10.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#101)** for that. Endurance gives dwellers more health when they level up, see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for the details there. Beyond that SPECIALs only affect a dweller's performance in a room, see **[3.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-3:-Rooms,-Resources,-and-Storage#31)** for that and **[9.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#91)** for crafting specifically. Questing makes use of SPECIAL in a different way as well, so check out **[20.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)** for that. Especially if you're looking at older posts you'll probably see mention of various SPECIAL affecting combat in the vault. This is not true, SPECIALs do **not** affect combat in the vault (**[2.6](#26)**). The only thing that matters is weapon damage and health (meaning endurance has an indirect effect), see **[6.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#61)** for more details on that. Here's a quick breakdown of what each is good for:
+**A:** Here's a table, links provided within are for further reading:
 
-- *S:* Wasteland, crafting, power rooms (power generator and nuclear reactor)
-
-- *P:* Wasteland, crafting, questing, water rooms (water treatment and purification)
-
-- *E:* Wasteland, crafting, dweller health, Nuka-Cola bottlers
-
-- *C:* Wasteland, crafting, living quarters, radio rooms, barbershops
-
-- *I:* Wasteland, crafting, medbays, science labs
-
-- *A:* Wasteland, crafting, questing, food rooms (diner and garden)
-
-- *L:* Wasteland, crafting, questing, more caps and better rush chance from rooms
+SPECIAL | Global Effects | **[Vault Effects](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-3:-Rooms,-Resources,-and-Storage#31)** | **[Exploration Effects](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#101)** | **[Quest Effects](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)**
+:---|:---|:---|:---|:---
+All | | **[Crafting](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#91)** | Survivability<br/>Finding items |
+Strength | | Power generator (power)<br/>Nuclear reactor (power) | |
+Perception | | Water treatment (water)<br/>Water purification (water) | Huge contribution to finding weapons/outfits/recipes | Crit arrow speed
+Endurance | **[Dweller health](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** | Nuka-Cola bottler (food/water) | Rad resistance (immunity at 11+)<br/>Legendary junk (normal difficulty) |
+Charisma | | Living quarters<br/>Radio room<br/>Barbershop | Legendary junk (normal difficulty) |
+Intelligence | | Medbay (stimpaks)<br/>Science lab (RadAway) | |
+Agility | | Diner (food)<br/>Garden (food) | Huge contribution to survivability | Attack rate
+Luck | | Rush chance<br/>Chance for caps | Huge contribution to survivability<br/>Finding caps<br/>Legendary junk (normal difficulty) | Crit build rate
 
 ## 2.2
 
