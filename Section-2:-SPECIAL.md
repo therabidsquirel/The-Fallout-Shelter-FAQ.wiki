@@ -6,14 +6,14 @@
 
 SPECIAL | Global Effects | **[Vault Effects](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-3:-Rooms,-Resources,-and-Storage#31)** | **[Exploration Effects](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#101)** | **[Quest Effects](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#201)**
 :---|:---|:---|:---|:---
-All | | **[Crafting](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#91)** | Survivability<br/>Finding items |
-Strength | | Power generator (power)<br/>Nuclear reactor (power) | |
-Perception | | Water treatment (water)<br/>Water purification (water) | Huge contribution to finding weapons/outfits/recipes | Crit arrow speed
-Endurance | **[Dweller health](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** | Nuka-Cola bottler (food/water) | Rad resistance (immunity at 11+)<br/>Legendary junk (normal difficulty) |
-Charisma | | Living quarters<br/>Radio room<br/>Barbershop | Legendary junk (normal difficulty) |
-Intelligence | | Medbay (stimpaks)<br/>Science lab (RadAway) | |
-Agility | | Diner (food)<br/>Garden (food) | Huge contribution to survivability | Attack rate
-Luck | | Rush chance<br/>Chance for caps | Huge contribution to survivability<br/>Finding caps<br/>Legendary junk (normal difficulty) | Crit build rate
+All | | **[Crafting](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#91)** | <ul><li>Survivability</li><li>Finding items</li></ul> |
+Strength | | <ul><li>Power generator (power)</li><li>Nuclear reactor (power)</li></ul> | |
+Perception | | <ul><li>Water treatment (water)</li><li>Water purification (water)</li></ul> | Huge contribution to finding weapons/outfits/recipes | Crit arrow speed
+Endurance | **[Dweller health](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** | Nuka-Cola bottler (food/water) | <ul><li>Rad resistance (immunity at 11+)</li><li>Legendary junk (normal difficulty)</li></ul> |
+Charisma | | <ul><li>Living quarters</li><li>Radio room</li><li>Barbershop</li></ul> | Legendary junk (normal difficulty) |
+Intelligence | | <ul><li>Medbay (stimpaks)</li><li>Science lab (RadAway)</li></ul> | |
+Agility | | <ul><li>Diner (food)</li><li>Garden (food)</li></ul> | Huge contribution to survivability | Attack rate
+Luck | | <ul><li>Rush chance</li><li>Chance for caps</li></ul> | <ul><li>Huge contribution to survivability</li><li>Finding caps</li><li>Legendary junk (normal difficulty)</li></ul> | Crit build rate
 
 ## 2.2
 
