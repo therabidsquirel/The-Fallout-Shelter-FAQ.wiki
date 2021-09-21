@@ -58,11 +58,11 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **A:** Yes:
 
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. Among many features it includes a button to return all explorers from the wasteland, and a button to fix the game if you've messed with time.
+- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. Among many features it includes a button to return all explorers from the wasteland, and a button to fix the game if you've messed with time. You could also use the web-based editors mentioned in the Bethesda Launcher method.
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
-- *Bethesda Launcher:* robot9706's **[Windows save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. rakion99's **[save editor](https://rakion99.github.io/shelter-editor/)** is a good and reliable option for a web-based editor. It doesn't have all of the features of robot9706's, but it still has a lot. It also has a JSON decrypt/encrypt if you want to manually edit things yourself.
+- *Bethesda Launcher:* robot9706 also has a version of their **[save editor for Windows](http://robot9706.github.io/FSSE/)**, similar to their Android one. I also know of two web-based editors, **[rakion99's](https://rakion99.github.io/shelter-editor/)** and **[mrjerrye's](https://shelter.ellis.industries/)**. The former has the option to decrypt to or encrypt from JSON if you really know what you're doing and want to poke around, while the latter has the option to view a save in its JSON.
 
 - *Steam:* The best way would be to locate the file (see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)**) and use the Bethesda Launcher method.
 
