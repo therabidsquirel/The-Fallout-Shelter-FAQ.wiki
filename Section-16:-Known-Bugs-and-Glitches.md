@@ -56,7 +56,7 @@
 
 **Q:** *My explorers aren't using any RadAway, so their health bar fills with rads and they die while still holding stimpaks and RadAway. What gives?*
 
-**A:** This has been posted about many times on the game's subreddits, and unfortunately I've never seen any explanation for why it happens. I've unfortunately also never seen a fix to make them use their RadAway. You can however work around it by making sure they have at least 11 endurance for exploration rad immunity. Even if you haven't experienced this glitch, preparing for it with E11+ explorers is never a bad idea.
+**A:** This has been posted about many times on the game's subreddits. While I haven't confirmed this, it's possible it happens when an explorer enters a random quest, takes rad damage, and you send them exploring again without first healing their rads. If true, you just have to make sure to use RadAway after clearing the location. If not, or you just want to work around it, you can make sure they have at least 11 endurance for exploration rad immunity. Even if you haven't experienced this glitch, preparing for it with E11+ explorers is never a bad idea.
 
 ## 16.11
 
