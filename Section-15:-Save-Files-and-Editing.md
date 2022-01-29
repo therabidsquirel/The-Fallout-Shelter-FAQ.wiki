@@ -48,7 +48,9 @@
 
 - *Xbox One:* The only way would be to sync your Xbox with a Windows 10 computer and then backup from there.
 
-- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you don't have access to the save files.
+- *PS4:* It looks like it's possible to transfer files to and from a computer, and the PS4 probably has some cloud saving capability, but I don't know any details.
+
+- *Nintendo Switch:* It looks like it might be possible to transfer files to and from a computer using a microSD card, and the Switch probably has some cloud saving capability, but I don't know any details.
 
 For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for where the game files are located.
 
@@ -68,7 +70,9 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 - *Windows 10 and Xbox One:* The best way would be to sync with Windows 10, locate the vault there, transfer it to the Windows Bethesda launcher version, use the Bethesda Launcher method, then transfer it back. See **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for how to go about file location and transfer.
 
-- *PS4 and Nintendo Switch:* I know nothing about the game on these platforms, but my guess would be that you're out of luck here.
+- *PS4:* While it looks like it's possible to transfer files to and from a computer, where you'd be able to edit them, it seems that save data on the PS4 is encrypted. In other words you'd need a way to decrypt and re-encrypt the data, which I don't think exists for this game. If anyone knows anything feel free to correct me.
+
+- *Nintendo Switch:* It looks like it's possible to transfer files to and from a computer using a microSD card, where you'd be able to edit them, but I can't guarantee if it would actually work. If anyone knows anything feel free to correct me.
 
 ## 15.3
 
