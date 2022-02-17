@@ -1,6 +1,6 @@
 ## 16.1
 
-**Q:** *I haven't logged in for weeks and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
+**Q:** *I haven't logged in for weeks or more and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
 
 **A:** This is what I refer to as the long exploration time glitch. See **[1.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#12)** for details.
 
