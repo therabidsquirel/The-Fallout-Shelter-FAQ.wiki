@@ -16,9 +16,9 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 ## 1.2
 
-**Q:** *I haven't logged in for weeks and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
+**Q:** *I haven't logged in for weeks or more and my dweller(s) in the wasteland have all this good gear and are still alive. Are they superhuman?*
 
-**A:** As said in **[1.1](#11)** the game generates everything when you load it up based on the current and last played times, and this includes wasteland encounters and loot drops. The game does not handle absences more than 24 days properly though. If you've been away for 24+ days, then it generates encounters and loot drops only from around the current time and not from when they started exploring. This can result in tonnes of legendary (junk and recipes) and rare loot drops. They may have also been killed by the encounters generated out that far, so you may have to revive them. If you don't want to wait however many days, weeks, or more it will take them to return, check out **[15.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#153)** on how to return them quickly.
+**A:** As said in **[1.1](#11)** the game generates everything when you load it up based on the current and last played times, and this includes wasteland encounters and loot drops. The game can sometimes have problems properly handling absences more than 24 days though. If you've been away for 24+ days, then it can sometimes generate encounters and loot drops only from around the current time and not from when they started exploring. This can result in tonnes of legendary (junk and recipes) and rare loot drops. They may have also been killed by the encounters generated out that far, so you may have to revive them. I've had absences of multiple months without issues on my vaults, so it only happens sometimes, and I'm not sure on a specific trigger. If it has happened to you and it will take an unreasonable amount of time to wait for them to return, check out **[15.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#153)** on how to return them quickly.
 
 - **[Example 1](https://en.reddit.com/r/foshelter/comments/3y2bkc/not_a_bug_nope_not_at_all_finally_able_to_play/)** (Murdock07)
 
