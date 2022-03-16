@@ -84,7 +84,11 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **Q:** *I've messed with my device/PC time and things are broken now! Can I fix them?*
 
-**A:** It's fixable, but as always I don't recommend messing with device/PC in the first place. Check **[15.2](#152)**.
+**A:** It's fixable, but as always I don't recommend messing with device/PC in the first place. You've got two options:
+
+Move time back however far you went forward. Say you moved it forward at most 7 months from today, then eventually reset back to the present time. To fix it, move time back 7 or more months from today, then be sure to open your vault with time in the past. Then just reset back to the present time, and that should resolve the issues the game's clock is having.
+
+If that doesn't work, you'll have to use a save editor. Check **[15.2](#152)** for the breakdown by platform.
 
 ## 15.5
 
