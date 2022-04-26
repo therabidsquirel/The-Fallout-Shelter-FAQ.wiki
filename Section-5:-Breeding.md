@@ -14,9 +14,9 @@ All this means is that if you really want to control which stat is highest in yo
 
 **Q:** *How do "Twins Chance" pets affect breeding?*
 
-**A:** There has been plenty of debate about how these work, but based on previous information and a conversation **[here](https://en.reddit.com/r/foshelter/comments/67hvqx/1_special_or_75_twins_pet_for_legendary_dwellers/dgqlbcy/)** I'm now convinced the implementation is as follows:
+**A:** There has been plenty of debate about when you have to equip them, but I currently believe the following. The pet just needs to be equipped on the female dweller as she becomes ready to give birth, the moment the baby icon appears over her head. With multiple pregnant dwellers you want to use the pet on, you're probably best staggering when each of them gets pregnant by a tiny bit, and remembering the order. Then check in just before they're ready and equip the pet on each in the same order as they become ready.
 
-Equipping the pet on a female dweller both for conception (the dance and sex) and for when she becomes ready to give birth (the moment the pregnancy icon appears) will give her a chance at twins or even triplets. Swapping one pet out for conception is easy enough, but if you only have one pet and multiple pregnant women it will be harder to ensure each has the pet equipped the moment they become ready to give birth. The easiest method I can think of doing so would be staggering conception for each woman by a minute or so, recording the order, and then swapping the pet between them in three hours when they'll be ready.
+I previously thought the pet had to be equipped on the female dweller *both* at the moment she's ready to give birth, and also at the moment of conception. From more conversations I've had it seems like just the moment she's ready to give birth is all that's needed.
 
 If you successfully use a Twins Chance pet for a pregnancy you also get a chance at triplets, which is a global 2% regardless of the bonus of the pet. It is impossible to gets twins or triplets without the pet.
 
@@ -24,15 +24,15 @@ There's a hidden benefit to having twins though which is that their SPECIALs are
 
 There's a caveat to the previous point though, fully outlined in the **[issue here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/4)**, which is that twin SPECIAL linking doesn't appear to work on some platforms, and there's maybe another condition required for their SPECIAL to link. So far I believe it works on Steam but not Android. It's possible this extends to game versions, mobile being 1.14 for the ad update and everything else being 1.13, but I can't say anything with certainty. If anyone knows anything regarding this please let me know.
 
-This pet can be synergized with a Child SPECIALs pet. Twins Chance needs to be equipped for conception and when the pregnancy icon shows up, while Child SPECIALs then needs to be equipped when you tap the pregnancy icon.
+This pet can be synergized with a Child SPECIALs pet. Twins Chance needs to be equipped when the baby icon shows up, while Child SPECIALs then needs to be equipped when you tap the baby icon.
 
 ## 5.3
 
 **Q:** *How do "Child SPECIALs" pets affect breeding?*
 
-**A:** Equipping the pet on a female dweller for giving birth (by tapping the pregnancy icon) will add the specified amount to **each** of the child's SPECIALs. This means if the pet says +3 child SPECIALs, the child gets a total 21 extra SPECIAL points. You can easily swap one pet around between women before tapping their icons.
+**A:** Equipping the pet on a female dweller for giving birth (by tapping the baby icon) will add the specified amount to **each** of the child's SPECIALs. This means if the pet says +3 child SPECIALs, the child gets a total 21 extra SPECIAL points. You can easily swap one pet around between women before tapping their icons.
 
-This pet can be synergized with a Twins Chance pet. Twins Chance needs to be equipped for conception and when the pregnancy icon shows up, while Child SPECIALs then needs to be equipped when you tap the pregnancy icon.
+This pet can be synergized with a Twins Chance pet. Twins Chance needs to be equipped when the baby icon shows up, while Child SPECIALs then needs to be equipped when you tap the baby icon.
 
 ## 5.4
 
@@ -44,7 +44,11 @@ This pet can be synergized with a Twins Chance pet. Twins Chance needs to be equ
 
 **Q:** *I want to increase my population, should I breed or use radio rooms?*
 
-**A:** A lot of people prefer breeding. Radio rooms only give you plain, generic dwellers, and run the risk of attracting deathclaws whenever you call a dweller. If you take into account what I've said in **[5.1](#51)** through **[5.4](#54)**, you'll see you can do a lot more with breeding. By combining **[5.2](#52)** through **[5.4](#54)** (have max SPECIAL parents, equip Twins Chance pet for conception then end of pregnancy, then equip Child SPECIALs pet for birth), it's possible to get lots of very high starting SPECIAL children, saving tonnes of training time. Radio rooms will get the job done, but are comparatively very limited. The one real advantage radio rooms have over breeding is you get adult dwellers whenever you call someone, and don't have to wait for three hours of pregnancy followed by three hours of childhood.
+**A:** A lot of people prefer breeding. Radio rooms only give you common dwellers (12 total SPECIAL) at level 1 (level 5 in survival). They come with no equipment (in survival they always come with a low damage common weapon). Calling a dweller runs the risk of triggering deathclaws or another external incident, though what can attack is still bound by your population (see **[6.11](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#611)** for incident thresholds).
+
+If you take into account what I've said in **[5.1](#51)** through **[5.4](#54)**, you'll see you can do a lot more with breeding. By combining **[5.2](#52)** through **[5.4](#54)** (have max SPECIAL parents, equip Twins Chance pet for the end of the pregnancy, then equip Child SPECIALs pet for birth), it's possible to get lots of very high starting SPECIAL children, saving tonnes of training time. Radio rooms will get the job done, but are comparatively very limited. The one real advantage radio rooms have over breeding is you get adult dwellers whenever you call someone, and don't have to wait for three hours of pregnancy followed by three hours of childhood. That's assuming you've got signals waiting in your radio rooms though, as the signals can take a lot longer than that to generate.
+
+In survival there's the additional consideration of called dwellers being level 5 and having a low damage common weapon. The weapon is nice, free items are always good, but coming at level 5 means their health is not optimal. See **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for the details on how health works. Their health will be calculated as if they hit level 5 with their endurance, which will always be in the 1-3 range. In survival, where health is much more important than normal, those 4 level ups with low endurance don't help. Dwellers with 1-3 endurance get 3-4 HP per level, compared to the 10-11 HP per level with 15-17 endurance. Given how easy it is to just breed and train level 1 dwellers, the health penalty of called dwellers doesn't seem worth it.
 
 ## 5.6
 
