@@ -58,7 +58,7 @@ For deathclaws and raiders it's trickier. The most reliable method is to "calibr
 
 **Q:** *Has anyone collected lots of data around objectives?*
 
-**A:** **[GOD-WAS-A-MUFFIN has.](https://en.reddit.com/r/foshelter/comments/4f2xev/logging_a_month_of_objectives/)**
+**A:** There was a reddit post I previously had linked here where someone logged grinding through a tonne of objectives over the course of a month. Unfortunately that post has since been deleted, and I don't currently know of any other collections of data or anything on objectives.
 
 ## 11.7
 
