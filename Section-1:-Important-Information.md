@@ -104,6 +104,8 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 **A:** Chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017. **[This site](https://www.ipa4fun.com/history/28790/)** has a list of every APK for seemingly every game version. Selecting any version lists what was added in that update, and then provides a further link to download an APK. While I can't verify how trustworthy any of the downloads are, this seems to be the best site currently for a full version history, as Bethesda took down their forums where there used to be a version history post for this game.
 
+Also note that most of the 1.13 and 1.14 versions are not real updates, they're just the seasonal events being turned on and off, and this site lists them all even though those version numbers don't even show in-game.
+
 ## 1.8
 
 **Q:** *My vault(s) disappeared from the vault list and I can't see or access them, am I screwed?*
