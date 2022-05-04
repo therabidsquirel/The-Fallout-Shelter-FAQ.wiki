@@ -42,7 +42,7 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **Q:** *Are there other good sources of information for this game?*
 
-**A:** That depends on what you're looking for. The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter#See_also)** is good for lists of things, like lists of weapons, outfits, rooms, cap costs, population requirements, etc. When it comes to more specific information though, like the effects of SPECIAL or how rooms work or whatever else, it sometimes has incorrect information. It's good for a quick number check on something, but don't assume that because it's a wiki that everything on it is correct.
+**A:** That depends on what you're looking for. The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter)** is good for lists of things, like lists of weapons, outfits, rooms, cap costs, population requirements, etc. When it comes to more specific information though, like the effects of SPECIAL or how rooms work or whatever else, it sometimes has incorrect information. It's good for a quick number check on something, but don't assume that because it's a wiki that everything on it is correct.
 
 ## 1.4
 
