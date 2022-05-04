@@ -102,7 +102,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 **Q:** *I haven't played in a while, what's been added and what have I missed?*
 
-**A:** A good summary would be the changelogs. As of editing, **[this post](https://bethesda.net/community/topic/154/fallout-shelter-updates/5)** has the patch notes for almost every update in the game, from 1.1 to 1.12. Only 1.13 is missing, but all it really did was add a few quests.
+**A:** Chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017. **[This site](https://www.ipa4fun.com/history/28790/)** has a list of every APK for seemingly every game version. Selecting any version lists what was added in that update, and then provides a further link to download an APK. While I can't verify how trustworthy any of the downloads are, this seems to be the best site currently for a full version history, as Bethesda took down their forums where there used to be a version history post for this game.
 
 ## 1.8
 
