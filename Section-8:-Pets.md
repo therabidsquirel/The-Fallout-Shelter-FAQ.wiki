@@ -2,7 +2,7 @@
 
 **Q:** *Where can I find a list of pets?*
 
-**A:** The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter_pets)** has a good list of all the breeds and their legendary versions. I used to have another link here for the number ranges in each breed, but the link has since broke so I don't have anything good to put here for that.
+**A:** The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter_pets)** has a good list of all the breeds and their legendary versions, plus the possible stat variance for each pet.
 
 ## 8.2
 
