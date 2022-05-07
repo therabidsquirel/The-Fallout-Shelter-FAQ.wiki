@@ -74,7 +74,7 @@ Any kind of pet does also provide a very small damage bonus on quests. The only 
 
 - Damage requirements. Symbolized by a target and number, it represents the maximum weapon damage each dweller must have. Average or minimum weapon damage doesn't matter, they just have to have at least that in maximum.
 
-- Equipment requirements. It will be either a weapon or outfit, or both. In any case it's the type of weapon/outfit, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. In some quests though you might be able to switch out for gear you've found during the quest.
+- Equipment requirements. It will be either a weapon or outfit, or both. In any case it's usually the type of weapon/outfit, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
 
 - SPECIAL requirements. You might see a letter with a number next to it representing the level of a SPECIAL stat that is required for each dweller. An example of such a quest **[here](https://twitter.com/bluspacecow/status/755639192709980160)** and **[here](https://twitter.com/bluspacecow/status/755643320806809600)** (bluspacecow).
 
@@ -227,3 +227,9 @@ Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
 - With Friends Like These
 
 There is however a guaranteed quest clue as one of the rewards at the very end of the Horsemen of the Post-Apocalypse questline. You're on your own for the other four though, and good luck finding even one, they're that rare.
+
+## 20.21
+
+**Q:** *What weapons and outfits will I need for quest requirements?*
+
+**A:** User princetonwu made a nice list **[here](https://en.reddit.com/r/foshelter/comments/ujgs0w/list_of_armorsweapons_required_for_quests_so_you/)** of every required weapon and outfit for all the quests. As far as what you need when you just have daily and weekly quests left, I only recall seeing raider armor and radiation suits being required. In most cases variants are fine, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
