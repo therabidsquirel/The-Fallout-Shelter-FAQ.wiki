@@ -38,7 +38,7 @@ Henrietta is currently the only non-craftable weapon, and is only obtainable by 
 
 **Q:** *Why can't I build a weapon/outfit/theme workshop?*
 
-**A:** They all can only be 3 wide. Make sure you have space.
+**A:** All of them can only be triple size. Make sure you have space.
 
 ## 9.5
 
@@ -78,7 +78,7 @@ Wasteland Junk pets add their percent chance of getting a second piece of junk i
 
 **Q:** *Should I craft early on? What junk should I keep?*
 
-**A:** Crafting is not worth it immediately. You'll probably find all the common weapons and outfits you need early on from exploring, so you're probably better off saving to craft rare. However, you need 45 dwellers to craft rare weapons and 55 dwellers to craft rare outfits (see **[9.5](#95)**), plus you need to find the recipes from exploring. Since you can only build the crafting rooms 3 wide, you also will need to train dwellers up a bit and probably have multiple in the room to not have ridiculous crafting times (see **[9.1](#91)**). You could also strategically use Quantums to help get the first few +5 outfits quicker to help with crafting (see the third bullet point in **[19.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-19:-Nuka-Cola-Quantum#193)**). Early on dwellers can be swapped out depending on what the room is crafting. Once you can start crafting good rares though then it really is worth it. Good rares are any of the +5 outfits, plus the highest tier rare weapons like plasma rifles and flamers. As for what junk to keep, always keep your legendary junk, unless you 100% know you won't need it for anything now or in the future. When it comes to rare and common, there are a couple strategies:
+**A:** Crafting is not worth it immediately. You'll probably find all the common weapons and outfits you need early on from exploring, so you're probably better off saving to craft rare. However, you need 45 dwellers to craft rare weapons and 55 dwellers to craft rare outfits (see **[9.5](#95)**), plus you need to find the recipes from exploring. Since crafting rooms have to be triple size, you will also need to train dwellers up a bit and probably have multiple in the room to not have ridiculous crafting times (see **[9.1](#91)**). You could also strategically use Quantums to help get the first few +5 outfits quicker to help with crafting (see the third bullet point in **[19.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-19:-Nuka-Cola-Quantum#193)**). Early on dwellers can be swapped out depending on what the room is crafting. Once you can start crafting good rares though then it really is worth it. Good rares are any of the +5 outfits, plus the highest tier rare weapons like plasma rifles and flamers. As for what junk to keep, always keep your legendary junk, unless you 100% know you won't need it for anything now or in the future. When it comes to rare and common, there are a couple strategies:
 
 - Definitely check **[9.8](#98)** out to see what junk is required for what, so you can determine what you want to keep.
 
