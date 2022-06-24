@@ -2,7 +2,11 @@
 
 **Q:** *What is survival mode?*
 
-**A:** Survival mode is a significantly harder version of the same game. Incidents occur **much** more frequently and are tougher, quests and especially exploration are much harder, and dweller death is permanent (no reviving, though Mr. Handy is excluded and can still die and be repaired like in normal). Another important thing to note is that population thresholds for incidents are lower, the most notable being deathclaws going from 61 to 36 population and radscorpions going from 50 to 36 population, making 35 a very important threshold (as it's also when you unlock the endurance training room). You are also rewarded in a way for playing survival though, in that you'll find far more legendary junk and better items while exploring. You check a box off at the top on the vault creation screen, and it warns you twice about the difficulty asking if you're sure as it can't be changed. Survival mode vaults will be marked with a radiation symbol with an "S" on it in the vault list and a few other places in-game.
+**A:** Survival mode is a significantly harder version of the same game. Incidents occur **much** more frequently and are tougher, quests and especially exploration are much harder, and dweller death is permanent (no reviving, though Mr. Handy is excluded and can still die and be repaired like in normal). Another important thing to note is that population thresholds for incidents are lower, the most notable being deathclaws going from 61 to 36 population and radscorpions going from 50 to 36 population, making 35 a very important threshold (as it's also when you unlock the endurance training room).
+
+You are also rewarded in a way for playing survival though, in that you'll find far more legendary junk and better items while exploring.
+
+You check a box off at the top on the vault creation screen, and it warns you twice about the difficulty asking if you're sure as it can't be changed. Survival mode vaults will be marked with a radiation symbol with an "S" on it in the vault list and a few other places in-game.
 
 ## 14.2
 
