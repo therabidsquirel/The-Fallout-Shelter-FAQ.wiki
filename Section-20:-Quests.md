@@ -233,3 +233,9 @@ There is however a guaranteed quest clue as one of the rewards at the very end o
 **Q:** *What weapons and outfits will I need for quest requirements?*
 
 **A:** User princetonwu made a nice list **[here](https://en.reddit.com/r/foshelter/comments/ujgs0w/list_of_armorsweapons_required_for_quests_so_you/)** of every required weapon and outfit for all the quests. As far as what you need when you just have daily and weekly quests left, I only recall seeing raider armor and radiation suits being required. In most cases variants are fine, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
+
+## 20.22
+
+**Q:** *Why am I not seeing the rest of the quests in a quest chain? Why am I not seeing other quests at all?*
+
+**A:** Many quests will only appear once your average dweller level is high enough (viewable in the stats page). Even in quest chains some of the later quests have higher level requirements to appear than earlier quests. I don't know of any resource for seeing all of these limits, I just know they exist for many quests. You never permanently lose quests because of this, so it's not of much concern. As average dweller level also significantly affects incident difficulty (see **[6.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#62)**), in most cases I wouldn't recommend trying to boost your average level just to unlock some quests a little quicker. I'd recommend just waiting it out, you'll get them eventually as you naturally progress.
