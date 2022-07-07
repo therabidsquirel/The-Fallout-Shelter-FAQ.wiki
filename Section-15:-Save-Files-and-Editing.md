@@ -6,7 +6,7 @@
 
 For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for where the game files are located.
 
-- *Android:* Give robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** a look as it has a backup feature (along with many other useful editing features if you're interested). You can alternatively copy the files yourself to somewhere else.
+- *Android:* Give robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** a look as it has a backup feature (along with many other useful editing features if you're interested). It apparently has permissions issues with trying to access your save file in newer Android versions, in which case its backup feature will be useless. You can alternatively copy the files yourself to somewhere else.
 
 - *iOS:* I've got two methods here for transferring to and from thanks to two iOS users. The first, from Chelly:
 
@@ -60,7 +60,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **A:** Yes:
 
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. Among many features it includes a button to return all explorers from the wasteland, and a button to fix the game if you've messed with time. You could also use the web-based editors mentioned in the Bethesda Launcher method.
+- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. Among many features it includes a button to return all explorers from the wasteland, and a button to fix the game if you've messed with time. It apparently has permissions issues with trying to access your save file in newer Android versions, so I believe to work around that you have to copy the save file to another folder the FSSE does have access to, edit or do what you want, then copy the file back. You could also use the web-based editors mentioned in the Bethesda Launcher method.
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
