@@ -239,3 +239,39 @@ There is however a guaranteed quest clue as one of the rewards at the very end o
 **Q:** *Why am I not seeing the rest of the quests in a quest chain? Why am I not seeing other quests at all?*
 
 **A:** Many quests will only appear once your average dweller level is high enough (viewable in the stats page). Even in quest chains some of the later quests have higher level requirements to appear than earlier quests. I don't know of any resource for seeing all of these limits, I just know they exist for many quests. You never permanently lose quests because of this, so it's not of much concern. As average dweller level also significantly affects incident difficulty (see **[6.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#62)**), in most cases I wouldn't recommend trying to boost your average level just to unlock some quests a little quicker. I'd recommend just waiting it out, you'll get them eventually as you naturally progress.
+
+## 20.23
+
+**Q:** *How many limited time holiday quests are there?*
+
+**A:** There's a fair amount, for a fair amount of holidays. I believe the following are all of them. I've provided the dates of the holidays, the quests are usually available for at least a few weeks around those times each year. Any outfits for a holiday can be gotten at least once from one of the respective holiday quests, and also as exploration and lunchbox loot while the holiday is active. As the outfits aren't craftable, even during their holiday, you can see a list of them in **[9.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#910)** with all the other uncraftable items.
+
+- Valentine's Day (February 14)
+  - The Book of Wuv (4 stage)
+
+- Saint Patrick's Day (March 17)
+  - When Irish Eyes are Glowing (5 stage)
+
+- Easter (varies a lot, usually sometime in April)
+  - Springtime for Atom (6 stage)
+
+- American Labour Day (first Monday of September)
+  - Labor Dispute! (5 stage)
+  - The Gridiron Gang (3 stage)
+
+- Halloween (October 31)
+  - The Mystery of Vault 31 (5 stage)
+  - Ghostly Gag
+  - The Haunting of Mass Chemical
+  - Horror Movie Night!
+
+- American Thanksgiving (fourth Thursday of November)
+  - No Thanks for the Gobbler! (3 stage)
+  - Who's Carving the Turkey?
+  - The Door Buster
+
+- Christmas (December 25)
+  - Vault-Tec Saves Christmas! (4 stage)
+  - The Party at the End of the World (6 stage)
+  - To Grandmother's House We Go
+  - The Spirit of Taking
