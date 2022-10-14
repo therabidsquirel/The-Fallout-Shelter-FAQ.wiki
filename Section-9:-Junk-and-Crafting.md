@@ -116,25 +116,25 @@ Wasteland Junk pets add their percent chance of getting a second piece of junk i
 
     - Swing Dress (+6A)
 
-- 5 are rare seasonal outfits (2 Halloween, 1 Thanksgiving, 2 Christmas) which could be found like any other outfit, but only during their respective holidays. If you're missing any all you can do is hope they drop next holiday.
+- 5 are rare holiday outfits (2 Halloween, 1 Thanksgiving, 2 Christmas) which could be found like any other outfit, but only during their respective holidays. If you're missing any all you can do is hope they drop next holiday. Check out **[20.23](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#2023)** for a list of all the holiday quests.
 
-    - Ghost Costume (+2E, +3A)
+    - Ghost Costume (+2E, +3A), (Halloween)
 
-    - Skeleton Costume (+2S, +3L)
+    - Skeleton Costume (+2S, +3L), (Halloween)
 
-    - Pilgrim Outfit (+3C, +2I)
+    - Pilgrim Outfit (+3C, +2I), (Thanksgiving)
 
-    - Elf Outfit (+3I, +2L)
+    - Elf Outfit (+3I, +2L), (Christmas)
 
-    - Santa Outfit (+3P, +2C)
+    - Santa Outfit (+3P, +2C), (Christmas)
 
-- 4 are legendary high total SPECIAL outfits that can only be gotten once each as rewards from specific quests.
+- 4 are legendary high total SPECIAL outfits that can only be gotten once each as rewards from specific quests. 1 is a holiday outfit from one of the Christmas quests.
 
     - Jobinson's Jersey (+4S, +4P, +4C, +4A)
 
     - Detective Outfit (+4P, +4E, +4I, +4L)
 
-    - Original Santa Suit (+4P, +3E, +4C)
+    - Original Santa Suit (+4P, +3E, +4C), (Christmas)
 
     - Horsemen of the Post-Apocalypse Outfit, you get to pick one and only one of the following:
 
@@ -150,7 +150,7 @@ Wasteland Junk pets add their percent chance of getting a second piece of junk i
 
     - Tattered Longcoat (+2S, +2E, +2C, +2L)
 
-Old Longfellow's weapon (Henrietta) and outfit (Tattered Longcoat) are a special case in that they will show up in the VDSG if you got them, but the VDSG will otherwise exclude them in both spaces and totals. If you don't have them the weapons and outfit totals will then be 182 and 137 respectively. When you start a new game the VDSG will list the totals as 182 and 130 respectively, meaning it's excluding 7 more outfits from the total until you get them. I believe those are the 5 seasonal outfits, the Original Santa Suit, and the Horsemen of the Post-Apocalypse Outfit.
+Old Longfellow's weapon (Henrietta) and outfit (Tattered Longcoat) are a special case in that they will show up in the VDSG if you got them, but the VDSG will otherwise exclude them in both spaces and totals. If you don't have them the weapons and outfit totals will then be 182 and 137 respectively. When you start a new game the VDSG will list the totals as 182 and 130 respectively, meaning it's excluding 7 more outfits from the total until you get them. I believe those are the 5 rare holiday outfits, the Original Santa Suit, and the Horsemen of the Post-Apocalypse Outfit.
 
 ## 9.11
 
