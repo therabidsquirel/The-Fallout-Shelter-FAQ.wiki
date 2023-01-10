@@ -74,7 +74,15 @@ However, if you care about random wasteland quests, you'll want high agility and
 
 **Q:** *My explorer just equipped a worse weapon/outfit they found, why did they do that?*
 
-**A:** Their definition of what's better is different from yours. For weapons, as I say in **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)**, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average. For outfits, they only look at total SPECIAL, and switch out if whatever they just found offers more total SPECIAL. So if you have someone with an outfit that provides +3 total and they find something with +5 total, they'll equip what they found. To avoid this, send explorers out with at least +5 total SPECIAL on their outfit. The highest total SPECIAL that can be found in the wasteland are +5 outfits, and they don't switch out if the total SPECIAL is tied. Switching out outfits can be a much larger pain than weapons, as they might switch out that +3E you gave them for health while they level up for some +5C pajamas they found, and you might not realize it right away. Even only a day out an explorer will probably find at least one rare outfit, and they definitely will if it's a 100 item trip, so be wary of what you give them.
+**A:** Their definition of what's better is different from yours.
+
+For weapons, as I say in **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)**, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average.
+
+For outfits, they only look at total SPECIAL and switch out if whatever they just found offers more total SPECIAL. They don't switch if total SPECIAL is tied. So if you have someone with an outfit that provides +3 total and they find something with +5 total, they'll equip what they found. Switching out outfits can be a much larger pain than weapons, as they might switch out that +3E you gave them for health while they level up for some +5C pajamas they found, and you might not realize it right away. Even only a day out an explorer will probably find at least one rare outfit, and they definitely will if it's a 100 item trip, so be wary of what you give them. To avoid this:
+
+- If you're not on Android or iOS, send explorers out with at least +5 total SPECIAL on their outfit. The highest total SPECIAL that can be found in the wasteland are +5 outfits.
+
+- If you're on Android or iOS with the anniversary update, then there are +6 total SPECIAL rare outfits that can be found, meaning you need an outfit with at least +6. If you're using exploration for endurance leveling, there are no good rare endurance outfits with at least +6 total. In fact there are only two that offer any endurance, both from the update. The RobCo R&D Suit (2E, 4I) and Robot Armor (2S, 2E, 2L). Unfortunately this means to guarantee they don't swap for something with worse endurance, you pretty much need access to legendary outfits.
 
 ## 10.10
 
