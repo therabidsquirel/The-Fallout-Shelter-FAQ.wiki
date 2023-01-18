@@ -4,11 +4,13 @@
 
 **A:** Yes, but you have limited control. There are only two methods of influencing SPECIAL, one being the chance at getting rare/legendary children with high stat parents (see **[5.4](#54)**), and the other being highest stat inheritance. Children will always have a "primary" stat, one that just starts off higher than any others. It does not change their total SPECIAL, just which is highest with the points they have. With common children for example this will be the stat that starts at 3 while the others have 2 or 1. Children inherit the primary stat from either parent at a 50/50 chance. The primary stat of the parent is whatever their highest stat is at the time of conception (outfits not included).
 
-If a parent has multiple stats tied for highest, the game has a built-in algorithm for determining which stat it considers to be the highest for that dweller. While it is deterministic, there unfortunately doesn't seem to be an easy pattern to it, as it seems to depend on the specific combination of tied stats. For example, dwellers with every stat tied (like max SPECIAL) pass on intelligence to their kids. Dwellers with SPIAL tied for highest though pass on agility to their kids, while dwellers with IAL tied for highest pass on intelligence. In all three examples both agility and intelligence are tied, yet which one is considered highest changes based on the other stats that are tied.
+If a parent has multiple stats tied for highest, the game has a built-in algorithm for determining which stat it considers to be the highest for that dweller. **[This post](https://en.reddit.com/r/foshelter/comments/10e6k4o/proficiency_stat_of_baby/)** (Apples_Brother) has the breakdown for every combination of tied stats and what stat wins the tie and is inherited. Of note:
 
-It's possible there is some pattern to it, but as there are 120 different combinations of 2-7 stats, that's a whole lot of possibilities to check. It used to be thought that stats had a hierarchy about which wins in ties, and that intelligence for example was at the top and always won, but you can experimentally prove that wrong with the example in the previous paragraph. If anyone knows anything more about this, please let me know.
-
-All this means is that if you really want to control which stat is highest in your kids, you might be better off just ensuring the parents have that stat at least 1 higher than everything else.
+- When all stats are tied (like max SPECIAL), intelligence is inherited.
+- No combination of 5 or 6 tied stats results in endurance being inherited. Only at certain combinations of 4 tied stats or less can it be inherited.
+- If just 2 stats are tied, then which is inherited follows the hierarchy `E>C>P>I>A>L>S`, where endurance always wins and strength always loses.
+- Of the 120 different combinations of tied stats, the following are how many combos result in inheritance for each stat:
+    - `C: 51`, `E: 27`, `I: 17`, `A: 14`, `L: 7`, `P: 4`, `S: 0`
 
 ## 5.2
 
