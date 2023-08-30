@@ -103,3 +103,11 @@ Basically there are two kinds of events, fixed and repeatable. Repeatable occur 
 **Q:** *How does finding junk in the wasteland work? Are +X% wasteland junk pets worth it?*
 
 **A:** See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)**.
+
+## 10.13
+
+**Q:** *What are the penalties of death while exploring on normal difficulty?*
+
+**A:** The dweller will have to be revived using caps, the cost depends on their level. It ranges from 100 caps at level 1 to 1000 caps at level 50. If you decide to remove the dweller instead their equipment and loot will all be lost, unless they had a pet equipped, in which case the pet will bring everything back (including equipped weapon and outfit). Reviving a dweller fully heals them, though only up to any rads they had before dying, with no other penalties. They'll even be returned to the same happiness they had just before dying.
+
+Since loot quality is greatly determined by the amount of time exploring, it can actually be beneficial to let explorers go until they die. Even low luck explorers will often have found enough caps to cover their revival cost, and since there's no other penalties for death you may want them to go as far as possible. You could even keep them exploring after reviving them, continually reviving them each time they die, but I wouldn't recommend this. Since they'll be out of stimpaks they'll likely die soon after, and depending on their level chaining revives could get very expensive for little gain.
