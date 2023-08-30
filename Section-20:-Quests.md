@@ -108,7 +108,9 @@ If you accept, then at this point everything functions like a quest. The explora
 
 **Q:** *What if I give up on a quest or any dwellers die during one?*
 
-**A:** If you give up or have everyone die before completing a quest then you don't keep anything you found. You only keep stuff if you complete the objective, it's all or nothing. If a dweller dies you can revive them as per usual after the quest if you want, and if all dwellers die you can choose to revive them and either retry the quest or head home. Death is of course still permanent in survival, so if a dweller dies in a quest, random or not, it's over for them. If there's still a party member left alive after a quest in survival they can carry the gear of their dead comrades back, but if all of them die you lose everything they had. Like with exploration though you can equip pets on them and the pets will return with what they had equipped, so you only lose the dweller(s).
+**A:** If some but not all dwellers die, you can only revive them after completing and exiting the quest. Reviving costs caps based on their level, from 100 caps at level 1 to 1000 caps at level 50. There are no other penalties for death. The dweller that died and others in the group don't lose happiness, and no items are lost. If everyone dies or you give up, the quest is failed and you don't get to keep anything you found. In the case of death you can choose to revive all the dwellers and try again, paying the revival cost for each plus a small cost to retry the quest (I don't believe the retry cost ever exceeds 1000 caps). Death is of course still permanent in survival, so if a dweller dies in a quest, random or not, it's over for them.
+
+If there's still a party member left alive after a quest in survival, or you choose not to revive someone in normal, the surviving members will carry the gear of their dead comrades back. If they all die in survival, and in normal if you also choose not to revive them, their equipment will all be lost, unless they had at least one pet equipped, in which case the pet(s) will bring back all their equipped weapons and outfits.
 
 ## 20.11
 
