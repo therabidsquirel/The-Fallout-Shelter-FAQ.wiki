@@ -83,3 +83,12 @@ This timer can be exploited though. Failing a rush resets the timer, meaning you
 **Q:** *Does intelligence help for putting out fires faster?*
 
 **A:** No, no SPECIAL stat does. In **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)** I link to a post I made on testing whether strength increases damage, **[post here](https://en.reddit.com/r/foshelter/comments/8lyinz/testing_for_strength_and_damage/)**. As a result of that though I found that no SPECIAL directly helps with incidents in the vault. I had two groups, one with all SPECIAL at 1 and no outfit, and the other with all SPECIAL at 10 and the +7 strength outfit. I used a save editor to do this, and to give them all the same health despite having different endurance. I timed them against fires, radroaches, and mole rats, and none of the numbers suggest any significant difference.
+
+## 6.13
+
+**Q:** *What are the penalties of death in the vault on normal difficulty?*
+
+**A:** The dweller will have to be revived using caps, the cost depends on their level. It ranges from 100 caps at level 1 to 1000 caps at level 50. If you decide to remove the dweller instead, anything the dweller had equipped will be put into your storage. Reviving a dweller fully heals them, though only up to any rads they had before dying, with no other penalties. They'll even be returned to the same happiness they had just before dying. Happiness will be affected in only two ways:
+
+- Any other dwellers spending any amount of time in a room with a dead dweller will lose happiness.
+- While the dweller that died won't lose happiness for death or revival, they will lose happiness for being irradiated or low health. Depending on how quickly they were killed they might lose a few points of happiness before dropping dead. If they died while very irradiated they will continue to lose happiness for that reason after being revived.
