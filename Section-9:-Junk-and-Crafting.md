@@ -92,65 +92,58 @@ Wasteland Junk pets add their percent chance of getting a second piece of junk i
 
 **Q:** *I want to fill out the weapons and outfits tabs in the VDSG, what can't I craft?*
 
-**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in the game, only one of which isn't craftable. That weapon is Henrietta, and comes with Old Longfellow in lunchboxes. There are currently 138 outfits in the game, 119 of which can be crafted. Of the missing 19:
+**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in version 1.13 and 214 in version 1.15. In both versions only one weapon isn't craftable, Henrietta, which comes with Old Longfellow in lunchboxes. There are currently 138 outfits in version 1.13 and 145 in version 1.15. 19 outfits can't be crafted in version 1.13, while 24 can't be crafted in version 1.15. For the uncraftable outfits:
 
 - 6 are lunchbox only commons with 4 SPECIAL each.
-
-    - Accountant Outfit (+4P)
-
-    - Agent Provocateur (+4I)
-
-    - Bespoke Attire (+4E)
-
-    - Business Suit (+4C)
-
-    - Country Girl (+4S)
-
-    - Waitress Uniform (+4A)
-
+  - Accountant Outfit (4P)
+  - Agent Provocateur (4I)
+  - Bespoke Attire (4E)
+  - Business Suit (4C)
+  - Country Girl (4S)
+  - Waitress Uniform (4A)
 - 3 are lunchbox only rares with 6 SPECIAL each.
-
-    - Bowling Shirt (+6P)
-
-    - Motorcycle Jacket (+6S)
-
-    - Swing Dress (+6A)
-
+  - Bowling Shirt (6P)
+  - Motorcycle Jacket (6S)
+  - Swing Dress (6A)
 - 5 are rare holiday outfits (2 Halloween, 1 Thanksgiving, 2 Christmas) which could be found like any other outfit, but only during their respective holidays. If you're missing any all you can do is hope they drop next holiday. Check out **[20.23](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#2023)** for a list of all the holiday quests.
-
-    - Ghost Costume (+2E, +3A), (Halloween)
-
-    - Skeleton Costume (+2S, +3L), (Halloween)
-
-    - Pilgrim Outfit (+3C, +2I), (Thanksgiving)
-
-    - Elf Outfit (+3I, +2L), (Christmas)
-
-    - Santa Outfit (+3P, +2C), (Christmas)
-
+  - Ghost Costume (2E, 3A), (Halloween)
+  - Skeleton Costume (2S, 3L), (Halloween)
+  - Pilgrim Outfit (3C, 2I), (Thanksgiving)
+  - Elf Outfit (3I, 2L), (Christmas)
+  - Santa Outfit (3P, 2C), (Christmas)
 - 4 are legendary high total SPECIAL outfits that can only be gotten once each as rewards from specific quests. 1 is a holiday outfit from one of the Christmas quests.
-
-    - Jobinson's Jersey (+4S, +4P, +4C, +4A)
-
-    - Detective Outfit (+4P, +4E, +4I, +4L)
-
-    - Original Santa Suit (+4P, +3E, +4C), (Christmas)
-
-    - Horsemen of the Post-Apocalypse Outfit, you get to pick one and only one of the following:
-
-        - Famine's Vestment (+4S, +4E, +4I, +4L)
-
-        - Pestilence's Plating (+4E, +4C, +4I, +4A)
-
-        - War's Armor (+4S, +4P, +4E, +4C)
-
-        - Death's Jacket (+4P, +4E, +4A, +4L)
-
+  - Jobinson's Jersey (4S, 4P, 4C, 4A)
+  - Detective Outfit (4P, 4E, 4I, 4L)
+  - Original Santa Suit (4P, 3E, 4C), (Christmas)
+  - Horsemen of the Post-Apocalypse Outfit, you get to pick one and only one of the following:
+    - Famine's Vestment (4S, 4E, 4I, 4L)
+    - Pestilence's Plating (4E, 4C, 4I, 4A)
+    - War's Armor (4S, 4P, 4E, 4C)
+    - Death's Jacket (4P, 4E, 4A, 4L)
 - 1 comes with Old Longfellow in lunchboxes.
+  - Tattered Longcoat (2S, 2E, 2C, 2L)
+- 5 are 1.15 exclusive, found in various ways. I have not been able to confirm how to find each of these, some may be wrong.
+  - RobCo Factory Uniform (2E, 2L)
+    - Found in quests.
+  - RobCo R&D Suit (2E, 4I)
+    - Found in quests and comes with Ed the Ghoul.
+  - Robot Armor (2S, 2E, 2L)
+    - Found in exploration, quests, and lunchboxes.
+  - Alien Space Suit (regular variant), (2P, 4I, 2A)
+    - Found in quests.
+  - Alien Space Suit (alien face variant), (1E, 2I, 2A, 2L)
+    - Found on the bodies of aliens during their external incident.
 
-    - Tattered Longcoat (+2S, +2E, +2C, +2L)
+However, the VDSG excludes some weapons and outfits in both spaces and the total until they're found, meaning you can still fill the VDSG and be missing some items. This is no doubt done because some are exceedingly rare to find, like Henrietta and the Tattered Longcoat only coming with Old Longfellow from lunchboxes. The following table lists the totals for weapons and outfits, in versions 1.13 and 1.15, in a brand new vault and with everything collected:
 
-Old Longfellow's weapon (Henrietta) and outfit (Tattered Longcoat) are a special case in that they will show up in the VDSG if you got them, but the VDSG will otherwise exclude them in both spaces and totals. If you don't have them the weapons and outfit totals will then be 182 and 137 respectively. When you start a new game the VDSG will list the totals as 182 and 130 respectively, meaning it's excluding 7 more outfits from the total until you get them. I believe those are the 5 rare holiday outfits, the Original Santa Suit, and the Horsemen of the Post-Apocalypse Outfit.
+VDSG Category|New Vault|Full Total
+:---|:---|:---
+1.13 Weapons|182|183
+1.13 Outfits|131|138
+1.15 Weapons|213|214
+1.15 Outfits|133|145
+
+No junk, pets, or dwellers are excluded from their categories, the totals you see in a new vault are the real totals. As for what is hidden, the weapon is Henrietta since it's the only non-craftable weapon. For outfits that's more of a guessing game. The Tattered Longcoat is for sure one of them. For the other 6 in 1.13 it's possible it's all the seasonal outfits (the 5 rare and 1 legendary), but that's just a guess. For the additional 5 in 1.15 it's possible it's all 5 non-craftable outfits added by the update, but that's also just a guess.
 
 ## 9.11
 
