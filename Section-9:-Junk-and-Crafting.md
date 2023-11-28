@@ -92,7 +92,7 @@ Wasteland Junk pets add their percent chance of getting a second piece of junk i
 
 **Q:** *I want to fill out the weapons and outfits tabs in the VDSG, what can't I craft?*
 
-**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in version 1.13 and 214 in version 1.15. In both versions only one weapon isn't craftable, Henrietta, which comes with Old Longfellow in lunchboxes. There are currently 138 outfits in version 1.13 and 145 in version 1.15. 19 outfits can't be crafted in version 1.13, while 24 can't be crafted in version 1.15. For the uncraftable outfits:
+**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in version 1.13 and 214 in version 1.15. In both versions only one weapon isn't craftable, Henrietta, which comes with Old Longfellow in lunchboxes. There are currently 138 outfits in version 1.13 and 145 in version 1.15. 19 outfits can't be crafted in version 1.13, while 24 can't be crafted in version 1.15. For the non-craftable outfits:
 
 - 6 are lunchbox only commons with 4 SPECIAL each.
   - Accountant Outfit (4P)
