@@ -2,7 +2,11 @@
 
 **Q:** *Where can I find a list of weapons/outfits?*
 
-**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, give **[this post](https://en.reddit.com/r/foshelter/comments/4wjj95/vdsg_weapons_and_outfits/)** of mine a look.
+**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, which you need depends on your game version. 1.15 is Android and iOS, 1.13 is every other platform.
+
+For version 1.15, give **[this post](https://en.reddit.com/r/foshelter/comments/1832fbr/the_most_updated_and_complete_weapons_chart/)** (Shado80) a look for weapons. I don't have a picture yet for outfits in 1.15.
+
+For version 1.13, give **[this post](https://en.reddit.com/r/foshelter/comments/4wjj95/vdsg_weapons_and_outfits/)** of mine a look for both weapons and outfits.
 
 ## 7.2
 
