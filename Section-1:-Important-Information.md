@@ -163,3 +163,45 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 - **[zoozooka](http://i.imgur.com/4ZFbGX2.jpg)** (1.6, normal) "Lower half is for storage and living quarters, where I dont have to deal with it every time an incident happens."
 
 - **Daend, [Top](http://imgur.com/XhQhXcX), [Middle](http://imgur.com/55pjDid), [Bottom](http://imgur.com/uTcp5CX)** (1.6, normal) "Slowly training up all perfect SPECIAL +7E. Breeding with a +3 stats mom in that one room but I only keep legendarys as I might just keep my max pop around 168 (allows me to rearrange living quarters if I need). Weapon rooms making the new cheap legendary melee weapon or dragon maws. Might eventually put back in 3 or 4 full radio rooms for full happiness productivity. 2 wide living quarters are pretty much as efficient as 3 wide (13/room vs 13.3/room) so I use those as the filler 2 wides. I might focus on objectives afterwards because I don't really need lunchboxes though more pets would be nice."
+
+## 1.12
+
+**Q:** What did the 1.15/anniversary update add/change?
+
+**A:** Android and iOS are version 1.15 while all other platforms are version 1.13. If you're wondering what the differences are, **[this page](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** was the official announcement from Bethesda about 1.15. To be exact:
+
+- 31 new weapons
+  - 4 Rippers (rare)
+  - 5 Power Fists (legendary)
+  - Grognak's Axe (legendary)
+  - 4 Gauss Pistols (rare)
+  - Mountain Momma (a combat shotgun, legendary)
+  - 4 Assaultron Heads (rare)
+  - 4 Alien Disintegrators (legendary)
+  - 4 Pulse Rifles (legendary)
+  - 4 Plasma Casters (legendary)
+- 7 new outfits
+  - RobCo Factory Uniform (common)
+  - NCR Ranger Outfit (rare)
+  - RobCo R&D Suit (rare)
+  - Robot Armor (rare)
+  - Incognito Leisurewear (legendary)
+  - Alien Space Suit (regular variant, legendary)
+  - Alien Space Suit (alien face variant, legendary)
+- 4 new legendary dwellers
+  - Ed the Ghoul
+  - Luc the Human
+  - Scribe Valdez (from Fallout 76)
+  - 76 Overseer (from Fallout 76)
+- 1 new pet
+  - Alien Drone (+4 damage, rare)
+- 1 new room theme
+- New quests
+- 3 new quest enemies
+  - Protectrons
+  - Eyebots
+  - Aliens
+- 1 new external incident
+  - Aliens
+- New 6 point total rare outfits can be found exploring, meaning 5 point endurance gear is no longer 100% safe for leveling and may be swapped out. No 6 point outfits have good endurance boosts, and 7 point outfits are all legendary.
+- SPECIAL inheritance in breeding has different stats winning ties (see **[5.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-5:-Breeding#51)**).
