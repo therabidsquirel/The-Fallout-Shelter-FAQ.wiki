@@ -4,23 +4,23 @@
 
 **A:** In the crafting GUI where you can select a recipe to craft, in each item's slot you'll see a stat. If you tell the room to craft that item, that is the stat you then want in the room. When crafting something, the room displays the item's stat like other rooms display their stat. The crafting time you see in the slot is how long it would take with the current total relevant SPECIAL in the room plus any crafting pet. Especially for legendary items you can make huge improvements to crafting time by having six 10 stat dwellers in the room each with a +5 or +7 outfit, plus a crafting time pet (from weeks to hours). Basically pile as much relevant SPECIAL into the crafting room as you can, through dwellers and outfits, and definitely throw a crafting time pet in if you have one. This **[post](https://www.reddit.com/r/foshelter/comments/4ako4t/weapon_and_outfit_workshops_how_they_work_and_how/)** plus some of the comments (hivemind_disruptor, limeybastard) include some in-depth analysis of how crafting time is determined, and the wiki has a bunch of exact times for **[weapons](http://fallout.wikia.com/wiki/Weapon_workshop)** and **[outfits](http://fallout.wikia.com/wiki/Outfit_workshop#Production_time)**.
 
-With outfits the SPECIAL requirement is usually the highest stat an outfit offers, but for outfits with no clear highest stat it is fairly random. Weapons are a lot more consistent with SPECIAL requirements, so here's a summary for them (*italicized* are single weapons):
+With outfits the SPECIAL requirement is usually the highest stat an outfit offers, but for outfits with no clear highest stat it is fairly random. Weapons are a lot more consistent with SPECIAL requirements, so here's a summary for them (*italicized* are single weapons, <ins>underlined</ins> are version 1.15 weapons):
 
-- *S:* Junk Jets, Flamers, Miniguns, Missile Launchers, Gatling Lasers, Fat Men, Plasma Throwers, *Baseball Bat*, *Relentless Raider Sword*
+- *S:* Junk Jets, Flamers, Miniguns, Missile Launchers, Gatling Lasers, Fat Men, Plasma Throwers, *Baseball Bat*, *Relentless Raider Sword*, <ins>4/5 Power Fists</ins>, <ins>Plasma Casters</ins>
 
-- *P:* BB Guns, Lever-Action Rifles, Hunting Rifles, Pipe Rifles, Sniper Rifles, Laser Rifles, Railway Rifles, Gauss Rifles, Plasma Rifles, *Laser Musket*, *Kitchen Knife*
+- *P:* BB Guns, Lever-Action Rifles, Hunting Rifles, Pipe Rifles, Sniper Rifles, Laser Rifles, Railway Rifles, Gauss Rifles, Plasma Rifles, *Laser Musket*, *Kitchen Knife*, <ins>*Grognak's Axe*</ins>, <ins>Alien Disintegrators</ins>
 
 - *E:* Sawed-Off Shotguns, Shotguns, Combat Shotguns, *Pickaxe*
 
 - *C:*
 
-- *I:* Institute Pistols, Institute Rifles, *Fire Hydrant Bat*
+- *I:* Institute Pistols, Institute Rifles, *Fire Hydrant Bat*, <ins>*Ed's Custom Power Fist*</ins>, <ins>Pulse Rifles</ins>
 
-- *A:* .32 Pistols, 10mm Pistols, Scoped .44s, Pipe Pistols, Laser Pistols, Assault Rifles, Plasma Pistols, Alien Blasters, *Pool Cue*
+- *A:* .32 Pistols, 10mm Pistols, Scoped .44s, Pipe Pistols, Laser Pistols, Assault Rifles, Plasma Pistols, Alien Blasters, *Pool Cue*, <ins>Rippers</ins>, <ins>Gauss Pistols</ins>, <ins>Assaultron Heads</ins>
 
 - *L:* *Butcher Knife*
 
-Henrietta is currently the only non-craftable weapon, and is only obtainable by getting Old Longfellow in lunchboxes. As you can see a lot of the best weapons are crafted with strength, while most everything else is perception and agility (with a touch of endurance and intelligence).
+Henrietta is currently the only non-craftable weapon in both version 1.13 and 1.15, and is only obtainable by getting Old Longfellow in lunchboxes. As you can see a lot of the best weapons are crafted with strength, while most everything else is perception and agility (with a touch of endurance and intelligence).
 
 ## 9.2
 
