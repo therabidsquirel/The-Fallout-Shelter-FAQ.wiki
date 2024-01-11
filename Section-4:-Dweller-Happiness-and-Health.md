@@ -36,7 +36,7 @@
 
 - Being heavily injured or irradiated will decrease happiness. Be sure to have enough food and water to avoid either of those things happening, and also be sure to heal dwellers after an attack if they get very injured.
 
-- Failing a rush in a room does the exact inverse of succeeding a rush, applying a happiness decrease effect to the room that's -10% over 30 seconds. You can move dwellers into the room after the rush to decrease their happiness, and move dwellers out of the room after to stop decreasing their happiness (though if you move everyone out of the room the incident can then spread to any connected rooms).
+- Failing a rush in a room does the exact inverse of succeeding a rush, applying a happiness decrease effect to the room that's -10% over 30 seconds. You can move dwellers into the room after the rush to decrease their happiness, and move dwellers out of the room after to stop decreasing their happiness (though if you move everyone out of the room the incident can then spread to any connected rooms). Oddly enough even if you move a dweller out of the room, while their happiness will stop decreasing you won't be able to increase it until the penalty is gone from the room they were in.
 
 - Removing a dweller from a radio room will cause a slight vault-wide decrease, see **[4.5](#45)** for radio room happiness.
 
