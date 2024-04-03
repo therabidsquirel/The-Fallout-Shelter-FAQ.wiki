@@ -9,11 +9,11 @@ SPECIAL | Global Effects | **[Vault Effects](https://github.com/therabidsquirel/
 All | | <ul><li>**[Crafting](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#91)**</li></ul> | <ul><li>Survivability (legendary junk in survival difficulty)</li><li>Finding items</li></ul> |
 Strength | | <ul><li>Power generator (power)</li><li>Nuclear reactor (power)</li></ul> | |
 Perception | | <ul><li>Water treatment (water)</li><li>Water purification (water)</li></ul> | <ul><li>Huge contribution to finding weapons/outfits/recipes</li></ul> | <ul><li>Crit arrow speed</li></ul>
-Endurance | <ul><li>**[Dweller health](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**</li></ul> | <ul><li>Nuka-Cola bottler (food/water)</li></ul> | <ul><li>Rad resistance (immunity at 11+)</li><li>Legendary junk (normal difficulty)</li></ul> |
-Charisma | | <ul><li>Living quarters</li><li>Radio room</li><li>Barbershop</li></ul> | <ul><li>Legendary junk (normal difficulty)</li></ul> |
+Endurance | <ul><li>**[Dweller health](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**</li></ul> | <ul><li>Nuka-Cola bottler (food/water)</li></ul> | <ul><li>Rad resistance (immunity at 11+)</li><li>Legendary junk (normal difficulty, version 1.13)</li></ul> |
+Charisma | | <ul><li>Living quarters</li><li>Radio room</li><li>Barbershop</li></ul> | <ul><li>Legendary junk (normal difficulty, version 1.13)</li></ul> |
 Intelligence | | <ul><li>Medbay (stimpaks)</li><li>Science lab (RadAway)</li></ul> | |
 Agility | | <ul><li>Diner (food)</li><li>Garden (food)</li></ul> | <ul><li>Huge contribution to survivability</li></ul> | <ul><li>Attack rate</li></ul>
-Luck | | <ul><li>Rush chance</li><li>Chance for caps</li></ul> | <ul><li>Huge contribution to survivability</li><li>Finding caps</li><li>Legendary junk (normal difficulty)</li></ul> | <ul><li>Crit build rate</li></ul>
+Luck | | <ul><li>Rush chance</li><li>Chance for caps</li></ul> | <ul><li>Huge contribution to survivability</li><li>Finding caps</li><li>Legendary junk (normal difficulty, version 1.13)</li></ul> | <ul><li>Crit build rate</li></ul>
 
 ## 2.2
 
