@@ -10,8 +10,6 @@
 
 - Luck is the stat used for determining how many caps an explorer finds. The amount of caps found linearly increases with luck, so focus on it if you really want caps.
 
-- Perception is useful for finding weapons, outfits, and recipes. Junk is separate from these things and very different, but if you aren't concerned about junk then perception is your stat.
-
 - All SPECIAL play a role in survivability. Explorers are put against many combat events on their trip, and all SPECIAL contribute in some way to success during these events. Dweller health and weapon damage are also obviously very key to survivability. Luck is actually the most important for survivability, with agility a near second. These two have a noticeable effect even when a dweller has a strong weapon. If a dweller has a weak weapon all SPECIAL have a noticeable effect, with agility and luck still being the most prominent. So ultimately if you're concerned about survivability try to max all SPECIAL with a focus on luck and agility (and don't forget about endurance for health).
 
 - For junk the answer is different depending on a normal or survival vault *and* what platform you're on. In the late game you'll probably only care about legendary junk for crafting. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on legendary junk from exploration in normal and survival.
