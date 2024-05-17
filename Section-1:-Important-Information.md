@@ -48,7 +48,9 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **Q:** *How do I transfer my vault between platforms?*
 
-**A:** There are currently two main versions of the game. Android and iOS have the anniversary (1.15) and ad (1.14) updates, while all other platforms are on 1.13. 1.15 vaults are not compatible on previous versions. Saves are otherwise the same, so transferring the save file itself between platforms with compatible versions will work. There are plenty of methods of moving files between devices, so look those up if you don't know any for your device. The Vault#.sav.bkp files are backup files for the vault. I would strongly recommend manually creating backups though, info on that in **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**. Here's where the saves are located:
+**A:** There are currently two main versions of the game. Android and iOS have the Fallout show (1.16), anniversary (1.15), and ad (1.14) updates, while all other platforms are on 1.13. 1.16 vaults are not compatible on previous versions. Saves are otherwise the same, so transferring the save file itself between platforms with compatible versions will work. You can transfer from 1.13 to 1.16, but that will be a one way trip.
+
+There are plenty of methods of moving files between devices, so look those up if you don't know any for your device. The Vault#.sav.bkp files are backup files for the vault. I would strongly recommend manually creating backups though, info on that in **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**. Here's where the saves are located:
 
 - *Android:* Android/data/com.bethsoft.falloutshelter/files/Vault#.sav
 
