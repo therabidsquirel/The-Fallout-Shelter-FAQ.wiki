@@ -10,43 +10,39 @@
 
 - Luck is the stat used for determining how many caps an explorer finds. The amount of caps found linearly increases with luck, so focus on it if you really want caps.
 
-- All SPECIAL play a role in survivability. Explorers are put against many combat events on their trip, and all SPECIAL contribute in some way to success during these events. Dweller health and weapon damage are also obviously very key to survivability. Luck is actually the most important for survivability, with agility a near second. These two have a noticeable effect even when a dweller has a strong weapon. If a dweller has a weak weapon all SPECIAL have a noticeable effect, with agility and luck still being the most prominent. So ultimately if you're concerned about survivability try to max all SPECIAL with a focus on luck and agility (and don't forget about endurance for health).
+- All SPECIAL play a role in survivability, see **[10.2](#102)** for more info. Generally, SEAL are the stats used by the harder events. As success at wasteland events depends on SPECIAL, but also the explorer's level and damage, then a low level explorer and/or one with a low damage weapon will benefit greatly from all SPECIAL. At level 50 with a Dragon's Maw (or weapon of comparable damage) SPECIAL doesn't matter much in normal, though it can still help in survival where the events are harder to succeed at.
 
-- For junk the answer is different depending on a normal or survival vault *and* what platform you're on. In the late game you'll probably only care about legendary junk for crafting. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on legendary junk from exploration in normal and survival.
+- For junk the answer is different depending on a normal or survival vault. In the late game you'll probably only care about legendary junk for crafting. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on legendary junk from exploration in normal and survival.
 
-  - The short is that ECL are critical for legendary junk in a normal vault, where charisma is good at 10 and endurance and luck excel when as high as possible. This is only for version 1.13 though, so every platform but Android and iOS, which are version 1.15. For normal difficulty on 1.15 I'm not sure what SPECIAL helps the most. There's a **[post here](https://en.reddit.com/r/foshelter/comments/1akw2dc/comprehensive_wasteland_outfit_testing_on_max/)** with testing on mobile, and it conflicts with previous findings on ECL. In the same post I did some minor testing on Steam and got results that did seem to line up with the old ECL testing, so I'm assuming it's a version difference now. With the new testing I can't gleam which SPECIAL might help with legendary junk on 1.15.
+  - The short answer is that ECL are critical for legendary junk in a normal vault, where charisma is good at 10 and endurance and luck excel when as high as possible. Unfortunately due to changes in the mobile-only updates, Android and iOS (version 1.16) will in general get noticeably less legendary junk than other platforms (version 1.13).
 
-  - Survivability is the only real concern for legendary junk in a survival vault, and as long as an explorer can make the full trip SPECIAL doesn't matter too much. I believe this is the same regardless of your game version.
+  - Survivability is the only real concern for legendary junk in a survival vault, and as long as an explorer can make the full trip SPECIAL doesn't matter. Survival was mostly untouched by the mobile-only updates, so yields should be the same between versions 1.13 and 1.16.
 
 ## 10.2
 
 **Q:** *How do weapons and outfits affect exploration?*
 
-**A:** Weapons only matter during combat events and random quests in the wasteland, and the more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). Weapon damage is a huge determinant in how far an explorer will make it or how well they'll do on random quests, so try to give your explorers the best you can. See **[10.3](#103)** for a little more on the best weapon. Also, if you're curious about what enemies can be encountered in exploration see **[here](https://en.reddit.com/r/foshelter/comments/4aqo90/so_they_couldnt_kill_a_scavengers_dog_but_a_yao/d12ywku)** for a table I made (huge thanks to TunderProsum for a lot of the information). I never got around to completing it, but the information that is there should still be accurate.
+**A:** I have a **[post here](https://en.reddit.com/r/foshelter/comments/1daltwd/the_wasteland_detailed/)** that goes into full detail on how events in exploration work. Basically, most events (including enemies) have a difficulty value and SPECIAL stat associated with them. Whether an explorer passes the difficulty check or not depends on their level, damage (from their weapon and a damage pet if present), and SPECIAL (boosted by their outfit). The full breakdown of how each helps is near the top of the post under the "Difficulty Values" heading. All SPECIAL are used to some degree, though how much and by what difficulty levels depends on your game version and whether you're playing normal or survival. This means weapons and outfits help with both defeating enemies and finding items.
 
-Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration, and **[10.4](#104)** for the breakdown on what outfits are best.
+See **[10.3](#103)** for a little more on the best weapon. Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration, and **[10.4](#104)** for the breakdown on what outfits are best.
 
 ## 10.3
 
 **Q:** *What's the best weapon for exploration?*
 
-**A:** The more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). If you care about random wasteland quests though, you might want to avoid giving them an AOE weapon so they can focus fire if needed (see **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)** for quest weapon types).
+**A:** The more damage the better (see **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)** for weapon damage). If you care about random wasteland quests though, you might want to avoid giving them an AOE weapon so they can focus fire if needed (see **[20.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests#202)** for quest weapon types). Regardless of version, Dragon's Maw has the highest average damage in the game (25.5, the range being 22-29).
 
 ## 10.4
 
 **Q:** *What's the best outfit for exploration?*
 
-**A:** That greatly depends on what you're going for. Some people prefer something with at least +1E because that gives wasteland radiation immunity. With E10 they only need a few RadAway, but there is a glitch that seems to happen randomly where explorers don't use RadAway (see **[16.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1610)**). 11 or more endurance ensures that glitch won't affect you.
+**A:** That greatly depends on what you're going for. Some people prefer something with at least 1E because that gives wasteland radiation immunity. With 10E they only need a few RadAway, but there is a glitch that seems to happen randomly where explorers don't use RadAway (see **[16.10](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1610)**). 11 or more endurance ensures that glitch won't affect you.
 
-The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. Agility and luck help the most with surviving, so focus those. In normal though a focus on ECL is good for legendary junk (with charisma not really adding much past 10), so outfits that focus on endurance and luck are good. Furthermore, explorers can actually find more legendary junk with maxed ECL and minimum SPIA. For low SPIA and max ECL the following is good:
+If you desperately want caps, then maximize luck, with Lucky Formal Wear (7L) being best.
 
-> Lucky Formal Wear > Detective Outfit (not craftable, can only get 1) > Heavy Wasteland Gear > Sheriff's Duster > T-60f Power Armor > Piper's Outfit ...
+The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. SEAL all help with harder events, so should be focused over PCI. In normal though a focus on ECL is necessary for legendary junk (with charisma not really adding much past 10). There's ongoing debate if minimizing stats other than ECL, to avoid inventory clutter so explorers can stay out longer and get more legendary junk events, is more optimal. Regardless, any outfit with a large boost to L, E, or both is best, making Lucky Formal Wear (7L) and Heavy Wasteland Gear (7E) ideal choices.
 
-For max SPECIAL the following is good:
-
-> Tunnel Snake's Outfit > Eulogy Jones' Suit > Heavy Wasteland Gear > Tenpenny's Suit > Piper's Outfit > Abraham's Relaxedwear > Lucky Formal Wear > Lucky Nightwear ...
-
-However, if you care about random wasteland quests, you'll want high agility and luck. Perception doesn't really matter as with a bit of practice you can still get the x5 crit multiplier with low perception, but luck and especially agility are necessary to complete harder quests. In normal you might want to instead do low SPI and max ECAL.
+However, if you care about random wasteland quests, you'll want high agility. Perception doesn't really matter as with a bit of practice you can still get the x5 crit multiplier with low perception, and luck past 10 probably won't matter much since random quests are so short, more luck might not give you another crit. More agility will always help with quest mechanics though, making the Expert Jumpsuit (7A) ideal.
 
 ## 10.5
 
@@ -78,7 +74,7 @@ However, if you care about random wasteland quests, you'll want high agility and
 
 **A:** Their definition of what's better is different from yours.
 
-For weapons, as I say in **[7.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#76)**, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average.
+For weapons, they auto-equip anything they consider better by looking at maximum damage first then minimum in the event of a tie. They do not look at average weapon damage, so it's possible for them to equip something they found that has a slightly lower average.
 
 For outfits, they only look at total SPECIAL and switch out if whatever they just found offers more total SPECIAL. They don't switch if total SPECIAL is tied. So if you have someone with an outfit that provides +3 total and they find something with +5 total, they'll equip what they found. Switching out outfits can be a much larger pain than weapons, as they might switch out that +3E you gave them for health while they level up for some +5C pajamas they found, and you might not realize it right away. Even only a day out an explorer will probably find at least one rare outfit, and they definitely will if it's a 100 item trip, so be wary of what you give them. To avoid this:
 
