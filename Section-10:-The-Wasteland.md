@@ -12,7 +12,7 @@
 
 - All SPECIAL play a role in survivability, see **[10.2](#102)** for more info. Generally, SEAL are the stats used by the harder events. As success at wasteland events depends on SPECIAL, but also the explorer's level and damage, then a low level explorer and/or one with a low damage weapon will benefit greatly from all SPECIAL. At level 50 with a Dragon's Maw (or weapon of comparable damage) SPECIAL doesn't matter much in normal, though it can still help in survival where the events are harder to succeed at.
 
-- For junk the answer is different depending on a normal or survival vault. In the late game you'll probably only care about legendary junk for crafting. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on legendary junk from exploration in normal and survival.
+- For junk the answer is different depending on a normal or survival vault. In the late game you'll probably only care about legendary junk for crafting. See **[10.12](#1012)** for more information on legendary junk from exploration in normal and survival.
 
   - ECL are the stats for legendary junk in a normal vault with P helping a tiny bit. PC are good at 10, EL benefit from being boosted as much as possible. Unfortunately due to changes in the mobile-only updates, Android and iOS (version 1.16) will in general get noticeably less legendary junk than other platforms (version 1.13).
 
@@ -40,7 +40,7 @@ See **[10.3](#103)** for a little more on the best weapon. Outfits just add to S
 
 If you desperately want caps, then maximize luck, with Lucky Formal Wear (7L) being best.
 
-The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. SEAL all help with harder events, so should be focused over PCI. In normal though a focus on ECL is necessary for legendary junk, with P helping a tiny bit. PC are good at 10 while EL benefit from being boosted as much as possible, so any outfits that boost them should work well. Lucky Formal Wear (7L), Heavy Wasteland Gear (7E), and Lucy's Vault Suit (3PL, 2E, female-only) are all good options that can be crafted.
+The biggest concern for outfits otherwise is often legendary junk, see **[10.12](#1012)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. SEAL all help with harder events, so should be focused over PCI. In normal though a focus on ECL is necessary for legendary junk, with P helping a tiny bit. PC are good at 10 while EL benefit from being boosted as much as possible, so any outfits that boost them should work well. Lucky Formal Wear (7L), Heavy Wasteland Gear (7E), and Lucy's Vault Suit (3PL, 2E, female-only) are all good options that can be crafted.
 
 However, if you care about random wasteland quests, you'll want high agility. Perception doesn't really matter as with a bit of practice you can still get the x5 crit multiplier with low perception, and luck past 10 probably won't matter much since random quests are so short, more luck might not give you another crit. More agility will always help with quest mechanics though, making the Expert Jumpsuit (7A) ideal.
 
@@ -98,9 +98,17 @@ See **[10.2](#102)** for the breakdown on how wasteland events work. Whenever an
 
 ## 10.12
 
-**Q:** *How do +X% wasteland junk pets work? Are they worth it?*
+**Q:** *How do +X% wasteland junk pets work? Are they worth it? What's best for legendary junk?*
 
-**A:** Whenever an explorer finds junk they have the pet's chance of finding a second item of the same tier. In normal this pet will help with common and rare junk, but will cause explorers to fill up quicker before getting to the legendary junk events. In survival this pet will help with all kinds of junk, particularly legendary junk, since the legendary events occur much earlier in survival. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for the full breakdown on legendary junk.
+**A:** Wasteland Junk pets are amazing in survival but terrible in normal.
+
+Whenever an explorer finds junk they have the pet's chance of finding a second item of the same tier. In normal this pet will help with common and rare junk, but will cause explorers to fill up quicker before getting to the legendary junk events. In survival this pet will help with all kinds of junk, particularly legendary junk, since the legendary events occur much earlier in survival.
+
+See **[10.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#102)** for the full breakdown of how events work in exploration. The **[post here](https://www.reddit.com/r/foshelter/comments/1d9w3kn/a_statistical_approach_to_wasteland_exploration/)** (Akitoru) has very extensive testing on legendary junk to back it up.
+
+The famous post that first discovered ECL in normal, and concluded that max ECL with min SPIA is optimal, has since been proven wrong. ECL are the main stats for legendary junk while P helps a tiny bit, but SIA neither help nor hurt. Exploration events check against 3 factors to determine success, dweller level, damage, and a single SPECIAL stat that varies based on the event. A level 50 explorer with a Dragon's Maw adds so much value that most events are succeeded automatically regardless of SPECIAL. In version 1.13 only legendary junk events are a high enough difficulty to not auto succeed, while in 1.16 the only higher difficulty non-legendary events also use E or L, so they can't be avoided. The only way to avoid other item events is to significantly lower weapon damage, but that then makes it far too hard to succeed at the legendary junk events, so avoiding other events isn't worth considering. That means an optimal build for both versions is PECL at 10, Dragon's Maw, and an outfit that focus L, E, or both. A can be trained for random quests. Damage pets will help further with succeeding at the E and L events. Wasteland junk pets are likely a poor choice for causing inventory bloat before the legendary events. This is the same across versions, 1.16 will just have unavoidably lower yields than 1.13.
+
+In survival the main legendary junk events still use ECL, but the difficulties of all junk events are so low that a level 50 dweller with any weapon that isn't common trash will auto succeed all of them. This means staying alive is all that matters for legendary junk, and all SPECIAL help with that. As the legendary events also start appearing much earlier, survival will yield far more legendary junk than either version of normal. Survival is mostly the same between versions, so this doesn't change.
 
 ## 10.13
 
