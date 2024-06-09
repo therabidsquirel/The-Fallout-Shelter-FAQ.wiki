@@ -14,15 +14,15 @@
 
 - For junk the answer is different depending on a normal or survival vault. In the late game you'll probably only care about legendary junk for crafting. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for more information on legendary junk from exploration in normal and survival.
 
-  - The short answer is that ECL are critical for legendary junk in a normal vault, where charisma is good at 10 and endurance and luck excel when as high as possible. Unfortunately due to changes in the mobile-only updates, Android and iOS (version 1.16) will in general get noticeably less legendary junk than other platforms (version 1.13).
+  - ECL are the stats for legendary junk in a normal vault with P helping a tiny bit. PC are good at 10, EL benefit from being boosted as much as possible. Unfortunately due to changes in the mobile-only updates, Android and iOS (version 1.16) will in general get noticeably less legendary junk than other platforms (version 1.13).
 
   - Survivability is the only real concern for legendary junk in a survival vault, and as long as an explorer can make the full trip SPECIAL doesn't matter. Survival was mostly untouched by the mobile-only updates, so yields should be the same between versions 1.13 and 1.16.
 
 ## 10.2
 
-**Q:** *How do weapons and outfits affect exploration?*
+**Q:** * How do exploration events work? How do weapons and outfits affect exploration?*
 
-**A:** I have a **[post here](https://en.reddit.com/r/foshelter/comments/1daltwd/the_wasteland_detailed/)** that goes into full detail on how events in exploration work. Basically, most events (including enemies) have a difficulty value and SPECIAL stat associated with them. Whether an explorer passes the difficulty check or not depends on their level, damage (from their weapon and a damage pet if present), and SPECIAL (boosted by their outfit). The full breakdown of how each helps is near the top of the post under the "Difficulty Values" heading. All SPECIAL are used to some degree, though how much and by what difficulty levels depends on your game version and whether you're playing normal or survival. This means weapons and outfits help with both defeating enemies and finding items.
+**A:** I have a **[post here](https://en.reddit.com/r/foshelter/comments/1daltwd/the_wasteland_detailed/)** that goes into full detail on how events in exploration work. Basically, most events (including enemies) have a difficulty value and SPECIAL stat associated with them. Whether an explorer passes the difficulty check or not depends on their level, damage (from their weapon and a damage pet if present), and SPECIAL (boosted by their outfit). The full breakdown of how each helps is near the top of the post under the "Difficulty Values" heading. All SPECIAL are used to some degree, though how much and by what difficulty levels depends on your game version and whether you're playing normal or survival. This means weapons and outfits help with both defeating enemies and finding items. Damage pets are just extra damage, so they also increase survivability and help find items.
 
 See **[10.3](#103)** for a little more on the best weapon. Outfits just add to SPECIAL, so see **[10.1](#101)** for the effect of SPECIAL during exploration, and **[10.4](#104)** for the breakdown on what outfits are best.
 
@@ -40,7 +40,7 @@ See **[10.3](#103)** for a little more on the best weapon. Outfits just add to S
 
 If you desperately want caps, then maximize luck, with Lucky Formal Wear (7L) being best.
 
-The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. SEAL all help with harder events, so should be focused over PCI. In normal though a focus on ECL is necessary for legendary junk (with charisma not really adding much past 10). There's ongoing debate if minimizing stats other than ECL, to avoid inventory clutter so explorers can stay out longer and get more legendary junk events, is more optimal. Regardless, any outfit with a large boost to L, E, or both is best, making Lucky Formal Wear (7L) and Heavy Wasteland Gear (7E) ideal choices.
+The biggest concern for outfits otherwise is often legendary junk, see **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for information there. To summarize, outfit really doesn't matter in survival so long as a dweller can survive the trip. SEAL all help with harder events, so should be focused over PCI. In normal though a focus on ECL is necessary for legendary junk, with P helping a tiny bit. PC are good at 10 while EL benefit from being boosted as much as possible, so any outfits that boost them should work well. Lucky Formal Wear (7L), Heavy Wasteland Gear (7E), and Lucy's Vault Suit (3PL, 2E, female-only) are all good options that can be crafted.
 
 However, if you care about random wasteland quests, you'll want high agility. Perception doesn't really matter as with a bit of practice you can still get the x5 crit multiplier with low perception, and luck past 10 probably won't matter much since random quests are so short, more luck might not give you another crit. More agility will always help with quest mechanics though, making the Expert Jumpsuit (7A) ideal.
 
@@ -48,7 +48,7 @@ However, if you care about random wasteland quests, you'll want high agility. Pe
 
 **Q:** *What's the best pet for exploration?*
 
-**A:** See **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival (not so much in normal), and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability. You can also use Objective Completion pets on explorers to help with any exploration related objectives.
+**A:** See **[8.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#82)** on good pets. Wasteland Return Speed is always super useful, Wasteland Junk is super useful in survival (not so much in normal), and Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability. Damage pets can also help with finding legendary junk in normal. You can also use Objective Completion pets on explorers to help with any exploration related objectives.
 
 ## 10.6
 
@@ -60,7 +60,7 @@ However, if you care about random wasteland quests, you'll want high agility. Pe
 
 **Q:** *How many explorers can I have?*
 
-**A:** 25 is the limit, plus 5 Mr. Handy robots (see **[12.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-12:-Mr.-Handy#123)**).
+**A:** 25 is the limit, plus 5 Mr. Handy robots (see **[12.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-12:-Mr.-Handy#123)**) and 3 quest teams. Their limits are all independent of each other.
 
 ## 10.8
 
@@ -90,17 +90,17 @@ For outfits, they only look at total SPECIAL and switch out if whatever they jus
 
 ## 10.11
 
-**Q:** *How do encounters work in the wasteland? Are the +X% wasteland weapons and outfits pets worth it?*
+**Q:** *How do +X% wasteland weapons and outfits pets work? Are they worth it?*
 
-**A:** Short version, Wasteland Weapons and Outfits pets are **not** worth it.
+**A:** Short version, Wasteland Weapons and Outfits pets are **not** worth it unless you're early game enough that you'll take any weapons and outfits you can get.
 
-Basically there are two kinds of events, fixed and repeatable. Repeatable occur roughly every 60 minutes, while fixed occur at fixed times of course. The fixed events have a specific SPECIAL stat associated with them, and the higher that explorer's stat the better the chance of getting a weapon, outfit, or recipe. The hourly event is a guaranteed find. Wasteland Weapons and Outfits pets add their percent chance of getting a second item if an explorer succeeds at an event, so because there are so many events for weapons and outfits during a trip the pet will get an explorer a lot more of each, meaning they hit 100 items and auto-return much sooner. The chance of getting legendary recipes and good rares is highest the further out you are, so if you want the good stuff don't use this pet. The pet is really only good at the start of the game when you're just looking for anything from the wasteland.
+See **[10.2](#102)** for the breakdown on how wasteland events work. Whenever an explorer finds a weapon or outfit they have the pet's chance of finding a second item of the same type and tier, so a common weapon, rare outfit, etc. Most of the weapons and outfits an explorer finds will be from the 60 minute guaranteed event, so this pet causes many extras to be found and will have the explorer hit the carry limit much sooner. Early game this is wonderful, but as loot quality increases with time spent exploring, this pet is terrible later game when you want your explorer to go as far as possible to have as many chances at the good loot as possible.
 
 ## 10.12
 
-**Q:** *How does finding junk in the wasteland work? Are +X% wasteland junk pets worth it?*
+**Q:** *How do +X% wasteland junk pets work? Are they worth it?*
 
-**A:** See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)**.
+**A:** Whenever an explorer finds junk they have the pet's chance of finding a second item of the same tier. In normal this pet will help with common and rare junk, but will cause explorers to fill up quicker before getting to the legendary junk events. In survival this pet will help with all kinds of junk, particularly legendary junk, since the legendary events occur much earlier in survival. See **[9.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#96)** for the full breakdown on legendary junk.
 
 ## 10.13
 
