@@ -30,7 +30,7 @@
 
 **Q:** *This is a crappy pet, should I sell it?*
 
-**A:** Some pets you will probably never get any use out of because they're just plain bad. I'd personally sell them if you know you won't need them. However, if you're in a survival mode vault, keep all the pets you get. If you equip any pet on an explorer or quester and they die, they're still dead (perma-death can't be avoided in survival), but the pet will bring back *everything* they were carrying, including what they had equipped. Obviously giving them a useful pet would be better, but if you don't have any then give them bad pets so that you at least don't have to worry about someone you sent out with good gear dying and losing it.
+**A:** Some pets you will probably never use for their main effect because they're just plain bad. As a secondary effect though, all pets provide a damage bonus on quests and in the vault depending on their rarity, see **[8.9](#89)** for more info. Even useless pets can be used as extra damage, so there's no reason to sell pets. Also, if you're in a survival mode vault, pets have yet another use. If you equip any pet on an explorer or quester and they die, they're still dead (perma-death can't be avoided in survival), but the pet will bring back *everything* they were carrying, including what they had equipped. Obviously giving them a useful pet would be better, but if you don't have any then give them bad pets so that you at least don't have to worry about someone you sent out with good gear dying and losing it.
 
 ## 8.6
 
@@ -71,3 +71,9 @@ In addition to the above, there are also some breeds with a Rare version but no 
 **Q:** *I got an objective completion pet, what do they do?*
 
 **A:** The only current effects are x2 and x3, and they don't stack (see **[8.4](#84)**). When you equip one to a dweller, **any** objective that dweller contributes to will have their contribution multiplied by the pet's modifier. Collect water? Put the pet in a water room to double or triple how much collecting from that room counts. Survive deathclaw attacks without casualties? Have the pet on a dweller in the room where the attack ends. Stop incidents? Have the pet in the same room the incident is stopped in. Craft weapons? Have the pet in the crafting room when you collect the crafted weapon. The possibilities are endless, and this is probably the most useful pet in the game for this reason.
+
+## 8.9
+
+**Q:** *I saw a loading screen tip that told me to bring pets on quests for a damage boost, how does that work?*
+
+**A:** Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we know how this works. Both on quests and in the vault, any pet gives +2/4/6 damage to the dweller it's equipped to depending on whether the pet is common/rare/legendary. This is in addition to the damage provided by a damage pet, so a legendary +6 damage pet is actually providing +12 damage. This does not apply to exploration, only damage pets provide damage there, and only their listed amount. This means even pets with useless effects can still be put to use as extra damage.
