@@ -8,7 +8,7 @@ SPECIAL | Global Effects | **[Vault Effects](https://github.com/therabidsquirel/
 :---|:---|:---|:---|:---
 All | | <ul><li>**[Crafting](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting#91)**</li></ul> | <ul><li>Survivability (legendary junk in survival difficulty)</li><li>Small help finding weapons/outfits/recipes/junk</li></ul> |
 Strength | | <ul><li>Power generator (power)</li><li>Nuclear reactor (power)</li></ul> | <ul><li>Larger contribution to survivability</li></ul> |
-Perception | | <ul><li>Water treatment (water)</li><li>Water purification (water)</li></ul> | | <ul><li>Crit arrow speed</li></ul>
+Perception | | <ul><li>Water treatment (water)</li><li>Water purification (water)</li></ul> | <ul><li>Small help with legendary junk (normal difficulty)</li></ul> | <ul><li>Crit arrow speed</li></ul>
 Endurance | <ul><li>**[Dweller health](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**</li></ul> | <ul><li>Nuka-Cola bottler (food/water)</li></ul> | <ul><li>Rad resistance (immunity at 11+)</li><li>Legendary junk (normal difficulty)</li><li>Larger contribution to survivability</li></ul> |
 Charisma | | <ul><li>Living quarters</li><li>Radio room</li><li>Barbershop</li></ul> | <ul><li>Legendary junk (normal difficulty)</li></ul> |
 Intelligence | | <ul><li>Medbay (stimpaks)</li><li>Science lab (RadAway)</li></ul> | |
