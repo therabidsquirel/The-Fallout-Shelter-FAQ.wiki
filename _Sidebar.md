@@ -11,7 +11,7 @@
 - [9: Junk and Crafting](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-9:-Junk-and-Crafting)
 - [10: The Wasteland](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland)
 - [11: Objectives](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-11:-Objectives)
-- [12: Mr. Handy](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-12:-Mr.-Handy)
+- [12: Mr. Handy and Snip Snip](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-12:-Mr.-Handy)
 - [13: Lunchboxes](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-13:-Lunchboxes)
 - [14: Survival Mode](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-14:-Survival-Mode)
 - [15: Save Files and Editing](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing)
