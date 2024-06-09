@@ -111,3 +111,9 @@ Deathclaws|61|-|36|-
 **Q:** *If I go above an incident threshold, then later drop my population below the threshold, will I still be able to get that incident?*
 
 **A:** No, incident types don't "unlock" like rooms do. You have to be past the threshold to get that incident. It seems there might be a bit of a delay with it though, so if you're going to raise your population to unlock rooms or upgrade workshops and then drop it, you might want to close the game after dropping and give it some time.
+
+## 6.15
+
+**Q:** *Does opening the vault door or using the radio room really attract deathclaws?*
+
+**A:** Yes. Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we can see that the game runs a check against the deathclaw incident chance every time the door is opened or a radio room calls a dweller. Just having a radio room broadcast outside the vault does nothing, even with a signal waiting, you have to call a dweller to trigger the chance. This means that Bottle and Cappy are indeed attracting deathclaws to your vault by forcefully opening your door.
