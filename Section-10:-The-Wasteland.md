@@ -20,7 +20,7 @@
 
 ## 10.2
 
-**Q:** * How do exploration events work? How do weapons and outfits affect exploration?*
+**Q:** *How do exploration events work? How do weapons and outfits affect exploration?*
 
 **A:** I have a **[post here](https://en.reddit.com/r/foshelter/comments/1daltwd/the_wasteland_detailed/)** that goes into full detail on how events in exploration work. Basically, most events (including enemies) have a difficulty value and SPECIAL stat associated with them. Whether an explorer passes the difficulty check or not depends on their level, damage (from their weapon and a damage pet if present), and SPECIAL (boosted by their outfit). The full breakdown of how each helps is near the top of the post under the "Difficulty Values" heading. All SPECIAL are used to some degree, though how much and by what difficulty levels depends on your game version and whether you're playing normal or survival. This means weapons and outfits help with both defeating enemies and finding items. Damage pets are just extra damage, so they also increase survivability and help find items.
 
