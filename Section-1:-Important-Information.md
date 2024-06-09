@@ -106,7 +106,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 **Q:** *I haven't played in a while, what's been added and what have I missed?*
 
-**A:** Chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017. **[This site](https://www.ipa4fun.com/history/28790/)** has a list of every APK for seemingly every game version. Selecting any version lists what was added in that update, and then provides a further link to download an APK. While I can't verify how trustworthy any of the downloads are, this seems to be the best site currently for a full version history, as Bethesda took down their forums where there used to be a version history post for this game.
+**A:** If you're on Android or iOS, two significant updates have happened recently, the **[Fallout Anniversary Update](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** (1.15) and the update for the Fallout Show (1.16). If you're on any other platform (version 1.13) then chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017. **[This site](https://www.ipa4fun.com/history/28790/)** has a list of every APK for seemingly every game version. Selecting any version lists what was added in that update, and then provides a further link to download an APK. While I can't verify how trustworthy any of the downloads are, this seems to be the best site currently for a full version history, as Bethesda took down their forums where there used to be a version history post for this game.
 
 Also note that most of the 1.13 and 1.14 versions are not real updates, they're just the seasonal events being turned on and off, and this site lists them all even though those version numbers don't even show in-game.
 
@@ -170,7 +170,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 **Q:** What did the 1.15/anniversary update add/change?
 
-**A:** Android and iOS are version 1.15 while all other platforms are version 1.13. If you're wondering what the differences are, **[this page](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** was the official announcement from Bethesda about 1.15. To be exact:
+**A:** Android and iOS have exclusively received the 1.15 update while all other platforms are version 1.13. If you're wondering what the differences are, **[this page](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** was the official announcement from Bethesda about 1.15. To be exact:
 
 - 31 new weapons
   - 4 Rippers (rare)
@@ -207,3 +207,34 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
   - Aliens
 - New 6 point total rare outfits can be found exploring, meaning 5 point endurance gear is no longer 100% safe for leveling and may be swapped out. No 6 point outfits have good endurance boosts, and 7 point outfits are all legendary.
 - SPECIAL inheritance in breeding has different stats winning ties (see **[5.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-5:-Breeding#51)**).
+
+## 1.13
+
+**Q:** What did the 1.16/Fallout show update add/change?
+
+**A:** Android and iOS are currently on this version, another exclusive update. Here's the additions:
+
+- 11 new weapons
+  - 4 Tranq Guns (rare)
+  - 5 T60 Pistols (rare)
+  - Mare's Leg (legendary)
+  - Ghoul Revolver (legendary)
+- 10 new outfits
+  - BOS Casual (rare)
+  - Vault 33 Suit (rare)
+  - Ma June Jacket (rare)
+  - Sleazy Suit (rare)
+  - Prewar Cowboy Costume (rare)
+  - Wedding Dress (rare)
+  - Action Wedding Dress (rare)
+  - Lucy's Vault Suit (legendary)
+  - The Ghoul's Coat (legendary)
+  - Scarred Power Armor (legendary
+- 5 new legendary dwellers all from the Fallout show
+  - Lucy MacLean
+  - Ma June
+  - Maximus
+  - Snake Oil Salesman
+  - The Ghoul
+- 1 new room theme
+- New quests
