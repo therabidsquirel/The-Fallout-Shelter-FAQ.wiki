@@ -23,7 +23,7 @@ Luck | | <ul><li>Rush chance</li><li>Chance for caps</li></ul> | <ul><li>Finding
 
 - For HP, all dwellers should be trained to max E while at level 1 and leveled to 50 with preferably some good E gear. Vault workers don't particularly need max HP, explorers and questers definitely benefit more.
 - People in the vault only need L and whatever stat is needed for the room they'll be in. Any designated crafting dwellers work best with max SPECIAL, as there are items requiring each SPECIAL you can craft. You might want breeders to have max SPECIAL too for a chance at rare and legendary kids (see **[5.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-5:-Breeding#54)**).
-- Explorers generally work well with max SPECIAL, especially in survival. If on normal and concerned about legendary junk you definitely need ECL, and would need A if you care about random quests.
+- If you're concerned about surviving, all SPECIAL help. Lasting a trip is all that's needed for legendary junk in survival. For legendary junk in normal you'll need ECL, with P helping a tiny bit, and A if you care about random quests.
 - Questing only directly uses PAL, however, some quests might require high SCI to start them, meaning questers work best with max SPECIAL.
 
 ## 2.3
