@@ -2,7 +2,7 @@
 
 **Q:** *How does combat work in the vault?*
 
-**A:** There are only two things that affect your dweller's performance, and that's their health and weapon damage. Pets can also affect combat if it's a relevant effect (+X damage, +X% damage resistance, etc.). Weapon damage is what you see, and health is explained in **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**. SPECIALs do not affect combat (see **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)**), and outfits do not act as armor in any shape or form.
+**A:** There are only three things that affect your dweller's performance, and that's their health, weapon, and pet. Some pets have relevant combat effects (+X damage, +X% damage resistance, etc.), though all pets provide a damage bonus in the vault (and on quests) based on their rarity. See **[8.9](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#89)** for more info. Weapon damage is what you see, and health is explained in **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**. SPECIALs do not affect combat (see **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)**), and outfits do not act as armor in any shape or form.
 
 ## 6.2
 
