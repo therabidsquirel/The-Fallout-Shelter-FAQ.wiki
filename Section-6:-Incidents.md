@@ -8,7 +8,7 @@
 
 **Q:** *What determines how strong incidents are?*
 
-**A:** Let me classify two kinds of incidents, internal (fires, radroaches, mole rats, radscorpions) and external (raiders, feral ghouls, deathclaws). Internal incidents appear inside your vault while external attack from outside.
+**A:** Let me classify two kinds of incidents, internal (fires, radroaches, mole rats, radscorpions) and external (raiders, feral ghouls, deathclaws, plus aliens in version 1.16). Internal incidents appear inside your vault while external attack from outside.
 
 Both internal and external incidents get significantly stronger as your average dweller level increases (viewable in the stats page). The increase in difficulty is significant enough that in a new game I would strongly recommend avoiding leveling up as many dwellers as possible. The only real unavoidable level ups would be during exploration, which you definitely should still do. In a new game your dwellers will have very low endurance, so the tiny amount of health they get from level ups will not outscale how much tougher the level ups will make incidents. It's much safer to only start leveling all your dwellers once you have them properly endurance trained (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on health).
 
