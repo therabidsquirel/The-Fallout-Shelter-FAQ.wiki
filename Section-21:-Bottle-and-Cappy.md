@@ -2,7 +2,7 @@
 
 **Q:** *How do I get Bottle and Cappy to visit my vault?*
 
-**A:** There is a limited time quest chain of five quests to find them, and completing the quest chain will cause them to randomly visit your vault every once in a while whenever you're in the game. The quest chain is available even in new vaults, "limited time" refers to it eventually disappearing from your quest log if you leave it a long time. I don't know for certain how long, but have been told it requires a significant amount of waiting.
+**A:** There is a limited time quest chain of five quests to find them (Nabbed from Nuka-World), and completing the quest chain will cause them to randomly visit your vault every once in a while whenever you're in the game. The quest chain is available even in new vaults, "limited time" refers to it eventually disappearing from your quest log if you leave it a long time. I don't know for certain how long, but have been told it requires a significant amount of waiting.
 
 ## 21.2
 
