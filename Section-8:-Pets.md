@@ -30,7 +30,7 @@
 
 **Q:** *This is a crappy pet, should I sell it?*
 
-**A:** Some pets you will probably never use for their main effect because they're just plain bad. As a secondary effect though, all pets provide a damage bonus on quests and in the vault depending on their rarity, see **[8.9](#89)** for more info. Even useless pets can be used as extra damage, so there's no reason to sell pets. Also, if you're in a survival mode vault, pets have yet another use. If you equip any pet on an explorer or quester and they die, they're still dead (perma-death can't be avoided in survival), but the pet will bring back *everything* they were carrying, including what they had equipped. Obviously giving them a useful pet would be better, but if you don't have any then give them bad pets so that you at least don't have to worry about someone you sent out with good gear dying and losing it.
+**A:** Some pets you will probably never use for their main effect because they're just plain bad. As a secondary effect though, all pets provide a damage bonus on quests and in the vault depending on their rarity, see **[8.9](#89)** for more info. Even useless pets can be used as extra damage, so there's no reason to sell pets. Also, if you're in a survival vault pets have yet another use. If you equip any pet on an explorer or quester and they die, they're still dead (perma-death can't be avoided in survival), but the pet will bring back *everything* they were carrying, including what they had equipped. Obviously giving them a useful pet would be better, but if you don't have any then give them bad pets so that you at least don't have to worry about someone you sent out with good gear dying and losing it.
 
 ## 8.6
 
