@@ -60,7 +60,7 @@ For random quests and explorers though you also have to consider what outfit you
 
 Return speed affects all members of a quest while returning (as they have to travel together). Bonuses don't stack though, only the highest is used, see **[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)** on pet stacking.
 
-Any kind of pet does also provide a very small damage bonus on quests. The only source for this is one of the game's loading screen tips, but I don't think anyone's ever done an analysis on it. As far as I've seen it's not really noticeable, but if you've got extra pets you have nothing else to use for it wouldn't hurt to give them to questers. Unlike in the vault where rooms can only have a number of pets equal to half the room's dweller capacity, every member on a quest team can have a pet.
+Any kind of pet also provides a damage bonus on quests (and in the vault) based on their rarity. See **[8.9](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#89)** for more info. So even if you don't have a pet with a useful effect, you can still bring some along for the damage boost. If you're playing on survival it's also a really good idea to have at least one pet per quest group. If the whole team wipes, you still lose the dwellers, but the pet will bring back all of their equipment.
 
 ## 20.5
 
