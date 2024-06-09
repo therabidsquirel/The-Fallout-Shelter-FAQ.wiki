@@ -2,7 +2,7 @@
 
 **Q:** *How do SPECIALs affect production in a room?*
 
-**A:** Each room has a stat associated with it, which I will call the room stat. Outfits always contribute to the room stat. In resource rooms, more total room stat will mean faster production times. More total luck will also mean a greater chance at more caps being generated when you collect from the room. In living quarters, dwellers with higher charisma will get to shagging faster. All dwellers will eventually get there, higher charisma just speeds it up. In radio rooms more charisma reduces the amount of time it takes to roll and see if a broadcast is generated (when the timer on a radio rooms runs out, it's not guaranteed to generate a signal for you to tap on and call a dweller). In barbershops more charisma reduces the amount of time it takes to make alterations. Storage and training rooms also have room stats, though they don't actually do anything. They can count towards being the "right" room for a dweller though (see **[4.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#42)**).
+**A:** Each room has a stat associated with it, which I will call the room stat. Outfits always contribute to the room stat. In resource rooms, more total room stat will mean faster production times. A higher average luck in the room will increase the chance at caps being generated when you collect from the room. Room stat and luck together will lower the chance of failing rushes. In living quarters, dwellers with higher charisma will get to shagging faster. All dwellers will eventually get there, higher charisma just speeds it up. In radio rooms more charisma reduces the amount of time it takes to roll and see if a broadcast is generated (when the timer on a radio rooms runs out, it's not guaranteed to generate a signal for you to tap on and call a dweller). In barbershops more charisma reduces the amount of time it takes to make alterations. Storage and training rooms also have room stats, though they don't actually do anything. They can count towards being the "right" room for a dweller though (see **[4.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#42)**).
 
 ## 3.2
 
@@ -110,3 +110,9 @@ Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
 Weapon Workshop|22 to unlock|45 to upgrade|75 to upgrade
 Outfit Workshop|32 to unlock|55 to upgrade|90 to upgrade
 Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
+
+## 3.16
+
+**Q:** *How does luck affect bonus caps from rooms?*
+
+**A:** Whenever collecting from a room, or when a rush succeeds, it looks at the average luck in the room to determine the chance for bonus caps. Every point of luck adds 5%, capping at 50% at 10 luck. The actual amount of bonus caps is random. If the chance for bonus caps succeeds, it randomly rolls for 4 tiers of cap rewards, starting with the highest. If the highest 3 all fail then it gives the last, tiny amount of caps.
