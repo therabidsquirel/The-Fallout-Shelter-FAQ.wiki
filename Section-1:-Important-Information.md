@@ -238,3 +238,4 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
   - The Ghoul
 - 1 new room theme
 - New quests
+- Snip Snip, a Mr. Handy variant that's better at fighting incidents
