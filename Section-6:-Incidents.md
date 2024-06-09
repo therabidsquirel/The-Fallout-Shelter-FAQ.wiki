@@ -36,7 +36,7 @@ Radscorpions are the exception to this though. They appear randomly like the oth
 
 **A:** Refer to **[6.2](#62)** on incident strength. In most cases you probably leveled dwellers too much with low endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on health), and your weapon damage might also be too low for how high your average dweller level is. Avoiding as many level ups as possible keeps all incidents fairly weak. The tiny amount of health low endurance dwellers get from level ups will not outscale how much tougher the level ups will make incidents. In the case of internal incidents, having level 3 rooms also might be a problem, and in addition to keeping dweller level low you could also keep room level low until you have high endurance dwellers with better weapons.
 
-You also might want to avoid harder incidents while you gather your strength. Deathclaws are by far the hardest external incident, and they can start attacking at 61 population in normal or 36 in survival. Similarly radscorpions are the hardest internal incident, and they can attack at 50 in normal or 36 in survival. A very common tactic is to sit just below those thresholds while you endurance train your dwellers and gather better weapons. See **[6.11](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#611)** for the thresholds of all incidents.
+You also might want to avoid harder incidents while you gather your strength. Deathclaws are by far the hardest external incident, and they can start attacking at 61 population in normal or 36 in survival. Similarly radscorpions are the hardest internal incident, and they can attack at 51 in normal or 36 in survival (50 and 35 from failed rushes). A very common tactic is to sit just below those thresholds while you endurance train your dwellers and gather better weapons. See **[6.11](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#611)** for the thresholds of all incidents.
 
 ## 6.6
 
@@ -50,13 +50,13 @@ One exception to this animation though is during the very start of an incident, 
 
 **Q:** *When do deathclaws start attacking?*
 
-**A:** The earliest they've been seen definitively is 61 in normal and 36 in survival. It's possible they might appear at 60/35, but there's no hard proof so far. You're definitely safe at 59/34 and lower though. Check out **[6.11](#611)** for the limits for all incidents.
+**A:** See **[6.11](#611)**.
 
 ## 6.8
 
 **Q:** *My pets run out of the room during an incident, do they still help?*
 
-**A:** Pet bonuses still apply whether the pet is visually in the room or not. Objective Completion, Damage, Health, Damage Resist, and XP pets can all be used to help in some way in an incident.
+**A:** Pet bonuses still apply whether the pet is visually in the room or not. Objective Completion, Damage, Health, Damage Resist, and XP pets all have effects that apply to incidents, while all pets contribute damage based on their rarity (see **[8.9](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#89)**).
 
 ## 6.9
 
@@ -70,13 +70,26 @@ This timer can be exploited though. Failing a rush resets the timer, meaning you
 
 **Q:** *When do radscorpions start attacking?*
 
-**A:** They appear to occur earlier from rush failures than random attacks, but the earliest they've been seen (from rushes at least) is 50 in normal and 36 in survival. You should be safe as long as you're beneath that. Check out **[6.11](#611)** for the limits for all incidents.
+**A:** See **[6.11](#611)**.
 
 ## 6.11
 
 **Q:** *When does each incident occur in both normal and survival vaults?*
 
-**A:** There's an excellent post **[here](https://en.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe) attempting to find all of the limits.
+**A:** Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we know most of the exact incident thresholds now. Further up most thresholds are listed, and further down is confirmation that the game specifically checks if population is greater than (not greater than or equal to) the threshold. From other evidence and the **[old post here](https://en.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe), it seems like internal incidents can appear at 1 population lower through failed rushes only. Radscorpions, aliens, and ghouls in survival aren't given a number in the data mine, though we have separately confirmed radscorpions in survival. I don't trust a good chunk of the numbers from the old post because self-reporting of thresholds has not been the most reliable. For one, the incident pool doesn't seem to *immediately* adjust itself once you drop your population. Over the years I've had a few suspicious reports of thresholds where people recently had higher populations.
+
+Here's a table with what I'm currently confident on. For ease of reading, the listed populations are when the incident can start appearing. So for deathclaws in normal for example, 60 is safe, 61 is not.
+
+Incident|Normal - Natural|Normal - Rush|Survival - Natural|Survival - Rush
+:---|:---|:---|:---|:---
+Fires|2|1|2|1
+Radroaches|9|8|6|5
+Mole Rats|31|30|21|20
+Radscorpions|51|50|36|35
+Raiders|14|-|16|-
+Aliens|26|-|?|-
+Feral Ghouls|41|-|?|-
+Deathclaws|61|-|36|-
 
 ## 6.12
 
@@ -92,3 +105,9 @@ This timer can be exploited though. Failing a rush resets the timer, meaning you
 
 - Any other dwellers spending any amount of time in a room with a dead dweller will lose happiness.
 - While the dweller that died won't lose happiness for death or revival, they will lose happiness for being irradiated or low health. Depending on how quickly they were killed they might lose a few points of happiness before dropping dead. If they died while very irradiated they will continue to lose happiness for that reason after being revived.
+
+## 6.14
+
+**Q:** *If I go above an incident threshold, then later drop my population below the threshold, will I still be able to get that incident?*
+
+**A:** No, incident types don't "unlock" like rooms do. You have to be past the threshold to get that incident. It seems there might be a bit of a delay with it though, so if you're going to raise your population to unlock rooms or upgrade workshops and then drop it, you might want to close the game after dropping and give it some time.
