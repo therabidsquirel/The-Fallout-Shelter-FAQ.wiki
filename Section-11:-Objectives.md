@@ -34,7 +34,7 @@
 
 - For objectives to raise dwellers to 100% happiness, if you have dwellers that are at 100% happiness, then removing a dweller from the radio room and throwing them back in keeps everyone at the same happiness level but counts every dweller that is at 100%. Radio rooms make it stupidly easy by having to drag one dweller twice.
 
-- Any kind of deathclaw attack objectives become much easier. When you load up your vault, if you have a signal in a radio room waiting, use it and call a dweller. It's not guaranteed, but you should have a good chance of getting attacked by deathclaws (sometimes raiders or ghouls). Repeatedly sending dwellers in and out of the wastes should also eventually trigger an attack. If you want to be methodical about using the vault door, give **[this post](https://www.reddit.com/r/foshelter/comments/4c83hi/how_to_efficiently_summon_deathclaw_attacks/)** (firaro) a look. Either way, just waiting around for deathclaws to attack can sometimes take quite a while.
+- Any kind of deathclaw attack objectives become much easier. When you load up your vault, if you have a signal in a radio room waiting, use it and call a dweller. It's not guaranteed, but you should have a good chance of getting attacked by deathclaws. Repeatedly sending dwellers in and out of the wastes should also eventually trigger an attack. See **[6.15](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#615)** for confirmation that this can trigger deathclaws. If you want to be methodical about using the vault door, give **[this post](https://www.reddit.com/r/foshelter/comments/4c83hi/how_to_efficiently_summon_deathclaw_attacks/)** (firaro) a look. Either way, just waiting around for deathclaws to attack can sometimes take quite a while.
 
 - They can help with any kind of rush or interior incident related objectives. If you follow the fourth bullet in **[11.2](#112)** for these, you can use the radio room to bring in a new dweller or two solely for using them for the objective(s), then "dispose" of them after you're done. The only real benefit to this is you don't have to worry about messing with the happiness of actual dwellers in your vault from all the failed rushes, as you're essentially using disposable dwellers.
 
@@ -77,3 +77,9 @@ For deathclaws and raiders it's trickier. The most reliable method is to "calibr
 - If you turn HD zoom out off he's much easier to spot when zoomed all the way out. The only disadvantage to this is when he's in an elevator, as when that happen while it's 3D the elevator door is open and the light is green. Zoomed out with HD zoom out off will only have him standing in the elevator. He's not hard to spot in elevators anyway, so I think the benefits of having HD zoom out off definitely outweigh that.
 
 **[This post](https://en.reddit.com/r/foshelter/comments/4wowuy/objective_catch_the_mysterious_stranger_18_times/)** (istril) is a good example of using these tips to find him in a large vault.
+
+## 11.8
+
+**Q:** *Why do I have an objective to kill protectrons/eyebots without a weapon? They're a quest enemy, but I thought that objective type was in the vault only?*
+
+**A:** "Without a weapon" objectives are indeed vault-only, while protectrons and eyebots are quest-only enemies. This is straight up an impossible objective, you'll have to skip it. Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we can see that protectron and eyebot incidents are sitting unused in the game, which unfortunately means they can be selected for this objective type even though they aren't implemented.
