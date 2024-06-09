@@ -14,7 +14,7 @@
 
 **Q:** *Mr. Handy can be sent into the wasteland to explore?*
 
-**A:** He can. You can send at most five in addition to your 25 explorers. Mr. Handy takes no damage while exploring, but he only finds caps and will auto-return once he hits 5000. It takes somewhere in the range of 2.5 to 5 days for him to hit 5000 (it varies a lot), plus there's half whatever it takes in return time as well. For an early game vault 5000 caps every 4 to 7 days is pretty good, so I'd recommend sending any Mr. Handy out early game unless you need his help with incidents or resources.
+**A:** He can. You can send at most five in addition to your 25 explorers and 3 quest groups. Mr. Handy takes no damage while exploring, but he only finds caps and will auto-return once he hits 5000. It takes somewhere in the range of 2.5 to 5 days for him to hit 5000 (it varies a lot), plus there's half whatever it takes in return time as well. For an early game vault 5000 caps every 4 to 7 days is pretty good, so I'd recommend sending any Mr. Handy out early game unless you need his help with incidents or resources.
 
 ## 12.4
 
@@ -26,4 +26,16 @@
 
 **Q:** *What can Mr. Handy not do?*
 
-**A:** He can't auto-tap any icons over dwellers (level up, stat up, giving birth). He also can't collect from a finished crafting room, and he won't do anything to a generated signal from a radio room.
+**A:** He can't auto-tap any icons over dwellers (level up, stat up, giving birth, barbershop). He also can't collect from a finished crafting room, and he won't do anything to a generated signal from a radio room.
+
+## 12.6
+
+**Q:** *How do I get Snip Snip? Can I get multiple?*
+
+**A:** Snip Snip was added in the Android and iOS exclusive 1.16 update, so other platforms are out of luck. He can be gotten in the Power Struggle questline 1.16 added based on the Fallout show. More can be gotten from Mr. Handy boxes, at a 92% chance for Mr. Handy and 8% chance for Snip Snip. I don't know if the rare card from lunchboxes can also be a Snip Snip.
+
+## 12.7
+
+**Q:** *Is Snip Snip any different from a regular Mr. Handy?*
+
+**A:** Apart from the cosmetic difference there is actually a mechanical difference. He's identical to Mr. Handy in every single way except one, he's better at fighting incidents. He takes 33% less damage from every incident except deathclaws, and deals 50% more damage to all incidents. However, given Mr. Handy's damage is fairly low, 50% more still isn't great.
