@@ -76,7 +76,7 @@ This timer can be exploited though. Failing a rush resets the timer, meaning you
 
 **Q:** *When does each incident occur in both normal and survival vaults?*
 
-**A:** Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we know most of the exact incident thresholds now. Further up most thresholds are listed, and further down is confirmation that the game specifically checks if population is greater than (not greater than or equal to) the threshold. From other evidence and the **[old post here](https://en.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe), it seems like internal incidents can appear at 1 population lower through failed rushes only. Radscorpions, aliens, and ghouls in survival aren't given a number in the data mine, though we have separately confirmed radscorpions in survival. I don't trust a good chunk of the numbers from the old post because self-reporting of thresholds has not been the most reliable. For one, the incident pool doesn't seem to *immediately* adjust itself once you drop your population. Over the years I've had a few suspicious reports of thresholds where people recently had higher populations.
+**A:** Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we know most of the exact incident thresholds now. Further up most thresholds are listed, and further down is confirmation that the game specifically checks if population is greater than (not greater than or equal to) the threshold. From other evidence and the **[old post here](https://en.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe), it seems like internal incidents can appear at 1 population lower through failed rushes only. Radscorpions, aliens (version 1.16), and ghouls in survival aren't given a number in the data mine, though we have separately confirmed radscorpions in survival. I don't trust a good chunk of the numbers from the old post because self-reporting of thresholds has not been the most reliable. For one, the incident pool doesn't seem to *immediately* adjust itself once you drop your population. Over the years I've had a few suspicious reports of thresholds where people recently had higher populations.
 
 Here's a table with what I'm currently confident on. For ease of reading, the listed populations are when the incident can start appearing. So for deathclaws in normal for example, 60 is safe, 61 is not.
 
@@ -87,7 +87,7 @@ Radroaches|9|8|6|5
 Mole Rats|31|30|21|20
 Radscorpions|51|50|36|35
 Raiders|14|-|16|-
-Aliens|26|-|?|-
+Aliens (1.16)|26|-|?|-
 Feral Ghouls|41|-|?|-
 Deathclaws|61|-|36|-
 
