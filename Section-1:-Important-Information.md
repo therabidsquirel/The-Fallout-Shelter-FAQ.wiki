@@ -20,29 +20,29 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **A:** As said in **[1.1](#11)** the game generates everything when you load it up based on the current and last played times, and this includes wasteland encounters and loot drops. The game can sometimes have problems properly handling absences more than 24 days though. If you've been away for 24+ days, then it can sometimes generate encounters and loot drops only from around the current time and not from when they started exploring. This can result in tonnes of legendary (junk and recipes) and rare loot drops. They may have also been killed by the encounters generated out that far, so you may have to revive them. I've had absences of multiple months without issues on my vaults, so it only happens sometimes, and I'm not sure on a specific trigger. If it has happened to you and it will take an unreasonable amount of time to wait for them to return, check out **[15.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#153)** on how to return them quickly.
 
-- **[Example 1](https://en.reddit.com/r/foshelter/comments/3y2bkc/not_a_bug_nope_not_at_all_finally_able_to_play/)** (Murdock07)
+- **[Example 1](https://www.reddit.com/r/foshelter/comments/3y2bkc/not_a_bug_nope_not_at_all_finally_able_to_play/)** (Murdock07)
 
-- **[Example 2](https://en.reddit.com/r/foshelter/comments/3zuh2q/i_quit_playing_for_30days_and_my_max_out/)** (janhyua)
+- **[Example 2](https://www.reddit.com/r/foshelter/comments/3zuh2q/i_quit_playing_for_30days_and_my_max_out/)** (janhyua)
 
-- **[Example 3](https://en.reddit.com/r/foshelter/comments/48yyfq/the_update_fixed_one_of_my_vaults_these_guys_wont/)** (tsocx)
+- **[Example 3](https://www.reddit.com/r/foshelter/comments/48yyfq/the_update_fixed_one_of_my_vaults_these_guys_wont/)** (tsocx)
 
-- **[Example 4](https://en.reddit.com/r/foshelter/comments/49d3tt/after_3_months_this_dweller_finally_gets_to/)** (rjrsa)
+- **[Example 4](https://www.reddit.com/r/foshelter/comments/49d3tt/after_3_months_this_dweller_finally_gets_to/)** (rjrsa)
 
-- **[Example 5](https://en.reddit.com/r/foshelter/comments/49mpcj/so_i_came_back_after_two_months_only_to_find_this/)** (Rinneeeee)
+- **[Example 5](https://www.reddit.com/r/foshelter/comments/49mpcj/so_i_came_back_after_two_months_only_to_find_this/)** (Rinneeeee)
 
-- **[Example 6](https://en.reddit.com/r/foshelter/comments/4a4ky6/soon/)** (clutchhomerun)
+- **[Example 6](https://www.reddit.com/r/foshelter/comments/4a4ky6/soon/)** (clutchhomerun)
 
-- **[Example 7](https://en.reddit.com/r/foshelter/comments/4cvzs9/havent_played_in_a_while_got_like_7_dwellers_in/)** (GMan129)
+- **[Example 7](https://www.reddit.com/r/foshelter/comments/4cvzs9/havent_played_in_a_while_got_like_7_dwellers_in/)** (GMan129)
 
-- **[Example 8](https://en.reddit.com/r/foshelter/comments/4db2l5/i_stopped_playing_for_a_while_and_one_dweller_got/)** (MystJake)
+- **[Example 8](https://www.reddit.com/r/foshelter/comments/4db2l5/i_stopped_playing_for_a_while_and_one_dweller_got/)** (MystJake)
 
-- **[Example 9](https://en.reddit.com/r/foshelter/comments/4esazd/i_think_my_game_bugged_out/)** (Bluescope99)
+- **[Example 9](https://www.reddit.com/r/foshelter/comments/4esazd/i_think_my_game_bugged_out/)** (Bluescope99)
 
 ## 1.3
 
 **Q:** *Are there other good sources of information for this game?*
 
-**A:** That depends on what you're looking for. The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter)** is good for lists of things, like lists of weapons, outfits, rooms, cap costs, population requirements, etc. When it comes to more specific information though, like the effects of SPECIAL or how rooms work or whatever else, it sometimes has incorrect information. It's good for a quick number check on something, but don't assume that because it's a wiki that everything on it is correct.
+**A:** That depends on what you're looking for. The **[Fallout wiki](https://fallout.fandom.com/wiki/Fallout_Shelter)** is good for lists of things, like lists of weapons, outfits, rooms, cap costs, population requirements, etc. When it comes to more specific information though, like the effects of SPECIAL or how rooms work or whatever else, it sometimes has incorrect information. It's good for a quick number check on something, but don't assume that because it's a wiki that everything on it is correct.
 
 ## 1.4
 
