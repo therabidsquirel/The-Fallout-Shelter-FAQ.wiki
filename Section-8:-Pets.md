@@ -8,7 +8,7 @@
 
 **Q:** *What's the best pet?*
 
-**A:** Like with outfits, that depends what the dweller is doing. Check **[here](https://en.reddit.com/r/foshelter/comments/4byy49/pets_to_keep_and_bestworst/d1dqbrx)** (ShardisWolfe) for a very good breakdown of all the pet effects and what's useful. An important thing to note though is that for Wasteland Junk pets specifically, their usefulness depends on whether you're in normal or survival. They're amazing in survival but only average in normal. See **[10.12](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#1012)** for more information on how finding junk works.
+**A:** Like with outfits, that depends what the dweller is doing. Check **[here](https://www.reddit.com/r/foshelter/comments/4byy49/pets_to_keep_and_bestworst/d1dqbrx)** (ShardisWolfe) for a very good breakdown of all the pet effects and what's useful. An important thing to note though is that for Wasteland Junk pets specifically, their usefulness depends on whether you're in normal or survival. They're amazing in survival but only average in normal. See **[10.12](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#1012)** for more information on how finding junk works.
 
 ## 8.3
 
