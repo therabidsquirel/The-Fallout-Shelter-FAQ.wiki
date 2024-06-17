@@ -8,7 +8,7 @@
 
 - *Endurance:* Good for health as always, check out **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** for details.
 
-- *Agility:* Increases attack rate. Here's what this **[looks like](https://gfycat.com/SpiritedMajorAllosaurus)** (GOD-WAS-A-MUFFIN). It does **not** affect crit build, only luck does, see my post **[here](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
+- *Agility:* Increases attack rate. Here's what this **[looks like](https://gfycat.com/SpiritedMajorAllosaurus)** (GOD-WAS-A-MUFFIN). It does **not** affect crit build, only luck does, see my post **[here](https://www.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
 
 - *Luck:* Causes the crit meter to build faster for more frequent critical hits. It does **not** affect the loot you get, loot is fixed. It is possible it affects how many caps you get, seeing as how luck does this in the vault and exploration, but I don't know for sure. You can check **[15.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#156)** out yourself to see the breakdown for all (or at least most) quests. While sometimes loot is fixed exactly, it's usually only fixed in two ways:
 
@@ -18,7 +18,7 @@
 
 - *Strength, Charisma, and Intelligence:* While they don't do anything on quests, quests can still sometimes require dwellers to have any SPECIAL stat at a high value to go on the quest, so you might not want to completely ignore these.
 
-The effects of PAL are given in the game's help menu, but nothing is said about SCI. When quests were added in 1.6 a year after the game's release, there was plenty of debate about whether SCI did anything. Initially **[this comment](https://en.reddit.com/r/foshelter/comments/4tbfme/there_was_a_hint_in_the_loading_screens_that_said/d5g7b95)** (SlowbroGGOP) from a notable member of the community was the best evidence that SCI really do have no effect. Over time people agreed on it, and I've never seen any evidence SCI do anything on quests. If you do have any sort of evidence I would be very interested.
+The effects of PAL are given in the game's help menu, but nothing is said about SCI. When quests were added in 1.6 a year after the game's release, there was plenty of debate about whether SCI did anything. Initially **[this comment](https://www.reddit.com/r/foshelter/comments/4tbfme/there_was_a_hint_in_the_loading_screens_that_said/d5g7b95)** (SlowbroGGOP) from a notable member of the community was the best evidence that SCI really do have no effect. Over time people agreed on it, and I've never seen any evidence SCI do anything on quests. If you do have any sort of evidence I would be very interested.
 
 A common claim is that strength increases damage, not just in quests, but everywhere. Sometimes the claim is that it's just melee weapon damage. I've only ever seen claims though, never any data or evidence. The linked comment in the previous paragraph has mention of some testing of strength with melee weapons in quests and noticing no difference. There's also **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)** with further testing I did of strength in general and finding nothing compelling. If you do have any evidence or testing I would again be very interested.
 
@@ -100,7 +100,7 @@ As mentioned in **[20.2](#202)** different weapon types behave a little differen
 
 There is another way to optimize crit usage though, as you can save critical hits indefinitely on the same quest. If you see a check mark appear but in the current fight there's only weak or near dead enemies, then just don't select the check mark. It'll keep appearing over enemies across fights until you select it, so rather than wasting it on radroaches you can save it for a radscorpion, deathclaw, any boss enemy, or whatever is tougher.
 
-Crits build independent of fire rate meaning agility does not affect it, see **[my post](https://en.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
+Crits build independent of fire rate meaning agility does not affect it, see **[my post](https://www.reddit.com/r/foshelter/comments/4uc7rp/the_effect_of_agility_on_crit_build_up_in_quests/)**.
 
 ## 20.9
 
@@ -196,13 +196,13 @@ However, there is a limited method to control the target of enemies. A dweller w
 
 **Q:** *What random wasteland quests are worth it?*
 
-**A:** Check out my post **[here](https://en.reddit.com/r/foshelter/comments/4y3aia/random_wasteland_quests_detailed/)** for a loot summary for all of them, though this is dated to version 1.13. Android and iOS on version 1.16 have some new random quests and even new possible locations. I don't have a list of these unfortunately.
+**A:** Check out my post **[here](https://www.reddit.com/r/foshelter/comments/4y3aia/random_wasteland_quests_detailed/)** for a loot summary for all of them, though this is dated to version 1.13. Android and iOS on version 1.16 have some new random quests and even new possible locations. I don't have a list of these unfortunately.
 
 ## 20.17
 
 **Q:** *Is there somewhere I can easily find the answers for the trivia questions in the Game Show Gauntlet weekly quest?*
 
-**A:** A good compilation of questions with answers is **[here](https://en.reddit.com/r/foshelter/comments/50iljr/game_show_gauntlet_question_bank/)** (istril).
+**A:** A good compilation of questions with answers is **[here](https://www.reddit.com/r/foshelter/comments/50iljr/game_show_gauntlet_question_bank/)** (istril).
 
 ## 20.18
 
@@ -244,7 +244,7 @@ There is however a guaranteed quest clue as one of the rewards at the very end o
 
 **Q:** *What weapons and outfits will I need for quest requirements?*
 
-**A:** User princetonwu made a nice list **[here](https://en.reddit.com/r/foshelter/comments/ujgs0w/list_of_armorsweapons_required_for_quests_so_you/)** of every required weapon and outfit for all the quests, though this is dated to version 1.13. Android and iOS on version 1.16 have a few extra requirements that I don't know specifically. As far as what you need when you just have daily and weekly quests left, I only recall seeing raider armor and radiation suits being required. In most cases variants are fine, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
+**A:** User princetonwu made a nice list **[here](https://www.reddit.com/r/foshelter/comments/ujgs0w/list_of_armorsweapons_required_for_quests_so_you/)** of every required weapon and outfit for all the quests, though this is dated to version 1.13. Android and iOS on version 1.16 have a few extra requirements that I don't know specifically. As far as what you need when you just have daily and weekly quests left, I only recall seeing raider armor and radiation suits being required. In most cases variants are fine, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
 
 ## 20.22
 
