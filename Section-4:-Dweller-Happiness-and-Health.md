@@ -2,7 +2,7 @@
 
 **Q:** *How is a dweller's health determined?*
 
-**A:** A dweller only gets more health **when they level up**, based on what their endurance is at the time (outfit included). Only endurance affects it, nothing else does, not even health pets. This means the dwellers you get at the start will probably have leveled with low endurance, meaning they'll forever be at low health. This also means to maximize health you need to train a dweller to 10 endurance while at level 1, then level them up to 50 with preferably some good endurance gear. See **[my other post](https://en.reddit.com/r/foshelter/comments/4c4m46/everything_health/)** for full details on health, including numbers and formulas. If you'd prefer a video instead, SlowbroGGOP has **[got you covered](https://en.reddit.com/r/foshelter/comments/4lhse0/everything_endurance/)**.
+**A:** A dweller only gets more health **when they level up**, based on what their endurance is at the time (outfit included). Only endurance affects it, nothing else does, not even health pets. This means the dwellers you get at the start will probably have leveled with low endurance, meaning they'll forever be at low health. This also means to maximize health you need to train a dweller to 10 endurance while at level 1, then level them up to 50 with preferably some good endurance gear. See **[my other post](https://www.reddit.com/r/foshelter/comments/4c4m46/everything_health/)** for full details on health, including numbers and formulas. If you'd prefer a video instead, SlowbroGGOP has **[got you covered](https://www.reddit.com/r/foshelter/comments/4lhse0/everything_endurance/)**.
 
 ## 4.2
 
