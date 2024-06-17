@@ -66,7 +66,7 @@ For deathclaws and raiders it's trickier. The most reliable method is to "calibr
 
 **A:** There are a number of things you can do:
 
-- You can use Stranger Chance pets, which sort of act like magnets increasing the chance he will appear in a room one of the pets is in, see **[here](https://en.reddit.com/r/falloutshelter/comments/64kh8e/discussionmysterious_stranger_pet/)** (Mayumi7). The pet effect does not increase his frequency of appearing, it just changes the likelihood of where he will appear. You can only use one per room per the rules of pet stacking (**[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**), but if you have multiple the best method would be to put all of them in separate but close triple rooms (the pet has an increased effect so to say from single to double to triple rooms). That section of your vault where all the pets are will be an area you should always check first then, as it will be a powerful magnet for the Stranger, especially if you have a lot of pets.
+- You can use Stranger Chance pets, which sort of act like magnets increasing the chance he will appear in a room one of the pets is in, see **[here](https://www.reddit.com/r/falloutshelter/comments/64kh8e/discussionmysterious_stranger_pet/)** (Mayumi7). The pet effect does not increase his frequency of appearing, it just changes the likelihood of where he will appear. You can only use one per room per the rules of pet stacking (**[8.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#84)**), but if you have multiple the best method would be to put all of them in separate but close triple rooms (the pet has an increased effect so to say from single to double to triple rooms). That section of your vault where all the pets are will be an area you should always check first then, as it will be a powerful magnet for the Stranger, especially if you have a lot of pets.
 
 - Make sure you have sounds on as when he appears he plays an entrance sound, and it's directional to where he is from where you're looking, so headphones/earbuds with stereo sound will help. The sound will also be louder the closer he is to where you're looking. You'll know you've missed him when his leaving sound plays. The downside here is that if you're zoomed out the sound level is always low as if he was far away, even if he's in the middle of your screen.
 
@@ -76,7 +76,7 @@ For deathclaws and raiders it's trickier. The most reliable method is to "calibr
 
 - If you turn HD zoom out off he's much easier to spot when zoomed all the way out. The only disadvantage to this is when he's in an elevator, as when that happen while it's 3D the elevator door is open and the light is green. Zoomed out with HD zoom out off will only have him standing in the elevator. He's not hard to spot in elevators anyway, so I think the benefits of having HD zoom out off definitely outweigh that.
 
-**[This post](https://en.reddit.com/r/foshelter/comments/4wowuy/objective_catch_the_mysterious_stranger_18_times/)** (istril) is a good example of using these tips to find him in a large vault.
+**[This post](https://www.reddit.com/r/foshelter/comments/4wowuy/objective_catch_the_mysterious_stranger_18_times/)** (istril) is a good example of using these tips to find him in a large vault.
 
 ## 11.8
 
