@@ -155,6 +155,6 @@ No junk, pets, or dwellers are excluded from their categories, the totals you se
 
 **A:** thetoastmonster made two great posts for exactly this. They are correct as of version 1.13. I don't have a list for version 1.16 unfortunately.
 
-- **[Weapons](https://en.reddit.com/r/foshelter/comments/4xnvpr/if_you_wanted_to_craft_one_of_every_weapon_youd/)**
+- **[Weapons](https://www.reddit.com/r/foshelter/comments/4xnvpr/if_you_wanted_to_craft_one_of_every_weapon_youd/)**
 
-- **[Outfits](https://en.reddit.com/r/foshelter/comments/4xo5kp/if_you_wanted_to_craft_one_of_every_outfit_youd/)**
+- **[Outfits](https://www.reddit.com/r/foshelter/comments/4xo5kp/if_you_wanted_to_craft_one_of_every_outfit_youd/)**
