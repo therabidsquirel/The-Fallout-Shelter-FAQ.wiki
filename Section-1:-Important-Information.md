@@ -205,6 +205,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
   - Aliens
 - 1 new external incident
   - Aliens
+- A good chunk of text events in exploration have changed significantly, likely unintentionally given how little sense most changes make. See **[10.12](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#1012)** for all the details.
 - New 6 point total rare outfits can be found exploring, meaning 5 point endurance gear is no longer 100% safe for leveling and may be swapped out. No 6 point outfits have good endurance boosts, and 7 point outfits are all legendary.
 - SPECIAL inheritance in breeding has different stats winning ties (see **[5.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-5:-Breeding#51)**).
 
