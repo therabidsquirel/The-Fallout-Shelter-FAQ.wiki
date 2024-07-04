@@ -4,7 +4,7 @@
 
 **A:** Survival mode is a significantly harder version of the same game.
 
-- Dweller death is permanent (no reviving, though Mr. Handy is excluded and can still die and be repaired like in normal).
+- Dweller death is permanent, no reviving. Mr. Handy is excluded and can still die and be repaired like in normal.
 - All enemies hit harder, from vault incidents, to exploration, to quests. Most exploration events also have higher difficulty values.
 - Incidents occur **much** more frequently.
 - Population thresholds for incidents are lower, the most notable being deathclaws going from 61 to 36 population and radscorpions going from 51 to 36 population (50 to 35 from failed rushes). This makes 35 a very important threshold as it's also when you unlock the endurance training room.
