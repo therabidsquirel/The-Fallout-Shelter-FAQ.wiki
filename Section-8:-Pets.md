@@ -13,7 +13,7 @@
 S Tier:
 - Objective Completion (x3). Lets you grind out objectives much quicker, meaning more chances at rare rewards like pet carriers and Mr. Handy. See **[8.8](#88)**.
 - Child SPECIALs (+3). Just one pet lets you easily give all babies born in your vault a significant boost to their starting SPECIAL, saving a lot of training time. See **[5.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-5:-Breeding#53)**.
-- Wasteland Junk (+100%). In survival with legendary junk being much more common in exploration, this pet is easily S tier for significantly increasing how much explorers bring back. In normal it still increases legendary junk yields overall, but the impact is a lot less noticeable compared to survival, and I'd probably have to rate it A tier there. See **[10.12](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#1012)**.
+- Wasteland Junk (+100%). In survival with legendary junk being much more common in exploration, this pet massively increases how much explorers bring back. In normal it still increases legendary junk yields overall by a significant amount, just not as much compared to survival. See **[10.12](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-10:-The-Wasteland#1012)**.
 
 A Tier:
 - Wasteland Return Speed (x4). Excellent on explorers and quest groups and can save a lot of time.
