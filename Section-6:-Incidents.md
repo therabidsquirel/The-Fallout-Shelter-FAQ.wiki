@@ -8,7 +8,7 @@
 
 **Q:** *What determines how strong incidents are?*
 
-**A:** Let me classify two kinds of incidents, internal (fires, radroaches, mole rats, radscorpions) and external (raiders, feral ghouls, deathclaws, plus aliens in version 1.16). Internal incidents appear inside your vault while external attack from outside.
+**A:** Let me classify two kinds of incidents, internal (fires, radroaches, mole rats, radscorpions) and external (raiders, feral ghouls, deathclaws, plus aliens in version 1.17). Internal incidents appear inside your vault while external attack from outside.
 
 Both internal and external incidents get significantly stronger as your average dweller level increases (viewable in the stats page). The increase in difficulty is significant enough that in a new game I would strongly recommend avoiding leveling up as many dwellers as possible. The only real unavoidable level ups would be during exploration, which you definitely should still do. In a new game your dwellers will have very low endurance, so the tiny amount of health they get from level ups will not outscale how much tougher the level ups will make incidents. It's much safer to only start leveling all your dwellers once you have them properly endurance trained (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)** on health).
 
@@ -76,7 +76,7 @@ This timer can be exploited though. Failing a rush resets the timer, meaning you
 
 **Q:** *When does each incident occur in both normal and survival vaults?*
 
-**A:** Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we know most of the exact incident thresholds now. Further up most thresholds are listed, and further down is confirmation that the game specifically checks if population is greater than (not greater than or equal to) the threshold. From other evidence and the **[old post here](https://www.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe), it seems like internal incidents can appear at 1 population lower through failed rushes only. Radscorpions, aliens (version 1.16), and ghouls in survival aren't given a number in the data mine, though we have separately confirmed radscorpions in survival. I don't trust a good chunk of the numbers from the old post because self-reporting of thresholds has not been the most reliable. For one, the incident pool doesn't seem to *immediately* adjust itself once you drop your population. Over the years I've had a few suspicious reports of thresholds where people recently had higher populations.
+**A:** Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we know most of the exact incident thresholds now. Further up most thresholds are listed, and further down is confirmation that the game specifically checks if population is greater than (not greater than or equal to) the threshold. From other evidence and the **[old post here](https://www.reddit.com/r/foshelter/comments/51dv4y/minimum_population_for_incidents/)** (ShardisWolfe), it seems like internal incidents can appear at 1 population lower through failed rushes only. Radscorpions, aliens (version 1.17), and ghouls in survival aren't given a number in the data mine, though we have separately confirmed radscorpions in survival. I don't trust a good chunk of the numbers from the old post because self-reporting of thresholds has not been the most reliable. For one, the incident pool doesn't seem to *immediately* adjust itself once you drop your population. Over the years I've had a few suspicious reports of thresholds where people recently had higher populations.
 
 Here's a table with what I'm currently confident on. For ease of reading, the listed populations are when the incident can start appearing. So for deathclaws in normal for example, 60 is safe, 61 is not.
 
@@ -87,7 +87,7 @@ Radroaches|9|8|6|5
 Mole Rats|31|30|21|20
 Radscorpions|51|50|36|35
 Raiders|14|-|16|-
-Aliens (1.16)|26|-|?|-
+Aliens (1.17)|26|-|?|-
 Feral Ghouls|41|-|?|-
 Deathclaws|61|-|36|-
 
