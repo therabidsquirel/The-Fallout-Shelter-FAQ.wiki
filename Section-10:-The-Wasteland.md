@@ -106,7 +106,7 @@ See **[10.2](#102)** for the breakdown on how wasteland events work. Whenever an
 
 **Q:** *How do +X% wasteland junk pets work? Are they worth it? What's best for legendary junk?*
 
-**A:** Wasteland Junk pets are amazing in survival but terrible in normal.
+**A:** Wasteland Junk pets are great in normal and even better in survival.
 
 Whenever an explorer finds junk they have the pet's chance of finding a second item of the same tier. In normal and survival this will increase the yields of all junk tiers that explorers bring back. In normal the legendary junk events occur later and are much harder, and this pet can cause an explorer to fill up sooner, but that's also reducing overall trip time. Thanks to testing from Akitoru we know that compared to no pet, it does significantly increase the overall amount of legendary junk found over time. In survival with much easier and earlier legendary junk events the pet is even better.
 
