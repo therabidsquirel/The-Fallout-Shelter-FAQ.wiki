@@ -52,7 +52,7 @@ However, if you care about random wasteland quests, you'll want high agility. Pe
 - Wasteland Return Speed is always useful for saving time.
 - Damage, Health, and Damage Resistance are useful if you're concerned about explorer survivability.
 - Wasteland Junk and Wasteland Return Speed are both very useful for legendary junk in normal and survival, while Damage can help in normal (survival legendary junk events are too easy for Damage pets to matter).
-- Objective Completion pets will help with any exploration related objectives.
+- Objective Completion will help with any exploration related objectives.
 - Wasteland Caps is of course excellent if you want caps.
 - Wasteland Weapons & Outfits is useful if you care less about the good stuff, and more about whatever you can get your hands on.
 
