@@ -48,7 +48,7 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **Q:** *How do I transfer my vault between platforms?*
 
-**A:** There are currently two main versions of the game. Android and iOS have the Fallout show (1.16), anniversary (1.15), and ad (1.14) updates, while all other platforms are on 1.13. 1.16 vaults are not compatible on previous versions. Saves are otherwise the same, so transferring the save file itself between platforms with compatible versions will work. You can transfer from 1.13 to 1.16, but that will be a one way trip.
+**A:** There are currently two main versions of the game. Android and iOS have the Fallout show (1.16/1.17), anniversary (1.15), and ad (1.14) updates, while all other platforms are on 1.13. 1.17 vaults are not compatible on previous versions. Saves are otherwise the same, so transferring the save file itself between platforms with compatible versions will work. You can transfer from 1.13 to 1.17, but that will be a one way trip.
 
 There are plenty of methods of moving files between devices, so look those up if you don't know any for your device. The Vault#.sav.bkp files are backup files for the vault. I would strongly recommend manually creating backups though, info on that in **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**. Here's where the saves are located:
 
@@ -106,7 +106,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 **Q:** *I haven't played in a while, what's been added and what have I missed?*
 
-**A:** If you're on Android or iOS, two significant updates have happened recently, the **[Fallout Anniversary Update](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** (1.15) and the update for the Fallout Show (1.16). If you're on any other platform (version 1.13) then chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017. **[This site](https://www.ipa4fun.com/history/28790/)** has a list of every APK for seemingly every game version. Selecting any version lists what was added in that update, and then provides a further link to download an APK. While I can't verify how trustworthy any of the downloads are, this seems to be the best site currently for a full version history, as Bethesda took down their forums where there used to be a version history post for this game.
+**A:** If you're on Android or iOS, three significant updates have happened recently, the **[Fallout Anniversary Update](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** (1.15) and two updates for the Fallout Show (1.16 and 1.17). If you're on any other platform (version 1.13) then chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017. **[This site](https://www.ipa4fun.com/history/28790/)** has a list of every APK for seemingly every game version. Selecting any version lists what was added in that update, and then provides a further link to download an APK. While I can't verify how trustworthy any of the downloads are, this seems to be the best site currently for a full version history, as Bethesda took down their forums where there used to be a version history post for this game.
 
 Also note that most of the 1.13 and 1.14 versions are not real updates, they're just the seasonal events being turned on and off, and this site lists them all even though those version numbers don't even show in-game.
 
@@ -211,9 +211,9 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 ## 1.13
 
-**Q:** What did the 1.16/Fallout show update add/change?
+**Q:** What did the 1.16/1st Fallout show update add/change?
 
-**A:** Android and iOS are currently on this version, another exclusive update. Here's the additions:
+**A:** Another mobile-exclusive update. Here's the additions:
 
 - 11 new weapons
   - 4 Tranq Guns (rare)
@@ -240,3 +240,20 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 - 1 new room theme
 - New quests
 - Snip Snip, a Mr. Handy variant that's better at fighting incidents
+
+## 1.14
+
+**Q:** What did the 1.17/2nd Fallout show update add/change?
+
+**A:** Android and iOS are currently on this version, another exclusive update. Here's the additions:
+
+- 5 new weapons
+  - 5 BOS Assault Rifles (rare)
+- 1 new outfit
+  - Moldaver's Armor (legendary)
+- 3 new legendary dwellers all from the Fallout show
+  - Chet
+  - Norm
+  - Moldaver
+- The Armor Piercing BOS Assault Rifle (19-21) now dethrones the Plasma Rifle (17-18) as the highest damage rare weapon. Dragon's Maw is still the highest damage legendary regardless of being on version 1.13 or 1.17.
+- Moldaver's Amor is craftable and unisex, and comes with a 4EL, 2SP bonus. The high EL bonus makes it one of the best outfits for finding legendary junk in normal.
