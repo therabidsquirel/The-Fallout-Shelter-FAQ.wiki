@@ -2,7 +2,12 @@
 
 **Q:** *What is survival mode?*
 
-**A:** Survival mode is a significantly harder version of the same game. Incidents occur **much** more frequently and are tougher, quests and especially exploration are much harder, and dweller death is permanent (no reviving, though Mr. Handy is excluded and can still die and be repaired like in normal). Another important thing to note is that population thresholds for incidents are lower, the most notable being deathclaws going from 61 to 36 population and radscorpions going from 51 to 36 population (50 to 35 from failed rushes), making 35 a very important threshold (as it's also when you unlock the endurance training room).
+**A:** Survival mode is a significantly harder version of the same game.
+
+- Dweller death is permanent (no reviving, though Mr. Handy is excluded and can still die and be repaired like in normal).
+- All enemies hit harder, from vault incidents, to exploration, to quests. Most exploration events also have higher difficulty values.
+- Incidents occur **much** more frequently.
+- Population thresholds for incidents are lower, the most notable being deathclaws going from 61 to 36 population and radscorpions going from 51 to 36 population (50 to 35 from failed rushes). This makes 35 a very important threshold as it's also when you unlock the endurance training room.
 
 You are also rewarded in a way for playing survival though in that you'll find far more legendary junk while exploring.
 
