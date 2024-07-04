@@ -2,12 +2,11 @@
 
 **Q:** *Where can I find a list of weapons/outfits?*
 
-**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, which you need depends on your game version. 1.16 is Android and iOS, 1.13 is every other platform.
+**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, which you need depends on your game version. 1.17 is Android and iOS, 1.13 is every other platform.
 
 For version 1.13, give **[this post](https://www.reddit.com/r/foshelter/comments/4wjj95/vdsg_weapons_and_outfits/)** of mine a look for both weapons and outfits.
 
-For version 1.16, I unfortunately only have **[this post](https://www.reddit.com/r/foshelter/comments/1832fbr/the_most_updated_and_complete_weapons_chart/)** (Shado80) for weapons, except it's dated to 1.15 and doesn't include the 11 new weapons that 1.16 added. I don't have a picture for outfits at all.
-
+For version 1.17, give these posts **[for weapons](https://www.reddit.com/r/foshelter/comments/1dthhn1/fallout_shelter_weapons_list/)** and **[for outfits](https://www.reddit.com/r/foshelter/comments/1dthm90/fallout_shelter_outfits_list/)** from TheUndeterredAstral a look. Their weapon post is just missing Henrietta from Old Longfellow. Their outfit post is missing the Tattered Longcoat from Old Longfellow, all 6 seasonal outfits, and potentially the Alien Space Suit (alien face variant), though I need confirmation on that last one.
 
 ## 7.2
 
