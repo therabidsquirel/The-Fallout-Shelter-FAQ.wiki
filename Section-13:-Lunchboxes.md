@@ -55,3 +55,9 @@ In the rare card, the chance for 500 caps or a rare dweller are fairly high, whi
 **Q:** *I'm trying to get Old Longfellow and his gear, are they not in lunchboxes?*
 
 **A:** I don't think you can get his gear by itself, I think the only way is to get him as his gear comes with him. Before I suspected that he was limited time, but I've had confirmation well after his release from a Steam user that he can be found in lunchboxes.
+
+## 13.4
+
+**Q:** *What legendary dwellers am I missing?*
+
+**A:** On mobile (version 1.17) there are 35 legendary dwellers total, all other platforms (version 1.13) have 23. See **[this post](https://www.reddit.com/r/foshelter/comments/1dy4kqz/fallout_shelter_legendary_dwellers_list/)** for what the completed VDSG for dwellers looks like in 1.17. I don't have a list for 1.13, though you can reference the dwellers that won't be there by checking out **[1.12](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#112)**, **[1.13](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#113)**, and **[1.14](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#114)** to see which ones were added by the mobile updates.
