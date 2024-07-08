@@ -168,7 +168,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 ## 1.12
 
-**Q:** What did the 1.15/anniversary update add/change?
+**Q:** *What did the 1.15/anniversary update add/change?*
 
 **A:** Android and iOS have exclusively received the 1.15 update while all other platforms are version 1.13. If you're wondering what the differences are, **[this page](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** was the official announcement from Bethesda about 1.15. To be exact:
 
@@ -211,7 +211,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 ## 1.13
 
-**Q:** What did the 1.16/1st Fallout show update add/change?
+**Q:** *What did the 1.16/1st Fallout show update add/change?*
 
 **A:** Another mobile-exclusive update. Here's the additions:
 
@@ -243,7 +243,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 ## 1.14
 
-**Q:** What did the 1.17/2nd Fallout show update add/change?
+**Q:** *What did the 1.17/2nd Fallout show update add/change?*
 
 **A:** Android and iOS are currently on this version, another exclusive update. Here's the additions:
 
