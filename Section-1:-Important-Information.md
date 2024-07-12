@@ -237,6 +237,8 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
   - Maximus
   - Snake Oil Salesman
   - The Ghoul
+- 1 new pet from the Fallout show
+  - CX404 (+42% XP, legendary)
 - 1 new room theme
 - New quests
 - Snip Snip, a Mr. Handy variant that's better at fighting incidents
