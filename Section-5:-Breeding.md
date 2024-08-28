@@ -4,9 +4,9 @@
 
 **A:** Yes, but you have limited control. There are only two methods of influencing SPECIAL, one being the chance at getting rare/legendary children with high stat parents (see **[5.4](#54)**), and the other being highest stat inheritance. Children will always have a "primary" stat, one that just starts off higher than any others. It does not change their total SPECIAL, just which is highest with the points they have. With common children for example this will be the stat that starts at 3 while the others have 2 or 1. Children inherit the primary stat from either parent at a 50/50 chance. The primary stat of the parent is whatever their highest stat is at the time of conception (outfits not included).
 
-If a parent has multiple stats tied for highest, the game has a built-in algorithm for determining which stat it considers to be the highest for that dweller. This algorithm is different whether you're on version 1.17 (Android and iOS) or version 1.13 (every other platform).
+If a parent has multiple stats tied for highest, the game has a built-in algorithm for determining which stat it considers to be the highest for that dweller. This algorithm is different whether you're on version 1.18 (Android and iOS) or version 1.13 (every other platform).
 
-For 1.17, all I currently know is that strength is inherited when all stats are tied (like max SPECIAL).
+For 1.18, all I currently know is that strength is inherited when all stats are tied (like max SPECIAL).
 
 For 1.13, **[this post](https://www.reddit.com/r/foshelter/comments/10e6k4o/proficiency_stat_of_baby/)** (Apples_Brother) has the breakdown for every combination of tied stats and what stat wins the tie and is inherited. Of note:
 
@@ -28,7 +28,7 @@ If you successfully use a Twins Chance pet for a pregnancy you also get a chance
 
 There's a hidden benefit to having twins though which is that their SPECIALs are linked to each other, meaning if you train any stat of either twin, regardless of where the other is they both gain the increase. This includes spending Quantums to speed up training, both twins get the increase but Quantums are only consumed for one of them. You can fully max both of their SPECIALs by just training one of them. Use this to your advantage by having them in different training rooms at the same time, so they train twice as fast, or by putting one to work somewhere while the other does the training for both. Regular levels are not linked, they still have normal level ups independently. Here's **[the post](https://www.reddit.com/r/fallout_shelter/comments/o5zb09/til_about_twins/)** that drew my attention to it. While it's likely that triplets also have their SPECIAL linked then, because their chance is so low this isn't something I've confirmed yet.
 
-There's a caveat to the previous point though, fully outlined in the **[issue here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/4)**, which is that twin SPECIAL linking doesn't appear to work on some platforms, and there's maybe another condition required for their SPECIAL to link. So far I believe it works on Steam but not mobile (Android and iOS). It's possible this extends to game versions, mobile being 1.17 and everything else being 1.13, but I can't say anything with certainty. If anyone knows anything regarding this please let me know.
+There's two caveats to the previous point though, fully outlined in the **[issue here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/4)**. One is that twin SPECIAL linking only works in version 1.13, meaning Android and iOS which have had exclusive updates don't have SPECIAL linking. Two is that even in version 1.13 it doesn't work for some people, my guess being a bug, but I haven't been able to track down a cause or get twins that aren't linked.
 
 This pet can be synergized with a Child SPECIALs pet. Twins Chance needs to be equipped when the baby icon shows up, while Child SPECIALs then needs to be equipped when you tap the baby icon.
 
