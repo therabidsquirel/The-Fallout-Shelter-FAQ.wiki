@@ -2,7 +2,7 @@
 
 **Q:** *Where can I find a list of pets?*
 
-**A:** The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter_pets)** has a good list of all the breeds and their legendary versions, plus the possible stat variance for each pet. You can check out **[this post](https://www.reddit.com/r/foshelter/comments/1e0yxsx/fallout_shelter_pets_list/)** (TheUndeterredAstral) to see what the completed VDSG looks like for version 1.17. Version 1.17 has 101 pets, version 1.13 has 99. The pet type Alien Drone and the legendary pet CX404 are the two exclusive to 1.17.
+**A:** The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter_pets)** has a good list of all the breeds and their legendary versions, plus the possible stat variance for each pet. You can check out **[this post](https://www.reddit.com/r/foshelter/comments/1e0yxsx/fallout_shelter_pets_list/)** (TheUndeterredAstral) to see what the completed VDSG looks like for version 1.18 (minus the Rollerbrain). Version 1.18 has 102 pets, version 1.13 has 99. The pet type Alien Drone and the legendary pets CX404 and Rollerbrain are the three exclusive to 1.18.
 
 ## 8.2
 
