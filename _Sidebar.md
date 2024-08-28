@@ -21,3 +21,4 @@
 - [19: Nuka Cola Quantum](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-19:-Nuka-Cola-Quantum)
 - [20: Quests](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-20:-Quests)
 - [21: Bottle and Cappy](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-21:-Bottle-and-Cappy)
+- [22: Ads for Rewards](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-22:-Ads-for-Rewards)
