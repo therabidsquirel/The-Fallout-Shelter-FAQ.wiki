@@ -247,7 +247,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 **Q:** *What did the 1.17/2nd Fallout show update add/change?*
 
-**A:** Android and iOS are currently on this version, another exclusive update. Here's the additions:
+**A:** Another mobile-exclusive update. Here's the additions:
 
 - 5 new weapons
   - 5 BOS Assault Rifles (rare)
@@ -259,3 +259,26 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
   - Moldaver
 - The Armor Piercing BOS Assault Rifle (19-21) now dethrones the Plasma Rifle (17-18) as the highest damage rare weapon. Dragon's Maw is still the highest damage legendary regardless of being on version 1.13 or 1.17.
 - Moldaver's Amor is craftable and unisex, and comes with a 4EL, 2SP bonus. The high EL bonus makes it one of the best outfits for finding legendary junk in normal.
+
+## 1.15
+
+**Q:** *What did the 1.18/3rd Fallout show update add/change?*
+
+**A:** Android and iOS are currently on this version, another exclusive update. Here's the additions:
+
+- 9 new weapons
+  - 4 Surgical Rippers (rare)
+  - 5 .50 Cal Machine Guns (rare)
+- 4 new outfits
+  - Enclave Security Outfit (rare)
+  - Vault Security Outfit (rare)
+  - Wilzig's Travelwear (legendary)
+  - Sleek Suit (legendary)
+- 4 new legendary dwellers all from the Fallout show
+  - Wilzig
+  - Betty
+  - Hank
+  - Cooper Howard
+- 1 new pet from the Fallout show
+  - Rollerbrain (happiness, legendary)
+- While you'd think a .50 cal machine gun would do more damage than a BOS assault rifle (which is 5.56mm), the variants do less damage than equivalent BOS assault rifle variants, meaning the Armor Piercing BOS Assault Rifle (19-21) is still the best rare.
