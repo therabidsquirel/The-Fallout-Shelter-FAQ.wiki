@@ -73,3 +73,21 @@
 The first is as you're loading into your vault, repeatedly tap the area the ad play button is in. There's a small window as the game loads where you can hit the button regardless of the ad timer. It should hopefully be back to normal after watching an ad.
 
 If you can't get that to work, the other fix is reinstalling the game. You'll have to ensure your saves are backed up before uninstalling. A word of caution though, I've seen reports from multiple people that they weren't able to get their vaults back from cloud saving after reinstalling. I'm not sure it's something you'd want to rely on, I wouldn't. If this has happened to you try restarting the app a few times after reinstalling, see if that causes things to finally load. Otherwise if you can make manual backups that would be far better (see **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**). If not, it might be better to live with it than risk losing your vault.
+
+## 16.13
+
+**Q:** *Sometimes when I open the wasteland UI there are graphical glitches, like explorers/quest groups being tinted red or counts of stimpaks and other things being overlaid. Why does this happen?*
+
+**A:** I don't know why it happens, but they are just graphical glitches. You can try closing and reopening the UI, and if that doesn't work then closing and reopening the game probably will.
+
+## 16.14
+
+**Q:** *Why can't I delete a room or elevator that I definitely should be able to delete?*
+
+**A:** Sometimes the game just glitches and gets confused. If deleting that room or elevator for sure won't cut off any other room or elevator from the vault entrance, but you can't delete it, then restarting the game fixes the issue.
+
+## 16.15
+
+**Q:** *Why do some of my dwellers in power armor not wear helmets?*
+
+**A:** Some just don't, I'm not sure on the cause of this glitch or what you can do to fix it. At the very least it was introduced in one of the mobile-exclusive updates, so only Android and iOS are affected by this glitch.
