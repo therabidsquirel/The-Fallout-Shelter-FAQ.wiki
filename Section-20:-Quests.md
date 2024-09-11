@@ -269,6 +269,8 @@ There is however a guaranteed quest clue as one of the rewards at the very end o
 
 - American Labour Day (first Monday of September)
   - Labor Dispute! (5 stage)
+
+- National Football League Kickoff (the Thursday after Labour Day)
   - The Gridiron Gang (3 stage)
 
 - Halloween (October 31)
