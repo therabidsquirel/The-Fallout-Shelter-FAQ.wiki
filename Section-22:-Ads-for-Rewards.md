@@ -16,7 +16,7 @@
 
 - In the room rush UI you can do a guaranteed rush. The rewards are no different from a regular successful rush, and a recent rush penalty is applied like usual to the failure chance if you immediately try to rush that room again. These ads have a 30 minute cooldown and have no requirements.
 
-- When you find the Mysterious Stranger you can watch ads to double the reward you get from him. I believe this can be done every time you find him, and has no cooldown or requirements.
+- When you find the Mysterious Stranger you can watch ads to double the reward you get from him. There is a cooldown on these ads, but while they're on cooldown you immediately get caps from him like normal, so I don't know how long the cooldown is unfortunately. I don't believe there are requirements for these ads.
 
 ## 22.3
 
