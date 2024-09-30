@@ -94,13 +94,13 @@ If that doesn't work, you'll have to use a save editor. Check **[15.2](#152)** f
 
 **Q:** *Are there any mods out there for the game?*
 
-**A:** I'm sure there are quite a few, but looking for them might be risky.
+**A:** The game has unfortunately never had a huge modding scene. There are definitely some out there, but I can't guarantee the safety of much.
 
-- If you're on Android or Windows robot9706 has a **[modded version of the game](http://robot9706.github.io/FSSE/?s=undw)** you can download. It includes things like unlimited dwellers and the ability to destroy any rooms. For Windows only robot9706 also has an **[extended version](http://robot9706.github.io/FSSE/Outfits/alpha.html)** which allows you to implement custom outfit textures.
+- If you're on PC robot9706 has a **[modded version of the game](https://www.nexusmods.com/falloutshelter/mods/2/?)** you can download. It includes things like unlimited dwellers and the ability to destroy any rooms. **[Nexus Mods](https://www.nexusmods.com/falloutshelter/mods/)** is probably your best bet in general for mods, though a good chunk of results aren't even mods and are just saves that people have uploaded.
 
-- Someone found **[this](http://faloutshelter.com/fallout-shelter-v1-1-mod/)** for Android which makes a lot of things unlimited. It appears to be trustworthy. It's an APK, so you'll have to uninstall the normal game then install the modded version from it. Don't forget to backup your vault(s) first, otherwise you'll lose them when uninstalling.
+- If you're on Android you could find a modded APK to download, though I don't know of any that are trustworthy. Download and install at your own discretion. With a modded APK you'll have to uninstall the vanilla game first, a process which will delete your saves, so back them up if you care about them. Then you install from the modded APK. You might have to enable permissions on your phone to install from APKs, since that's something that might be turned off by default as installing random APKs is risky.
 
-If anyone knows of anything else that is trustworthy I could include it here.
+- If you're on any other platform, I don't think modding is possible unfortunately.
 
 ## 15.6
 
