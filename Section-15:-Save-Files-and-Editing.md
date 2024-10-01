@@ -98,7 +98,7 @@ If that doesn't work, you'll have to use a save editor. Check **[15.2](#152)** f
 
 - If you're on PC robot9706 has a **[modded version of the game](https://www.nexusmods.com/falloutshelter/mods/2/?)** you can download. It includes things like unlimited dwellers and the ability to destroy any rooms. **[Nexus Mods](https://www.nexusmods.com/falloutshelter/mods/)** is probably your best bet in general for mods, though a good chunk of results aren't even mods and are just saves that people have uploaded.
 
-- If you're on Android you could find a modded APK to download, though I don't know of any that are trustworthy. Download and install at your own discretion. With a modded APK you'll have to uninstall the vanilla game first, a process which will delete your saves, so back them up if you care about them. Then you install from the modded APK. You might have to enable permissions on your phone to install from APKs, since that's something that might be turned off by default as installing random APKs is risky.
+- If you're on Android you could find a modded APK to download, though I don't know of any that are trustworthy. Download and install at your own discretion. With a modded APK you'll have to uninstall the vanilla game first, a process which will delete your saves, so back them up if you care about them. Then you install from the modded APK. You might have to enable permissions on your device to install from APKs, since that's something that might be turned off by default as installing random APKs is risky.
 
 - If you're on any other platform, I don't think modding is possible unfortunately.
 
