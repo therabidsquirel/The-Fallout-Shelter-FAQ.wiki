@@ -8,7 +8,7 @@
 
 **Q:** *What is Mr. Handy even good for?*
 
-**A:** There's a limit of one Mr. Handy per floor. You put one on a floor, and they'll automatically hover over and collect from any resource room when it's ready. It's not immediate, but if you have a good amount of excess resource production and storage plus a Mr. Handy on all of your resource floors, then you don't have to worry about manually collecting at all. One by himself is not that useful. Beyond resource collection Mr. Handy also rushes to help with any incident that breaks out on his floor, though his damage is awful. You can send him exploring (see **[12.3](#123)**), he can help quite a bit with "without a weapon" objectives (see **[11.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-11:-Objectives#114)**), and he can help with resource collection objectives (bullet 8 in **[11.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-11:-Objectives#112)**).
+**A:** There's a limit of one Mr. Handy per floor. You put one on a floor, and they'll automatically hover over and collect from any resource room when it's ready. It's not immediate, but if you have a good amount of excess resource production and storage plus a Mr. Handy on all of your resource floors, then you don't have to worry about manually collecting at all. One by himself is not that useful. Beyond resource collection Mr. Handy also rushes to help with any incident that breaks out on his floor, though his damage is awful (see **[12.8](#128)**). You can send him exploring (see **[12.3](#123)**), he can help quite a bit with "without a weapon" objectives (see **[11.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-11:-Objectives#114)**), and he can help with resource collection objectives (bullet 8 in **[11.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-11:-Objectives#112)**).
 
 ## 12.3
 
@@ -38,4 +38,21 @@
 
 **Q:** *Is Snip Snip any different from a regular Mr. Handy?*
 
-**A:** Apart from the cosmetic difference there is actually a mechanical difference. He's identical to Mr. Handy in every single way except one, he's better at fighting incidents. He takes 33% less damage from every incident except deathclaws, and deals 50% more damage to all incidents. However, given Mr. Handy's damage is fairly low, 50% more still isn't great.
+**A:** Apart from the cosmetic difference there is actually a mechanical difference. He's identical to Mr. Handy in every single way except one, he's better at fighting incidents. He takes 33% less damage from every incident except deathclaws, and deals 50% more damage to all incidents. However, given Mr. Handy's damage is fairly low, 50% more still isn't great. See **[12.8](#128)** for exact numbers.
+
+## 12.8
+
+**Q:** *How much damage do Mr. Handy and Snip Snip deal and take?*
+
+**A:** Here's a table. Against fires, since damage isn't used and each dweller just adds a static amount for being there, I don't know what it represents. It's possible it's a dweller equivalent, meaning Mr. Handy is worth 1 dweller when fire fighting while Snip Snip is worth 1.5, but I can't currently confirm. If true, it would mean fires are the one incident Mr. Handy and Snip Snip actually contribute significantly to.
+
+Incident|Mr. Handy damage dealt|Mr. Handy damage taken|Snip Snip damage dealt|Snip Snip damage dealt
+:---|:---|:---|:---|:---
+Fire|1|2.76|1.5|1.85
+Radroaches|1|0.38|1.5|0.25
+Mole Rats|3|4.14|4.5|2.77
+Radscorpions|3|5|4.5|3.35
+Raiders|2|3.25|3|2.18
+Aliens (1.22)|?|?|?|?
+Feral Ghouls|2|4|3|2.68
+Deathclaws|3|6.5|4.5|6.5
