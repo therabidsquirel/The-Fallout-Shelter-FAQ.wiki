@@ -8,8 +8,32 @@
 
 **Q:** *What do they do when they visit?*
 
-**A:** They wander around in your vault randomly, making stops in rooms. Whenever they stop in a room there's a chance they'll start dancing. If you tap on them while they're dancing you'll get a reward. Cappy dances in almost every room and rewards caps when tapped, while Bottle dances much less frequently but can reward caps or Quantums. After a while, whether you've been tapping them or not, they'll leave.
+**A:** They wander around in your vault randomly, making stops in rooms. Whenever they stop in a room there's a chance they'll start dancing. If you select them while they're dancing you'll get a reward. Cappy dances in almost every room and rewards caps when selected (with a very rare chance for Quantums), while Bottle dances much less frequently but can reward caps or Quantums. After a while, whether you've been selecting them or not, they'll leave. See **[21.3](#213)** for the exact rewards.
 
 For the duration of their visit they also provide a temporary +20% happiness boost to everyone in the vault. If a dweller was higher than 80% happiness before the visit (including 100%) they will return to exactly what they were before (unlike the small bonus from radio rooms).
 
-Unfortunately, as they open the vault door when they enter and leave, they are capable of triggering deathclaws (if you have the population to trigger them of course). See **[6.15](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#615)** for confirmation on this. You cannot refuse their entry or stop them from coming, once you've done their quests they will forever visit your vault with no way to influence it. Them opening the door probably won't be a problem for you anyway, but just so you're aware.
+While it was long thought that the opening of the vault door as they enter and leave could trigger deathclaws, this has been debunked. Opening the door does add to a value that increases the chances of a deathclaw attack the higher it gets, but the game specifically checks if it's a dweller or Mr. Handy opening the door, not Bottle and Cappy. More on this in **[6.15](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-6:-Incidents#615)**.
+
+## 21.3
+
+**Q:** *What are the exact rewards from Bottle and Cappy?*
+
+**A:** You'll get one of the following rewards when selecting them. For Bottle:
+
+Reward | Chance | Min Amount | Max Amount
+:---|:---|:---|:---
+Caps | 42% | 100 | 150
+Caps | 26% | 150 | 200
+Quantums | 25% | 1 | 1
+Quantums | 6% | 2 | 4
+Quantums | 1% | 5 | 5
+
+For Cappy:
+
+Reward | Chance | Min Amount | Max Amount
+:---|:---|:---|:---
+Caps | 24.99% | 25 | 50
+Caps | 45% | 50 | 75
+Caps | 25% | 100 | 125
+Caps | 5% | 150 | 200
+Quantums | 0.01% | 5 | 5
