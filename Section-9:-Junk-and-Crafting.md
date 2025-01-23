@@ -50,11 +50,11 @@ Henrietta is currently the only non-craftable weapon in both version 1.13 and 1.
 
 **A:** You also need to upgrade your crafting rooms to be able to craft rare (level 2) and legendary (level 3) items. Upgrading the crafting rooms requires you to have a certain population when you do the upgrade, unlike unlocking rooms which are unlocked permanently once you reach the population. Once you have upgraded the room to the appropriate level, don't forget you need the recipe, junk, and caps to craft something. For the theme workshop you can always craft any of the themes, all upgrading does is hugely reduce crafting times. Here's the population requirements for upgrading the workshops:
 
-Room|Level 1|Level 2|Level 3
+Room | Level 1 | Level 2 | Level 3
 :---|:---|:---|:---
-Weapon Workshop|22 to unlock|45 to upgrade|75 to upgrade
-Outfit Workshop|32 to unlock|55 to upgrade|90 to upgrade
-Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
+Weapon Workshop | 22 to unlock | 45 to upgrade | 75 to upgrade
+Outfit Workshop | 32 to unlock | 55 to upgrade | 90 to upgrade
+Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 ## 9.6
 
@@ -134,12 +134,12 @@ Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
 
 However, the VDSG excludes some weapons and outfits in both spaces and the total until they're found, meaning you can still fill the VDSG and be missing some items. This is no doubt done because some are exceedingly rare to find, like Henrietta and the Tattered Longcoat only coming with Old Longfellow from lunchboxes. The following table lists the totals for weapons and outfits, in versions 1.13 and 1.22, in a brand new vault and with everything collected:
 
-VDSG Category|New Vault|Full Total
+VDSG Category | New Vault | Full Total
 :---|:---|:---
-1.13 Weapons|182|183
-1.13 Outfits|131|138
-1.22 Weapons|238|239
-1.22 Outfits|147|160
+1.13 Weapons | 182 | 183
+1.13 Outfits | 131 | 138
+1.22 Weapons | 238 | 239
+1.22 Outfits | 147 | 160
 
 No junk, pets, or dwellers are excluded from their categories, the totals you see in a new vault are the real totals. As for what is hidden, the weapon is Henrietta since it's the only non-craftable weapon. For outfits that's more of a guessing game. The Tattered Longcoat is for sure one of them. For the other 6 in 1.13 it's possible it's all the seasonal outfits (the 5 rare and 1 legendary), but that's just a guess. For the additional 6 in 1.22 I have no idea.
 
