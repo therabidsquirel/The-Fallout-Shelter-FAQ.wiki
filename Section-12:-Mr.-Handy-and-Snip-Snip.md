@@ -44,7 +44,7 @@
 
 **Q:** *How much damage do Mr. Handy and Snip Snip deal and take?*
 
-**A:** Here's a table. Against fires, since damage isn't used and each dweller just adds a static amount for being there, I don't know what it represents. It's possible it's a dweller equivalent, meaning Mr. Handy is worth 1 dweller when fire fighting while Snip Snip is worth 1.5, but I can't currently confirm. If true, it would mean fires are the one incident Mr. Handy and Snip Snip actually contribute significantly to.
+**A:** Here's a table. Against fires, since damage isn't used, each dweller contributes 1 point towards fighting fires. Mr. Handy also contributes 1 point, making it the only incident where he remains on par with dwellers. Snip Snip is even better counting as 1.5 dwellers. This is particularly useful in survival where fires are the only real threat once dwellers have high damage weapons.
 
 Incident|Mr. Handy damage dealt|Mr. Handy damage taken|Snip Snip damage dealt|Snip Snip damage dealt
 :---|:---|:---|:---|:---
