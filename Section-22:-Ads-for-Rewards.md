@@ -24,12 +24,25 @@
 
 **A:** You'll get one type of item at a time from these ads, according to the following table:
 
-Reward|Chance|Min Amount|Max Amount
+Reward | Chance | Min Amount | Max Amount
 :---|:---|:---|:---
-Caps|50%|300|500
-Quantums|40%|5|15
-Lunchbox|5%|1|1
-Pet Carrier|5%|1|1
+Caps | 50% | 300 | 500
+Quantums | 40% | 5 | 15
+Lunchbox | 5% | 1 | 1
+Pet Carrier | 5% | 1 | 1
+
+The cap reward however can be further boosted depending on the number of rooms you have in your vault. Merge level is ignored, so a double room counts as 2 and a triple as 3. Elevators don't count. Depending on what range of rooms your vault falls into, you can multiply the cap reward by the following multiplier:
+
+Room Range | Multiplier
+:---|:---
+0-10 | 1
+11-20 | 1.5
+21-30 | 2
+31-40 | 2.5
+41-50 | 3
+51-60 | 3.5
+61-70 | 4
+71-10,000 | 5
 
 ## 22.4
 
