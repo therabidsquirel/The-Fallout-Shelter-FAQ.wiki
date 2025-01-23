@@ -149,39 +149,27 @@ For normal quests it's the listed required level. A required level in the single
 **A:** It's probably a boss enemy. All bosses will have a skull next to their health bar to indicate this. It's usually best to focus fire on the bosses to take them down as quick as possible, both because they can deal a lot more damage and they all have special attacks. As soon as you enter a room you can see the enemies (or start to see them coming up from the ground). The fight won't start until everyone is fully in the room though, meaning you can't see the health bars right away. You can instead use visual cues to determine if an enemy is a boss. I don't know if the 1.15 enemies (protectrons, eyebots, and aliens) have boss variants. Here's a breakdown of the visuals and special attacks of all the bosses I do know:
 
 - **Radroach:**
-
     - Will be larger than normal and glowing green.
-
     - The special attack involves raising its head in a roar, which after a short while then summons 1-4 additional radroaches into the fight. It is unknown if there is a limit to how many it can summon, and though it shouldn't use the attack too often, it's best to kill it quick.
 
 - **Mole Rat:**
-
     - Will be larger than normal.
-
     - The special attack involves raising its head in a roar, which after a short while then summons 1-2 additional mole rats into the fight. It is unknown if there is a limit to how many it can summon, and though it shouldn't use the attack too often, it's best to kill it quick.
 
 - **Ghoul:**
-
     - Will be glowing green.
-
     - The special attack involves raising its hands in the air, which then deals a significant amount of radiation damage to all of your dwellers and heals any other ghouls in the room. Be prepared to apply RadAway and possibly stimpaks right after this attack.
 
 - **Radscorpion:**
-
     - Will be larger than normal and glowing green.
-
     - The special attack involves raising its claws above it as an orange glow appears, which will cause its next attack to deal massive damage. This is one of two strongest attacks in the game and can one hit full health dwellers that don't have good max health (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Having at least E13 leveled questers is a very good idea, as is healing the target of the boss to full before being hit.
 
 - **Raider:**
-
     - Will have black paint across their eyes and have different armor unique to bosses.
-
     - The special attack involves pulling out a glowing orange grenade which they will then throw at their target. This deals AOE damage to all of your dwellers, and it appears to function like AOE weapons as well in that it splits damage between targets (meaning this can do a lot of damage to single dwellers, like on a random quest). Especially on a random quest it might be wise to heal up before being hit.
 
 - **Deathclaw:**
-
     - Will be larger than normal.
-
     - The special attack involves raising its arms above it as an orange glow appears, which will causes its next attack to deal massive damage. This is one of two strongest attacks in the game and can one hit full health dwellers that don't have good max health (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**). Having at least E13 leveled questers is a very good idea, as is healing the target of the boss to full before being hit.
 
 ## 20.15
@@ -222,9 +210,9 @@ However, there is a limited method to control the target of enemies. A dweller w
 
 **A:** It is, but you first have to upgrade the overseer's office. Level 1 is one team, level 2 is up to two teams, and level 3 is up to three teams. In addition to the usual caps cost for upgrading, upgrading also requires you to have a certain population (like the three workshops). You only need the population when you go to do the upgrade, you can remove dwellers after and be fine so long as you don't delete the office. Here are the population requirements:
 
-Room|Level 1|Level 2|Level 3
+Room | Level 1 | Level 2 | Level 3
 :---|:---|:---|:---
-Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
+Overseer's Office | 18 to unlock | 30 to upgrade | 55 to upgrade
 
 ## 20.20
 
