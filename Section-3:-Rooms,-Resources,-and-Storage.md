@@ -104,12 +104,12 @@ Once you're finally in the clear, expand slowly. Following the rule of thumb I l
 
 **A:** There are a couple rooms which require you to have a certain population to upgrade to level 2 and 3. Unlike unlocking rooms, which once you've done so is permanent, upgrading requires you to have the population at the time of the upgrade. It doesn't matter if you were at that population before, or even if you currently have a level 3 version of the room, upgrading an additional room always requires you to have the population. All rooms that have population upgrade requirements are as follows (with their unlock requirements included as well):
 
-Room|Level 1|Level 2|Level 3
+Room | Level 1 | Level 2 | Level 3
 :---|:---|:---|:---
-Overseer's Office|18 to unlock|30 to upgrade|55 to upgrade
-Weapon Workshop|22 to unlock|45 to upgrade|75 to upgrade
-Outfit Workshop|32 to unlock|55 to upgrade|90 to upgrade
-Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
+Overseer's Office | 18 to unlock | 30 to upgrade | 55 to upgrade
+Weapon Workshop | 22 to unlock | 45 to upgrade | 75 to upgrade
+Outfit Workshop | 32 to unlock | 55 to upgrade | 90 to upgrade
+Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 ## 3.16
 
@@ -117,11 +117,11 @@ Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
 
 **A:** Whenever collecting from a room, or when a rush succeeds, it looks at the average luck in the room (of all living dwellers) to determine the chance for bonus caps. Every point of luck adds 5%, capping at 50% at 10 luck. If the chance for bonus caps succeeds, it rolls in order for 4 tiers of cap rewards, starting with the highest. It stops when one of the rolls succeeds. If the 3 highest fail, you get stuck with the lowest possible reward. Each reward has two components, as shown here:
 
-Chance|Base Value|Multiplier
+Chance | Base Value | Multiplier
 :---|:---|:---
-1%|200|6
-5%|100|4
-20%|20|3
-100%|5|1
+1% | 200 | 6
+5% | 100 | 4
+20% | 20 | 3
+100% | 5 | 1
 
 The actual amount of caps you get is partially based on the level and width of the room, following the formula `Base Value + (Room Level * Room Width * Multiplier)`. For example, if the second highest reward is given in a level 3 double room, you get `100 + (3*2*4) = 124` caps. The fewest caps you can get is 6, the most you can get is 254.
