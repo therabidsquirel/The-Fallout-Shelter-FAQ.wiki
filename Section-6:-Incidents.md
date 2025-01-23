@@ -80,16 +80,16 @@ This timer can be exploited though. Failing a rush resets the timer, meaning you
 
 Here's a table with what I'm currently confident on. For ease of reading, the listed populations are when the incident can start appearing. So for deathclaws in normal for example, 60 is safe, 61 is not.
 
-Incident|Normal - Natural|Normal - Rush|Survival - Natural|Survival - Rush
+Incident | Normal - Natural | Normal - Rush | Survival - Natural | Survival - Rush
 :---|:---|:---|:---|:---
-Fires|2|1|2|1
-Radroaches|9|8|6|5
-Mole Rats|31|30|21|20
-Radscorpions|51|50|36|35
-Raiders|14|-|16|-
-Aliens (1.22)|26|-|?|-
-Feral Ghouls|41|-|?|-
-Deathclaws|61|-|36|-
+Fires | 2 | 1 | 2 | 1
+Radroaches | 9 | 8 | 6 | 5
+Mole Rats | 31 | 30 | 21 | 20
+Radscorpions | 51 | 50 | 36 | 35
+Raiders | 14 | - | 16 | -
+Aliens (1.22) | 26 | - | ? | -
+Feral Ghouls | 41 | - | ? | -
+Deathclaws | 61 | - | 36 | -
 
 ## 6.12
 
@@ -116,4 +116,16 @@ Deathclaws|61|-|36|-
 
 **Q:** *Does opening the vault door or using the radio room really attract deathclaws?*
 
-**A:** Yes. Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we can see that the game runs a check against the deathclaw incident chance every time the door is opened or a radio room calls a dweller. Just having a radio room broadcast outside the vault does nothing, even with a signal waiting, you have to call a dweller to trigger the chance. This means that Bottle and Cappy are indeed attracting deathclaws to your vault by forcefully opening your door.
+**A:** Yes. Thanks to the **[huge data mine here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7)** from Lasercar, we can see that the game increases a value and runs a random check to see if a deathclaw attack will trigger every time the door is opened or a radio room calls a dweller. The door check is specifically for a dweller or Mr. Handy using it, not Bottle and Cappy, so despite what was long thought they're harmless. On radio rooms, just having them broadcast outside the vault does nothing, even with a signal waiting, you have to call a dweller to increase the value and cause the check.
+
+Specifically, a hidden value starts at 0, and increases by 0.05 for every door open or one of the following values from calling a dweller with a radio room depending on the size and level of the radio room:
+
+Radio Room | Level 1 | Level 2 | Level 3
+:---|:---|:---|:---
+Single Room | 0.07 | 0.09 | 0.11
+Double Room | 0.08 | 0.1 | 0.12
+Triple Room | 0.13 | 0.16 | 0.2
+
+After a door open or radio room call, it then compares a random number between 0 and 1 and this hidden value. If the random number is less than the value, the value resets to 0 and a deathclaw attack is triggered. This means once the value hits 1 a deathclaw attack is guaranteed.
+
+For example, say the value is currently 0. If you call a dweller from a level 3 triple room, the value increases to 0.2 and the check has a 20% chance to trigger a deathclaw attack. If no attack happens and you open the door to let the dweller in, the value increases to 0.25 and the check has a 25% chance to trigger an attack.
