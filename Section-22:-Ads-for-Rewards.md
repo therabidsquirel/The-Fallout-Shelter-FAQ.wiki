@@ -12,7 +12,7 @@
 
 - From within the vault with no UIs open an ad button is on the left of the screen. Watching it gives caps, Quantums, lunchboxes, or pet carriers. See **[22.3](#223)** for the exact breakdown of these rewards. These ads have a 2 hour cooldown and require a population of 13 to be available.
 
-- In the explorer UI you can advance time for one explorer by 30 minutes. This acts as if the 30 minutes had actually passed, so they find items and take damage like usual. These ads won't let you speed up going to or returning from a quest. These ads have a 1 hour, 30 minute cooldown and have no requirements.
+- In the explorer UI you can advance time for one explorer by 30 minutes. This acts as if the 30 minutes had actually passed, so they find items and take damage like usual. It also forces both a weapon/outfit and junk drop from their respective 60/180 minute cycles (if a junk event is possible given the current exploration time). These ads won't let you speed up going to or returning from a quest. These ads have a 1 hour, 30 minute cooldown and have no requirements.
 
 - In the room rush UI you can do a guaranteed rush. The rewards are no different from a regular successful rush, and a recent rush penalty is applied like usual to the failure chance if you immediately try to rush that room again. These ads have a 30 minute cooldown and have no requirements.
 
