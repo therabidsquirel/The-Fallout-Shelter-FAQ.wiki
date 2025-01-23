@@ -115,4 +115,13 @@ Theme Workshop|42 to unlock|65 to upgrade|105 to upgrade
 
 **Q:** *How does luck affect bonus caps from rooms?*
 
-**A:** Whenever collecting from a room, or when a rush succeeds, it looks at the average luck in the room to determine the chance for bonus caps. Every point of luck adds 5%, capping at 50% at 10 luck. The actual amount of bonus caps is random. If the chance for bonus caps succeeds, it randomly rolls for 4 tiers of cap rewards, starting with the highest. If the highest 3 all fail then it gives the last, tiny amount of caps.
+**A:** Whenever collecting from a room, or when a rush succeeds, it looks at the average luck in the room (of all living dwellers) to determine the chance for bonus caps. Every point of luck adds 5%, capping at 50% at 10 luck. If the chance for bonus caps succeeds, it rolls in order for 4 tiers of cap rewards, starting with the highest. It stops when one of the rolls succeeds. If the 3 highest fail, you get stuck with the lowest possible reward. Each reward has two components, as shown here:
+
+Chance|Base Value|Multiplier
+:---|:---|:---
+1%|200|6
+5%|100|4
+20%|20|3
+100%|5|1
+
+The actual amount of caps you get is partially based on the level and width of the room, following the formula `Base Value + (Room Level * Room Width * Multiplier)`. For example, if the second highest reward is given in a level 3 double room, you get `100 + (3*2*4) = 124` caps. The fewest caps you can get is 6, the most you can get is 254.
