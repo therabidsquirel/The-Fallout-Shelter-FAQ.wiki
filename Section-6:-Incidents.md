@@ -126,6 +126,6 @@ Single Room | 0.07 | 0.09 | 0.11
 Double Room | 0.08 | 0.1 | 0.12
 Triple Room | 0.13 | 0.16 | 0.2
 
-After a door open or radio room call, it then compares a random number between 0 and 1 and this hidden value. If the random number is less than the value, the value resets to 0 and a deathclaw attack is triggered. This means once the value hits 1 a deathclaw attack is guaranteed.
+After a door open or radio room call, it then compares a random number between 0 and 1 and this hidden value. If the random number is less than the value, the value resets to 0 and a deathclaw attack is triggered. This means once the value hits 1 a deathclaw attack is guaranteed. This means you can use radio rooms or just sending dwellers to explore and immediately recalling them to purposefully and reliably trigger deathclaw attacks, which you might want to do if you have an objective involving them.
 
 For example, say the value is currently 0. If you call a dweller from a level 3 triple room, the value increases to 0.2 and the check has a 20% chance to trigger a deathclaw attack. If no attack happens and you open the door to let the dweller in, the value increases to 0.25 and the check has a 25% chance to trigger an attack.
