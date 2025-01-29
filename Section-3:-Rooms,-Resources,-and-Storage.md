@@ -124,4 +124,4 @@ Chance | Base Value | Multiplier
 20% | 20 | 3
 100% | 5 | 1
 
-The actual amount of caps you get is partially based on the level and width of the room, following the formula `Base Value + (Room Level * Room Width * Multiplier)`. For example, if the second highest reward is given in a level 3 double room, you get `100 + (3*2*4) = 124` caps. The fewest caps you can get is 6, the most you can get is 254.
+The actual amount of caps you get is partially based on the level and width of the room, following the formula `(Base Value + Room Level) * Room Width * Multiplier`. For example, if the second highest reward is given in a level 3 double room, you get `(100 + 3) * 2 * 4 = 824` caps. The fewest caps you can get is 6, the most you can get is 3654. With high luck to hit the chance for caps more often, bonus caps can be a decent money maker considering you're always collecting from resource rooms.
