@@ -85,10 +85,10 @@ Incident | Normal - Natural | Normal - Rush | Survival - Natural | Survival - Ru
 Fires | 2 | 1 | 2 | 1
 Radroaches | 9 | 8 | 6 | 5
 Mole Rats | 31 | 30 | 21 | 20
-Radscorpions | 51 | 50 | 36 | 35
+Radscorpions | 51 | 50 | 51 | 50
 Raiders | 14 | - | 16 | -
 Aliens (1.22) | 26 | - | ? | -
-Feral Ghouls | 41 | - | ? | -
+Feral Ghouls | 41 | - | 41 | -
 Deathclaws | 61 | - | 36 | -
 
 ## 6.12
