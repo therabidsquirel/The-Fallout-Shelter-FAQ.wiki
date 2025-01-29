@@ -53,6 +53,6 @@ Radroaches | 1 | 0.38 | 1.5 | 0.25
 Mole Rats | 3 | 4.14 | 4.5 | 2.77
 Radscorpions | 3 | 5 | 4.5 | 3.35
 Raiders | 2 | 3.25 | 3 | 2.18
-Aliens (1.22) | ? | ? | ? | ?
+Aliens (1.22) | 2 | 3.25 | 3 | 2.18
 Feral Ghouls | 2 | 4 | 3 | 2.68
 Deathclaws | 3 | 6.5 | 4.5 | 6.5
