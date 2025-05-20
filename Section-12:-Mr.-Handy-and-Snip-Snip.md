@@ -46,7 +46,7 @@
 
 **A:** Here's a table. Against fires, since damage isn't used, each dweller contributes 1 point towards fighting fires. Mr. Handy also contributes 1 point, making it the only incident where he remains on par with dwellers. Snip Snip is even better counting as 1.5 dwellers. This is particularly useful in survival where fires are the only real threat once dwellers have high damage weapons.
 
-Incident | Mr. Handy damage dealt | Mr. Handy damage taken | Snip Snip damage dealt | Snip Snip damage dealt
+Incident | Mr. Handy damage dealt | Mr. Handy damage taken | Snip Snip damage dealt | Snip Snip damage taken
 :---|:---|:---|:---|:---
 Fire | 1 | 2.76 | 1.5 | 1.85
 Radroaches | 1 | 0.38 | 1.5 | 0.25
