@@ -97,3 +97,9 @@ If you can't get that to work, the other fix is reinstalling the game. You'll ha
 **Q:** *I thought the single stage blue quests were finite, why am I seeing repeats?*
 
 **A:** One of the mobile-exclusive (Android and iOS) updates appears to have glitched two of the blue quests, Animal Rescue and Wonders of Technology, causing them to repeat infinitely. Other quests may be affected, I only know for sure that these two are.
+
+## 16.17
+
+**Q:** *I've heard you can abuse Bottle and Cappy to max happiness, how does that work?*
+
+**A:** When Bottle and Cappy visit, they apply a temporary +20% happiness to everyone in the vault that gets removed when they leave (dwellers above 80% return to what they were before). However, equipping and unequipping *any* pet on a dweller while Bottle and Cappy are visiting gives that dweller a permanent 20% extra happiness. With just one pet you can go around equipping and unequipping it to everyone during a visit to rapidly raise everyone to 100%. This is clearly a bug, so it's up to you if you consider it too much of a cheat or not.
