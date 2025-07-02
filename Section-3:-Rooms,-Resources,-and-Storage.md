@@ -115,7 +115,7 @@ Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 **Q:** *How does luck affect bonus caps from rooms?*
 
-**A:** Whenever collecting from a room, or when a rush succeeds, it looks at the average luck in the room (of all living dwellers) to determine the chance for bonus caps. Every point of luck adds 5%, capping at 50% at 10 luck. If the chance for bonus caps succeeds, it rolls in order for 4 tiers of cap rewards, starting with the highest. It stops when one of the rolls succeeds. If the 3 highest fail, you get stuck with the lowest possible reward. Each reward has two components, as shown here:
+**A:** Thanks to Lasercar **[here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2606459822)** and **[here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2608316666)** we know exactly how this works. Whenever collecting from a room, or when a rush succeeds, it looks at the average luck in the room (of all living dwellers) to determine the chance for bonus caps. Every point of luck adds 5%, capping at 50% at 10 luck. If the chance for bonus caps succeeds, it rolls in order for 4 tiers of cap rewards, starting with the highest. It stops when one of the rolls succeeds. If the 3 highest fail, you get stuck with the lowest possible reward. Each reward has two components, as shown here:
 
 Chance | Base Value | Multiplier
 :---|:---|:---
