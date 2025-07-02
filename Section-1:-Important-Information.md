@@ -285,7 +285,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
   - Rollerbrain (happiness, legendary)
 - While you'd think a .50 cal machine gun would do more damage than a BOS assault rifle (which is 5.56mm), the variants do less damage than equivalent BOS assault rifle variants, meaning the Armor Piercing BOS Assault Rifle (19-21) is still the best rare.
 
-## 1.15
+## 1.16
 
 **Q:** *What have 1.19 and beyond changed?*
 
