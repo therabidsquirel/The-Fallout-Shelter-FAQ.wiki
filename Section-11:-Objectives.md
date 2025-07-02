@@ -45,7 +45,7 @@
 **A:** For any of these objectives there are a few important things to know.
 
 - These objectives have to be done in the vault, they can't be done by explorers or questers.
-- For it to count, whatever you have to kill has to be killed in a room that is completely unarmed and has been for as long as the enemy has been in the room. This means they have to be unarmed for the length of an interior incident, but for exterior incidents you just have to disarm before they get to the room. Previous damage from armed dwellers in other rooms doesn't matter either.
+- For it to count, whatever you have to kill has to be killed in a room that is completely unarmed and has been for as long as the enemy has been in the room. This means they have to be unarmed for the length of an interior incident, but for exterior incidents you just have to disarm before they get to the room. Previous damage from armed dwellers in other rooms doesn't matter.
 - Mr. Handy and pets count as unarmed, so if you've got any to spare it's better than nothing. Damage pets will likely provide more damage, but all pets add at least some damage in the vault (see **[8.9](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-8:-Pets#89)** for pet damage). If you have an Objective Completion pet (see **[11.1](#111)**), equip them in the unarmed room to multiply the contribution to the objective.
 
 Radroaches and mole rats are easy, check bullet 4 in **[11.2](#112)**. That method might also work for radscorpions, but as they can teleport to another room after enough time even while being fought it might not be reliable. Try with Handy and high damage pets and see if you can kill them before they spread.
