@@ -284,3 +284,9 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 - 1 new pet from the Fallout show
   - Rollerbrain (happiness, legendary)
 - While you'd think a .50 cal machine gun would do more damage than a BOS assault rifle (which is 5.56mm), the variants do less damage than equivalent BOS assault rifle variants, meaning the Armor Piercing BOS Assault Rifle (19-21) is still the best rare.
+
+## 1.15
+
+**Q:** *What have 1.19 and beyond changed?*
+
+**A:** Nothing. For whatever reason they've started incrementing the version number when turning seasonal events on and off, which they've never done before in the many years the seasonal content has existed. 1.18 is currently the last update that actually added anything.
