@@ -18,7 +18,7 @@ While it was long thought that the opening of the vault door as they enter and l
 
 **Q:** *What are the exact rewards from Bottle and Cappy?*
 
-**A:** You'll get one of the following rewards when selecting them. For Bottle:
+**A:** You'll get one of the following rewards when selecting them. We know all the numbers thanks to the **[data mine](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2609007961)** from Lasercar. For Bottle:
 
 Reward | Chance | Min Amount | Max Amount
 :---|:---|:---|:---
