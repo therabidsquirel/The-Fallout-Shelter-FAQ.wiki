@@ -22,7 +22,7 @@
 
 **Q:** *What are the exact rewards possible from watching ads in the vault?*
 
-**A:** You'll get one type of item at a time from these ads, according to the following table:
+**A:** We know all the numbers thanks to the [data mine](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2066678408) from Lasercar. You'll get one type of item at a time from these ads, according to the following table:
 
 Reward | Chance | Min Amount | Max Amount
 :---|:---|:---|:---
