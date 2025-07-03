@@ -14,7 +14,7 @@
 
 **Q:** *Mr. Handy can be sent into the wasteland to explore?*
 
-**A:** He can. You can send at most five in addition to your 25 explorers and 3 quest groups. Mr. Handy takes no damage while exploring, but he only finds caps and will auto-return once he hits 5000. It takes somewhere in the range of 2.5 to 5 days for him to hit 5000 (it varies a lot), plus there's half whatever it takes in return time as well. For an early game vault 5000 caps every 4 to 7 days is pretty good, so I'd recommend sending any Mr. Handy out early game unless you need his help with incidents or resources.
+**A:** He can. You can send at most five in addition to your 25 explorers and 3 quest groups. Mr. Handy takes no damage while exploring, but he only finds caps and will auto-return once he hits 5000. It takes somewhere in the range of 2.5 to 5 days for him to hit 5000 (it varies a lot), plus there's half whatever it takes in return time as well. The specifics of how he earns caps can be found **[here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2606459822)** thanks to Lasercar. For an early game vault 5000 caps every 4 to 7 days is pretty good, so I'd recommend sending any Mr. Handy out early game unless you need his help with incidents or resources.
 
 ## 12.4
 
@@ -44,7 +44,7 @@
 
 **Q:** *How much damage do Mr. Handy and Snip Snip deal and take?*
 
-**A:** Here's a table. Against fires, since damage isn't used, each dweller contributes 1 point towards fighting fires. Mr. Handy also contributes 1 point, making it the only incident where he remains on par with dwellers. Snip Snip is even better counting as 1.5 dwellers. This is particularly useful in survival where fires are the only real threat once dwellers have high damage weapons.
+**A:** Here's a table, numbers are thanks to the **[data mine](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2080389203)** from Lasercar. Against fires, since damage isn't used, each dweller contributes 1 point towards fighting fires. Mr. Handy also contributes 1 point, making it the only incident where he remains on par with dwellers. Snip Snip is even better counting as 1.5 dwellers. This is particularly useful in survival where fires are the only real threat once dwellers have high damage weapons.
 
 Incident | Mr. Handy damage dealt | Mr. Handy damage taken | Snip Snip damage dealt | Snip Snip damage taken
 :---|:---|:---|:---|:---
