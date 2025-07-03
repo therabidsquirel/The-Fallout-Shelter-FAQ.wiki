@@ -42,7 +42,7 @@
 
 **Q:** *Holy crap, kill X (insert incident enemy here) without a weapon, how is that even possible?*
 
-**A:** For any of these objectives there are a few important things to know.
+**A:** For any of these objectives there are a few important things to know:
 
 - These objectives have to be done in the vault, they can't be done by explorers or questers.
 - For it to count, whatever you have to kill has to be killed in a room that is completely unarmed and has been for as long as the enemy has been in the room. This means they have to be unarmed for the length of an interior incident, but for exterior incidents you just have to disarm before they get to the room. Previous damage from armed dwellers in other rooms doesn't matter.
