@@ -26,7 +26,7 @@
 
 **Q:** *How can I get dwellers to 100% happiness?*
 
-**A:** Read **[4.2](#42)**. Room rushing and/or breeding are the two easiest ways to do it.
+**A:** Read **[4.2](#42)**. Room rushing and/or breeding are the two easiest ways to do it. The Bottle and Cappy pet happiness glitch is easy too, but it's up to you whether you want to take advantage of a glitch or not.
 
 ## 4.4
 
