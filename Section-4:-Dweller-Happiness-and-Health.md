@@ -20,6 +20,8 @@
 
 - There are +X% happiness pets that do exactly what they say they do. The amount they provide will increase happiness over 100% (though more than 100% is never displayed). Removing the pet removes the bonus. This means if you have a dweller at 90% and give them a +50% pet they'll go to 140% (100% will be displayed), and removing the pet will put them back to 90%.
 
+- There's an easy to perform glitch that lets you quickly raise a bunch of dwellers to 100% that just requires Bottle and Cappy and a single pet of any kind. See **[16.17](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-16:-Known-Bugs-and-Glitches#1617)** for more on that.
+
 ## 4.3
 
 **Q:** *How can I get dwellers to 100% happiness?*
