@@ -6,7 +6,7 @@
 
 For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#14)** for where the game files are located.
 
-- *Android:* Give robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** a look as it has a backup feature (along with many other useful editing features if you're interested). It apparently has permissions issues with trying to access your save file in newer Android versions, in which case its backup feature will be useless. You can alternatively copy the files yourself to somewhere else.
+- *Android:* Unfortunately for a while Android has been more restrictive with permissions, limiting what apps can do in the data folder that Fallout Shelter saves in. I'm not aware of any apps that will be able to do backups for the game. robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has a backup feature (along with many other useful editing features), but it will only work on old versions of Android. Your best bet is copying the save file(s) to a PC.
 
 - *iOS:* I've got two methods here for transferring to and from thanks to two iOS users. The first, from Chelly:
 
@@ -60,7 +60,7 @@ For all platforms see **[1.4](https://github.com/therabidsquirel/The-Fallout-She
 
 **A:** Yes:
 
-- *Android:* robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, and is very well-built and reliable. Among many features it includes a button to return all explorers from the wasteland, and a button to fix the game if you've messed with time. It apparently has permissions issues with trying to access your save file in newer Android versions, so I believe to work around that you have to copy the save file to another folder the FSSE does have access to, edit or do what you want, then copy the file back. You could also use the web-based editors mentioned in the Bethesda Launcher method.
+- *Android:* Due to Android's restrictive permissions I'm unaware of any apps that will be able to edit the save files in the data folder. robot9706's **[Android save editor](http://robot9706.github.io/FSSE/)** has all the editing and cheating options you could want for the game, is very well-built and reliable, but will only work on old version of Android. If you have a PC you can copy your save file(s) to, you could edit it there and then copy the file(s) back. See the Bethesda Launcher method for editing on a PC.
 
 - *iOS:* Refer to **[15.1](#151)** for how to transfer save files to a computer. Once on a computer you can easily use any save editor before transferring back to iOS, so refer to the Bethesda Launcher method for that.
 
@@ -106,4 +106,4 @@ If that doesn't work, you'll have to use a save editor. Check **[15.2](#152)** f
 
 **Q:** *Is there anywhere I can find a dump of game data and IDs?*
 
-**A:** robot9706 has once again done a great job and done so **[here](http://robot9706.github.io/FSSE/game_data.html)**. It includes dwellers, weapons, outfits, pets, and quests. You can even sort by any of the columns.
+**A:** robot9706 has once again done a great job and done so **[here](http://robot9706.github.io/FSSE/game_data.html)**. It includes dwellers, weapons, outfits, pets, and quests. You can even sort by any of the columns. It was made in version 1.13 though, so it won't have any of the content from later mobile-exclusive updates.
