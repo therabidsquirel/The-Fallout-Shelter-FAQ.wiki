@@ -66,7 +66,7 @@ Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 **Q:** *How does scrapping weapons and outfits for junk work?*
 
-**A:** In your vault storage, when you select a weapon or outfit, next to the sell button will be a scrap button. Hitting that then brings up a scrap one or scrap all button. Note that collecting junk from scrapping something counts towards collect junk objectives, even if from an item you just crafted. When you scrap an item, you only get junk that would've been used to craft the item (see **[9.8](#98)** for a list of recipes and junk requirements). If you're lucky you'll get 100% of the junk used to craft the item, though in most cases you'll get less. It randomly subtracts an amount from each junk type according to the following tables:
+**A:** In your vault storage, when you select a weapon or outfit, next to the sell button will be a scrap button. Hitting that then brings up a scrap one or scrap all button. Note that collecting junk from scrapping something counts towards collect junk objectives, even if from an item you just crafted. When you scrap an item, you only get junk that would've been used to craft the item (see **[9.8](#98)** for a list of recipes and junk requirements). If you're lucky you'll get 100% of the junk used to craft the item, though in most cases you'll get less. Thanks to Lasercar in **[this thread](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2609127342)** we know the exact numbers. It randomly subtracts an amount from each junk type according to the following tables:
 
 ### Common Items
 
