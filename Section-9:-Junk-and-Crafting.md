@@ -66,7 +66,38 @@ Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 **Q:** *How does scrapping weapons and outfits for junk work?*
 
-**A:** In your vault storage, when you select a weapon or outfit, next to the sell button will be a scrap button. Hitting that then brings up a scrap one or scrap all button. When you scrap an item, you only get junk that would've been used to craft the item (see **[9.8](#98)** for a list of recipes and junk requirements). You can get anywhere from no junk to all of the junk that would've been used to craft it. There's a certain chance for different amounts of junk it could give you, so for rare and legendary items which take a lot of junk, you'll probably get at least something out of scrapping them. For common items on the other hand, because they don't take much junk, you're much more likely to get nothing out of scrapping them. Note that collecting junk from scrapping something counts towards collect junk objectives, even if from an item you just crafted.
+**A:** In your vault storage, when you select a weapon or outfit, next to the sell button will be a scrap button. Hitting that then brings up a scrap one or scrap all button. Note that collecting junk from scrapping something counts towards collect junk objectives, even if from an item you just crafted. When you scrap an item, you only get junk that would've been used to craft the item (see **[9.8](#98)** for a list of recipes and junk requirements). If you're lucky you'll get 100% of the junk used to craft the item, though in most cases you'll get less. It randomly subtracts an amount from each junk type according to the following tables:
+
+### Common Items
+
+Junk Amount | Common Junk Chance
+:---|:---
+-3 | 10%
+-2 | 25%
+-1 | 40%
+0 | 25%
+
+### Rare Items
+
+Junk Amount | Rare Junk Chance | Common Junk Chance
+:---|:---|:---
+-3 | 20% | 0%
+-2 | 25% | 0%
+-1 | 25% | 50%
+0 | 20% | 50%
+
+### Legendary Items
+
+Junk Amount | Legendary Junk Chance | Rare Junk Chance
+:---|:---|:---
+-3 | 20% | 0%
+-2 | 30% | 0%
+-1 | 30% | 50%
+0 | 20% | 50%
+
+I don't know why the rare junk chances for rare items only add up to 90%. For example, say you scrap a Rusty Missile Launcher. If you're lucky it will roll to subtract 0 for both legendary and rare junk, meaning you'll get 3 Gold Watches, 2 Military Circuit Boards, and 3 Microscopes (5 legendary and 3 rare). Say instead it rolls -2 for legendary junk and -1 for rare junk, so you'll get 3 legendary and 2 rare junk, randomly picked if there's more than one of a junk type. In this example for legendary junk it means you could get 3 Gold Watches, 2 Gold Watches and 1 Military Circuit Board, or 1 Gold Watch and 2 Military Circuit Boards.
+
+All in all this means you'll usually get a decent amount of junk from rare and legendary items, while not much from commons, and it's even possible to get 0 junk from scrapping a common item. Since a Rusty BB Gun for example is crafted only with a single piece of junk, a Toy Car, you effectively have a 75% chance to get nothing from scrapping and a 25% chance to get that Toy Car.
 
 ## 9.8
 
