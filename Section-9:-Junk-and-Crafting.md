@@ -72,28 +72,28 @@ Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 Junk Amount | Common Junk Chance
 :---|:---
--3 | 10%
--2 | 25%
--1 | 40%
 0 | 25%
+-1 | 40%
+-2 | 25%
+-3 | 10%
 
 ### Rare Items
 
 Junk Amount | Rare Junk Chance | Common Junk Chance
 :---|:---|:---
--3 | 20% | 0%
--2 | 25% | 0%
--1 | 25% | 50%
 0 | 20% | 50%
+-1 | 25% | 50%
+-2 | 25% | 0%
+-3 | 20% | 0%
 
 ### Legendary Items
 
 Junk Amount | Legendary Junk Chance | Rare Junk Chance
 :---|:---|:---
--3 | 20% | 0%
--2 | 30% | 0%
--1 | 30% | 50%
 0 | 20% | 50%
+-1 | 30% | 50%
+-2 | 30% | 0%
+-3 | 20% | 0%
 
 I don't know why the rare junk chances for rare items only add up to 90%. For example, say you scrap a Rusty Missile Launcher. If you're lucky it will roll to subtract 0 for both legendary and rare junk, meaning you'll get 3 Gold Watches, 2 Military Circuit Boards, and 3 Microscopes (5 legendary and 3 rare). Say instead it rolls -2 for legendary junk and -1 for rare junk, so you'll get 3 legendary and 2 rare junk, randomly picked if there's more than one of a junk type. In this example for legendary junk it means you could get 3 Gold Watches, 2 Gold Watches and 1 Military Circuit Board, or 1 Gold Watch and 2 Military Circuit Boards.
 
