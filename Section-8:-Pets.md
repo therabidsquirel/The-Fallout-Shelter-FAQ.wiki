@@ -56,7 +56,6 @@ F Tier:
 **A:** No. Most pets affect only a single dweller, but several affect multiple. Equipping two pets with the same effect in the same "area of effect" will not stack them, only the highest bonus will be used while any others will be ignored. These are all of the effects that apply to more than one dweller:
 
 - The effects Crafting Cost, Crafting Time, Objective Completion, and Stranger Chance apply to the whole room they're in.
-
 - Wasteland Return Speed applies to all the dwellers in a questing group.
 
 ## 8.5
@@ -72,19 +71,14 @@ F Tier:
 **A:** There are messed up pet breeds which have no Common or Rare versions, but instead have 3 Legendary versions where 2 of the Legendaries have bonuses consistent with a Common or Rare pet. The affected pet breeds include:
 
 - Bloodhound (dog - Wasteland Junk)
-
 - Pit Bull Terrier (dog - Damage)
-
 - LaPerm (cat - Wasteland Junk)
-
 - Manx (cat - Twins Chance)
 
 There are correctly designed pet breeds as alternatives to most of the above. These include:
 
 - St. Bernard (dog - Wasteland Junk) as alternative to Bloodhound
-
 - Lykoi (cat - Damage) as alternative to Pit Bull Terrier
-
 - Palla's Cat (cat - Wasteland Junk) as alternative to LaPerm
 
 In addition to the above, there are also some breeds with a Rare version but no Common version, and 2 Legendary versions.
