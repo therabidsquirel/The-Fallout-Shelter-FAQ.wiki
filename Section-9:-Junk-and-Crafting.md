@@ -70,7 +70,7 @@ Theme Workshop | 42 to unlock | 65 to upgrade | 105 to upgrade
 
 ### Common Items
 
-Junk Amount | Common Junk Chance
+Junk Subtraction | Common Junk Chance
 :---|:---
 0 | 25%
 -1 | 40%
@@ -79,7 +79,7 @@ Junk Amount | Common Junk Chance
 
 ### Rare Items
 
-Junk Amount | Rare Junk Chance | Common Junk Chance
+Junk Subtraction | Rare Junk Chance | Common Junk Chance
 :---|:---|:---
 0 | 20% | 50%
 -1 | 25% | 50%
@@ -88,7 +88,7 @@ Junk Amount | Rare Junk Chance | Common Junk Chance
 
 ### Legendary Items
 
-Junk Amount | Legendary Junk Chance | Rare Junk Chance
+Junk Subtraction | Legendary Junk Chance | Rare Junk Chance
 :---|:---|:---
 0 | 20% | 50%
 -1 | 30% | 50%
