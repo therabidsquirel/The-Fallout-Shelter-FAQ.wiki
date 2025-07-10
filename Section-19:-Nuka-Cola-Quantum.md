@@ -16,7 +16,7 @@
 
 **Q:** *How do I get Quantums?*
 
-**A:** Like with lunchboxes, Mr. Handy, and pets, you can get them free from objectives and quests or by buying them from the in-game store. They can also be found as the resource card of lunchboxes, and while it's not too common it's also not too rare. They can additionally be gotten from Bottle (more on Bottle and Cappy in **[21.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-21:-Bottle-and-Cappy#212)**).
+**A:** Like with lunchboxes, Mr. Handy, and pets, you can get them free from objectives and quests or by buying them from the in-game store. They can also be found as the resource card of lunchboxes, and while it's not too common it's also not too rare. They can additionally be gotten from Bottle and very rarely Cappy (more on Bottle and Cappy in **[21.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-21:-Bottle-and-Cappy#212)**).
 
 ## 19.3
 
