@@ -95,7 +95,9 @@ Junk Subtraction | Legendary Junk Chance | Rare Junk Chance
 -2 | 30% | 0%
 -3 | 20% | 0%
 
-I don't know why the rare junk chances for rare items only add up to 90%. For example, say you scrap a Rusty Missile Launcher. If you're lucky it will roll to subtract 0 for both legendary and rare junk, meaning you'll get 3 Gold Watches, 2 Military Circuit Boards, and 3 Microscopes (5 legendary and 3 rare). Say instead it rolls -2 for legendary junk and -1 for rare junk, so you'll get 3 legendary and 2 rare junk, randomly picked if there's more than one of a junk type. In this example for legendary junk it means you could get 3 Gold Watches, 2 Gold Watches and 1 Military Circuit Board, or 1 Gold Watch and 2 Military Circuit Boards.
+I don't know why the rare junk chances for rare items only add up to 90%.
+
+For example, say you scrap a Rusty Missile Launcher. If you're lucky it will roll to subtract 0 for both legendary and rare junk, meaning you'll get 3 Gold Watches, 2 Military Circuit Boards, and 3 Microscopes (5 legendary and 3 rare). Say instead it rolls -2 for legendary junk and -1 for rare junk, so you'll get 3 legendary and 2 rare junk, randomly picked if there's more than one of a junk type. In this example for legendary junk it means you could get 3 Gold Watches, 2 Gold Watches and 1 Military Circuit Board, or 1 Gold Watch and 2 Military Circuit Boards.
 
 All in all this means you'll usually get a decent amount of junk from rare and legendary items, while not much from commons, and it's even possible to get 0 junk from scrapping a common item. Since a Rusty BB Gun for example is crafted only with a single piece of junk, a Toy Car, you effectively have a 75% chance to get nothing from scrapping and a 25% chance to get that Toy Car.
 
