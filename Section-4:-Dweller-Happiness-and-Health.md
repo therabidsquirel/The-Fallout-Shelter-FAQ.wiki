@@ -48,7 +48,7 @@
 
 **Q:** *How do radio rooms affect happiness?*
 
-**A:** First, note that the kind of dweller you use has no bearing on the happiness boost (including a dweller's charisma), and neither does the level of the radio room. All that matters is how many dwellers are in radio rooms and how many are together.
+**A:** First, note that the kind of dweller you use has no bearing on the happiness boost (including a dweller's charisma), and neither does the level of the radio room. Charisma and room level affects signal generation, see **[3.17](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-3:-Rooms,-Resources,-and-Storage#317)** for that. All that matters for happiness is how many dwellers are in radio rooms and how many are together.
 
 When you put any dweller in a radio room it increases the happiness of everyone in the vault by 0.5% to 1%. This includes moving dwellers in to deal with an incident. Removing a dweller from a radio room (including a dweller leaving after dealing with an incident) does the inverse and decreases the happiness of everyone in the vault by 0.5% to 1%. If a dweller is not in the vault for adding or removing from the radio room their happiness is completely unaffected. As a consequence of this if you have 100% dwellers and you put someone in a radio room then take them out, those dwellers will now be at 99% even though the net position of dwellers is the same.
 
