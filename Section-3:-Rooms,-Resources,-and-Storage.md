@@ -125,3 +125,21 @@ Chance | Base Value | Multiplier
 100% | 5 | 1
 
 The actual amount of caps you get is partially based on the level and width of the room, following the formula `(Base Value + Room Level) * Room Width * Multiplier`. For example, if the second highest reward is given in a level 3 double room, you get `(100 + 3) * 2 * 4 = 824` caps. The fewest caps you can get is 6, the most you can get is 3654. With high luck to hit the chance for caps more often, bonus caps can be a decent money maker considering you're always collecting from resource rooms.
+
+## 3.17
+
+**Q:** *How does charisma affect radio rooms, and how do their timers work?*
+
+**A:** For their timers, when they hit 0, they have a chance to generate a signal that you can then use at any point to call a dweller. If it fails, the timer automatically resets and keeps going until it does generate a signal. Radio rooms continue to work when not playing, so after a long absence all radio rooms will eventually have a signal waiting for when you get back. Once a signal is generated the room won't work on generating another signal in the background. You have to use the signal to call a dweller before it can start generating another. The chance to successfully generate a signal is only based on the merge and upgrade level of the room, according to the following table. Numbers thanks to Lasercar **[here](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2045722455)**.
+
+Radio Room | Level 1 | Level 2 | Level 3
+:---|:---|:---|:---
+Single Room | 8% | 10% | 13%
+Double Room | 18% | 23% | 28%
+Triple Room | 30% | 33% | 38%
+
+Merged rooms therefore have the benefit of greatly increasing the chance of success, but have the downside of being able to buffer less signals per space used. 3 single rooms can buffer 3 signals, while a triple room takes the same space and can only buffer 1 signal.
+
+As for charisma, the only thing it does is reduce the timer in the room. Upgrading a room doesn't change the timer, it just increases the chance of success. There is a limit for how much charisma can reduce the timer by, which is 20x the merge level of the room. So a single room with 20 charisma, a double with 40, and a triple with 60 have the lowest timers possible. It is not a cap of 10 per dweller. One dweller with 13C and one with 7C for example can hit the 20C cap for a single room. More charisma than this cap won't do anything. Through testing, hitting the charisma cap seems to give a 60% reduction in time.
+
+Having the room broadcast set to Vault means it can't generate signals, so the room only becomes good for happiness. See **[4.5](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#45)** for how happiness works with radio rooms. The timer is paused when you set it to Vault mode, and resumes when you set it to Wasteland mode.
