@@ -18,9 +18,7 @@
 
 - *Strength, Charisma, and Intelligence:* While they don't do anything on quests, quests can still sometimes require dwellers to have any SPECIAL stat at a high value to go on the quest, so you might not want to completely ignore these.
 
-The effects of PAL are given in the game's help menu, but nothing is said about SCI. When quests were added in 1.6 a year after the game's release, there was plenty of debate about whether SCI did anything. Initially **[this comment](https://www.reddit.com/r/foshelter/comments/4tbfme/there_was_a_hint_in_the_loading_screens_that_said/d5g7b95)** (SlowbroGGOP) from a notable member of the community was the best evidence that SCI really do have no effect. Over time people agreed on it, and I've never seen any evidence SCI do anything on quests. If you do have any sort of evidence I would be very interested.
-
-A common claim is that strength increases damage, not just in quests, but everywhere. Sometimes the claim is that it's just melee weapon damage. I've only ever seen claims though, never any data or evidence. The linked comment in the previous paragraph has mention of some testing of strength with melee weapons in quests and noticing no difference. There's also **[2.6](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-2:-SPECIAL#26)** with further testing I did of strength in general and finding nothing compelling. If you do have any evidence or testing I would again be very interested.
+For a detailed breakdown of how the stats PAL work in quest combat, check out this **[comment by Lasercar](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2056810661)**.
 
 ## 20.2
 
@@ -93,6 +91,8 @@ Any kind of pet also provides a damage bonus on quests (and in the vault) based 
 **A:** It differs drastically from vault combat. Dwellers only attack one enemy at a time (and enemies only attack one dweller at a time). Dwellers automatically attack different enemies when combat starts, but you can retarget dwellers at any time. You can tap and drag on a dweller to get a target and drag it onto an enemy (which I've found works very well on PC), and you can also tap a dweller to bring up their info sheet and from there just tap an enemy (which I've found works very well on a mobile device). In both cases the enemy should flash a red outline to let you know they were targeted.
 
 As mentioned in **[20.2](#202)** different weapon types behave a little differently, but the core of it is that dwellers attack in intervals at a set rate based on their agility and deal damage based on their weapon. All you have to do is change targets if you don't like how they auto-attack, be sure to apply stimpaks and RadAway as needed, and use crits when you deem it necessary. Be careful, as some bosses in particular can be very powerful. Boss radscorpions and deathclaws in particular can one hit level 50 dwellers if they weren't leveled with high endurance (see **[4.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#41)**).
+
+For a detailed breakdown of how the stats PAL work in quest combat, check out this **[comment by Lasercar](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/issues/7#issuecomment-2056810661)**.
 
 ## 20.8
 
