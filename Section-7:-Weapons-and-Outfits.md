@@ -2,11 +2,11 @@
 
 **Q:** *Where can I find a list of weapons/outfits?*
 
-**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, which you need depends on your game version. 1.22 is Android and iOS, 1.13 is every other platform.
+**A:** As mentioned in **[1.3](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-1:-Important-Information#13)**, check the Fallout wiki for **[weapons](http://fallout.wikia.com/wiki/Fallout_Shelter_weapons)** and **[outfits](http://fallout.wikia.com/wiki/Fallout_Shelter_outfits)**. If you're looking for a complete picture of the survival guide so you can easily see what weapons and outfits you're missing, which you need depends on your game version. 2.0 and up is Steam, Android, and iOS, 1.13 is every other platform.
 
 - For version 1.13, give **[this post](https://www.reddit.com/r/foshelter/comments/4wjj95/vdsg_weapons_and_outfits/)** of mine a look.
 
-- For version 1.22, give **[this post](https://www.reddit.com/r/foshelter/comments/1hlbyv7/all_fallout_shelter_lists_update/)** from TheUndeterredAstral a look.
+- For version 2.0+, give **[this post](https://www.reddit.com/r/foshelter/comments/1hlbyv7/all_fallout_shelter_lists_update/)** from TheUndeterredAstral a look. It doesn't include new content from the seasons in update 2.0 and beyond, but it's the best I have so far currently, since new seasons are ongoing. It's also still relevant, as you won't be able to get most (if any) of the season items if you missed the season.
 
 ## 7.2
 
