@@ -48,7 +48,7 @@ Note though that you have to open a vault while a negative amount of time has pa
 
 **Q:** *How do I transfer my vault between platforms?*
 
-**A:** There are currently two main versions of the game. Android and iOS are on 1.22, with the Fallout show (1.16-1.18), anniversary (1.15), and ad (1.14) updates, while all other platforms are on 1.13. 1.22 vaults are not compatible on previous versions. Saves are otherwise the same, so transferring the save file itself between platforms with compatible versions will work. You can transfer from 1.13 to 1.22, but that will be a one way trip.
+**A:** There are currently two main versions of the game. Steam, Android, and iOS are on 2.4.0, while all other platforms are on 1.13.13. Check out section **[1.12-1.16](#112)** to see what all the exclusive updates added. While vaults on a more recent version are not compatible with previous versions, the inverse is fine, older vaults can be transferred to a newer version. Saves are otherwise the same, so transferring the save file itself between platforms with compatible versions will work.
 
 There are plenty of methods of moving files between devices, so look those up if you don't know any for your device. The Vault#.sav.bkp files are backup files for the vault. I would strongly recommend manually creating backups though, info on that in **[15.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-15:-Save-Files-and-Editing#151)**. Here's where the saves are located:
 
@@ -172,7 +172,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 **Q:** *What did the 1.15/anniversary update add/change?*
 
-**A:** Android and iOS have exclusively received the 1.15 update while all other platforms are version 1.13. If you're wondering what the differences are, **[this page](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** was the official announcement from Bethesda about 1.15. To be exact:
+**A:** Steam, Android, and iOS exclusively received the 1.15 update while all other platforms are version 1.13. If you're wondering what the differences are, **[this page](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** was the official announcement from Bethesda about 1.15. To be exact:
 
 - 31 new weapons
   - 4 Rippers (rare)
@@ -215,7 +215,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 **Q:** *What did the 1.16/1st Fallout show update add/change?*
 
-**A:** Another mobile-exclusive update. Here's the additions:
+**A:** Another Steam/mobile-exclusive update. Here's the additions:
 
 - 11 new weapons
   - 4 Tranq Guns (rare)
@@ -249,7 +249,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 **Q:** *What did the 1.17/2nd Fallout show update add/change?*
 
-**A:** Another mobile-exclusive update. Here's the additions:
+**A:** Another Steam/mobile-exclusive update. Here's the additions:
 
 - 5 new weapons
   - 5 BOS Assault Rifles (rare)
@@ -266,7 +266,7 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 **Q:** *What did the 1.18/3rd Fallout show update add/change?*
 
-**A:** Another mobile-exclusive update. Here's the additions:
+**A:** Another Steam/mobile-exclusive update. Here's the additions:
 
 - 9 new weapons
   - 4 Surgical Rippers (rare)
@@ -287,6 +287,6 @@ You've also probably noticed my stockpiled Quantums and boxes. In both vaults I'
 
 ## 1.16
 
-**Q:** *What have 1.19 and beyond changed?*
+**Q:** *What have 2.0 and beyond changed?*
 
-**A:** Nothing. For whatever reason they've started incrementing the version number when turning seasonal events on and off, which they've never done before in the many years the seasonal content has existed. 1.18 is currently the last update that actually added anything.
+**A:** 2.0 was the introduction of experimental vaults, a 4th vault slot that's open for limited-time seasons, with each season introducing a small amount of new content. Check out **[section 23](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-23:-Experimental-Vaults)** for more.
