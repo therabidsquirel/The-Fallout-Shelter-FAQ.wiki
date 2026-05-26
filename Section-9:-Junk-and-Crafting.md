@@ -186,7 +186,7 @@ No junk, pets, or dwellers are excluded from their categories, the totals you se
 
 **Q:** *If I wanted to craft one of everything, how much junk would I need?*
 
-**A:** thetoastmonster made two great posts for exactly this. They are correct as of version 1.13. I don't have a list for version 1.22 unfortunately.
+**A:** thetoastmonster made two great posts for exactly this. They are correct as of version 1.13. I don't have a list for version 2.0+ unfortunately.
 
 - **[Weapons](https://www.reddit.com/r/foshelter/comments/4xnvpr/if_you_wanted_to_craft_one_of_every_weapon_youd/)**
 
