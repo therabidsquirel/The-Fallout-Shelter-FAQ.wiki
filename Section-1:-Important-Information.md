@@ -106,7 +106,7 @@ All that reading's nice, but what would this actually look like in end game vaul
 
 **Q:** *I haven't played in a while, what's been added and what have I missed?*
 
-**A:** If you're on Android or iOS, four significant exclusive updates have dropped, the **[Fallout Anniversary Update](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** (1.15) in 2022 and three updates for the Fallout Show (1.16-1.18) in 2024. Mobile is currently at 1.22, but past 1.18 all updates have oddly just been turning old holiday content on and off, when the game has never updated before when doing that.
+**A:** If you're on Steam, Android, or iOS, four significant exclusive updates have dropped, plus the addition of seasons in 2.0 and beyond. The first four exclusive updates were the **[Fallout Anniversary Update](https://fallout.bethesda.net/en/article/7sm41WDpRtbN4aOYMNcfrR/all-new-content-arrives-in-fallout-shelter-today)** (1.15) in 2022 and three updates for the Fallout Show (1.16-1.18) in 2024.
 
 If you're on any other platform (version 1.13) then chances are you've missed nothing, unless you haven't played in a very long time, as there hasn't been a significant content update since 2017.
 
