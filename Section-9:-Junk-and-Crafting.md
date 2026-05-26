@@ -4,23 +4,23 @@
 
 **A:** In the crafting GUI where you can select a recipe to craft, in each item's slot you'll see a stat. If you tell the room to craft that item, that is the stat you then want in the room. When crafting something, the room displays the item's stat like other rooms display their stat. The crafting time you see in the slot is how long it would take with the current total relevant SPECIAL in the room plus any crafting pet. Especially for legendary items you can make huge improvements to crafting time by having six 10 stat dwellers in the room each with a +5 or +7 outfit, plus a crafting time pet (from weeks to hours). Basically pile as much relevant SPECIAL into the crafting room as you can, through dwellers and outfits, and definitely throw a crafting time pet in if you have one. This **[post](https://www.reddit.com/r/foshelter/comments/4ako4t/weapon_and_outfit_workshops_how_they_work_and_how/)** plus some of the comments (hivemind_disruptor, limeybastard) include some in-depth analysis of how crafting time is determined, and the wiki has a bunch of exact times for **[weapons](http://fallout.wikia.com/wiki/Weapon_workshop)** and **[outfits](http://fallout.wikia.com/wiki/Outfit_workshop#Production_time)**.
 
-With outfits the SPECIAL requirement is usually the highest stat an outfit offers, but for outfits with no clear highest stat it is fairly random. Weapons are a lot more consistent with SPECIAL requirements, so here's a summary for them (*italicized* are single weapons, <ins>underlined</ins> are version 1.15 weapons, 1.16-1.22 weapons aren't fully included yet):
+With outfits the SPECIAL requirement is usually the highest stat an outfit offers, but for outfits with no clear highest stat it is fairly random. Weapons are a lot more consistent with SPECIAL requirements, so here's a summary for them (*italicized* are single weapons, <ins>underlined</ins> are weapons exclusive to Steam/Android/iOS):
 
 - *S:* Junk Jets, Flamers, Miniguns, Missile Launchers, Gatling Lasers, Fat Men, Plasma Throwers, *Baseball Bat*, *Relentless Raider Sword*, <ins>4/5 Power Fists</ins>, <ins>Plasma Casters</ins>
 
-- *P:* BB Guns, Lever-Action Rifles, Hunting Rifles, Pipe Rifles, Sniper Rifles, Laser Rifles, Railway Rifles, Gauss Rifles, Plasma Rifles, *Laser Musket*, *Kitchen Knife*, <ins>*Grognak's Axe*</ins>, <ins>Alien Disintegrators</ins>
+- *P:* BB Guns, Lever-Action Rifles, Hunting Rifles, Pipe Rifles, Sniper Rifles, Laser Rifles, Railway Rifles, Gauss Rifles, Plasma Rifles, *Laser Musket*, *Kitchen Knife*, <ins>Alien Disintegrators</ins>, <ins>BOS Assault Rifles</ins>, <ins>.50 Cal Machine Guns</ins>, <ins>*Grognak's Axe*</ins>, <ins>*Mare's Leg*</ins>
 
 - *E:* Sawed-Off Shotguns, Shotguns, Combat Shotguns, *Pickaxe*
 
 - *C:*
 
-- *I:* Institute Pistols, Institute Rifles, *Fire Hydrant Bat*, <ins>*Ed's Custom Power Fist*</ins>, <ins>Pulse Rifles</ins>
+- *I:* Institute Pistols, Institute Rifles, *Fire Hydrant Bat*, <ins>Pulse Rifles</ins>, <ins>Surgical Rippers</ins>, <ins>*Ed's Custom Power Fist*</ins>
 
-- *A:* .32 Pistols, 10mm Pistols, Scoped .44s, Pipe Pistols, Laser Pistols, Assault Rifles, Plasma Pistols, Alien Blasters, *Pool Cue*, <ins>Rippers</ins>, <ins>Gauss Pistols</ins>, <ins>Assaultron Heads</ins>
+- *A:* .32 Pistols, 10mm Pistols, Scoped .44s, Pipe Pistols, Laser Pistols, Assault Rifles, Plasma Pistols, Alien Blasters, *Pool Cue*, <ins>Rippers</ins>, <ins>Gauss Pistols</ins>, <ins>Assaultron Heads</ins>, <ins>Tranq Guns</ins>, <ins>T60 Pistols</ins>, <ins>*Ghoul Revolver*</ins>
 
 - *L:* *Butcher Knife*
 
-Henrietta is currently the only non-craftable weapon in both version 1.13 and 1.22, and is only obtainable by getting Old Longfellow in lunchboxes. As you can see a lot of the best weapons are crafted with strength, while most everything else is perception and agility (with a touch of endurance and intelligence).
+Henrietta is currently the only non-craftable weapon in version 1.13, and is only obtainable by getting Old Longfellow in lunchboxes. For version 2.0 and up, I don't believe any of the weapons and outfits added by the seasons are craftable. As you can see a lot of the best weapons are crafted with strength, while most everything else is perception and agility (with a touch of endurance and intelligence).
 
 ## 9.2
 
@@ -125,7 +125,7 @@ All in all this means you'll usually get a decent amount of junk from rare and l
 
 **Q:** *I want to fill out the weapons and outfits tabs in the VDSG, what can't I craft?*
 
-**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. There are currently 183 weapons in version 1.13 and 239 in version 1.22. In both versions only one weapon isn't craftable, Henrietta, which comes with Old Longfellow in lunchboxes. There are currently 138 outfits in version 1.13 and 160 in version 1.22. 19 outfits can't be crafted in version 1.13, while 23 can't be crafted in version 1.22. For the non-craftable outfits:
+**A:** First, if you don't know what you're missing, check out **[7.1](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-7:-Weapons-and-Outfits#71)** for a list of weapons and outfits. Seasons in version 2.0 and up all have non-craftable content I believe, and I'm not keeping up with them, so they will be excluded here. There are currently 183 weapons in version 1.13, with 239 obtainable outside the seasons in version 2.0+. In both versions only one weapon isn't craftable, Henrietta, which comes with Old Longfellow in lunchboxes. There are currently 138 outfits in version 1.13, with 160 obtainable outside the seasons in version 2.0+. 19 outfits can't be crafted in version 1.13, while 23 can't be crafted in version 2.0+. For the non-craftable outfits:
 
 - 6 are lunchbox only commons with 4 SPECIAL each.
   - Accountant Outfit (4P)
@@ -155,7 +155,7 @@ All in all this means you'll usually get a decent amount of junk from rare and l
     - Death's Jacket (4P, 4E, 4A, 4L)
 - 1 comes with Old Longfellow in lunchboxes.
   - Tattered Longcoat (2S, 2E, 2C, 2L)
-- 4 are 1.22 exclusive, found in various ways. I have not been able to fully confirm how to find each of these, some may be wrong.
+- 4 are 2.0+ exclusive, found in various ways. I have not been able to fully confirm how to find each of these, some may be wrong.
   - RobCo Factory Uniform (2E, 2L)
     - A unique common outfit found only in the quest Factory Upgrade (Searching in the Dark questline). You only get one, and it can be sold with the "Sell Common Items" button back at the vault.
   - RobCo R&D Suit (2E, 4I)
@@ -165,16 +165,16 @@ All in all this means you'll usually get a decent amount of junk from rare and l
   - Alien Space Suit (alien face variant), (1E, 2I, 2A, 2L)
     - Found on the bodies of aliens during their external incident.
 
-However, the VDSG excludes some weapons and outfits in both spaces and the total until they're found, meaning you can still fill the VDSG and be missing some items. This is no doubt done because some are exceedingly rare to find, like Henrietta and the Tattered Longcoat only coming with Old Longfellow from lunchboxes. The following table lists the totals for weapons and outfits, in versions 1.13 and 1.22, in a brand new vault and with everything collected:
+However, the VDSG excludes some weapons and outfits in both spaces and the total until they're found, meaning you can still fill the VDSG and be missing some items. This seems to include all of the weapons and outfits introduced in seasons, meaning you should be able to fill out the VDSG even if you've missed every season. The excluding is no doubt done because some are exceedingly rare to find, like Henrietta and the Tattered Longcoat only coming with Old Longfellow from lunchboxes. The following table lists the totals for weapons and outfits, in versions 1.13 and 2.0+, in a brand new vault and with everything collected. The 2.0+ totals excludes seasons content:
 
 VDSG Category | New Vault | Full Total
 :---|:---|:---
 1.13 Weapons | 182 | 183
 1.13 Outfits | 131 | 138
-1.22 Weapons | 238 | 239
-1.22 Outfits | 147 | 160
+2.0+ Weapons | 238 | 239+
+2.0+ Outfits | 148 | 160+
 
-No junk, pets, or dwellers are excluded from their categories, the totals you see in a new vault are the real totals. As for what is hidden, the weapon is Henrietta since it's the only non-craftable weapon. For outfits that's more of a guessing game. The Tattered Longcoat is for sure one of them. For the other 6 in 1.13 it's possible it's all the seasonal outfits (the 5 rare and 1 legendary), but that's just a guess. For the additional 6 in 1.22 I have no idea.
+No junk, pets, or dwellers are excluded from their categories, the totals you see in a new vault are the real totals. As for what is hidden, the weapon is Henrietta since it's the only non-craftable weapon. For outfits that's more of a guessing game. The Tattered Longcoat is for sure one of them. For the other 6 in 1.13 it's possible it's all the seasonal outfits (the 5 rare and 1 legendary), but that's just a guess. For the additional 6 in 2.0+ I have no idea.
 
 ## 9.11
 
