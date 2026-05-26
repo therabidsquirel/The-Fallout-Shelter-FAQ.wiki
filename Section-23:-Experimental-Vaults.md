@@ -10,7 +10,7 @@
 
 **A:** Each season comes with it, and it has three tiers. There's a free tier, a season pass tier which costs $9.99 USD, and a premium pass tier which costs $19.99 USD. Price may vary by region, and exact currency conversions may not be accurate.
 
-Regardless of the tier you're on, the pass has 20 ranks (and 5 bonus ranks that are just lunchboxes). You have to level the pass by completing challenges (earning badges) in the experimental vault, or by spending Quantums in any vault. There will be enough challenges to fully rank up the pass to 20 without having to spend Quantums. Rewards earned through ranking up the pass can be redeemed once per vault, with no limit on the number of vaults to redeem them in. More clarification in **[23.3](#233)**. Here's what you get:
+Regardless of the tier you're on, the pass has 20 ranks (and 5 bonus ranks that are just lunchboxes). You have to rank up the pass by completing challenges (earning badges) in the experimental vault, or by spending Quantums in any vault. There will be enough challenges to fully rank up the pass to 20 without having to spend Quantums. Rewards earned through ranking up the pass can be redeemed once per vault, with no limit on the number of vaults to redeem them in. More clarification in **[23.3](#233)**. Here's what you get:
 
 - Free Tier: Of the two rows in the pass, you get the rewards from the bottom row (ranks 1-20). This can be things like lunchboxes, pet carriers, and Mr. Handy, but usually doesn't include any of the new content.
 
