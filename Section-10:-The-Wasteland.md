@@ -16,7 +16,7 @@
 
   - ECL are the stats for legendary junk in a normal vault with P helping a tiny bit. PC are good at 10, EL benefit from being boosted as much as possible. Unfortunately due to changes in the newer updates, Steam, Android, and iOS (version 2.0+) will in general get noticeably less legendary junk than other platforms (version 1.13).
 
-  - Survivability is the only real concern for legendary junk in a survival vault, and as long as an explorer can make the full trip SPECIAL doesn't matter. Survival was mostly untouched by the mobile-only updates, so yields should be the same between versions 1.13 and 2.0+.
+  - Survivability is the only real concern for legendary junk in a survival vault, and as long as an explorer can make the full trip SPECIAL doesn't matter. Survival was mostly untouched by the newer updates, so yields should be the same between versions 1.13 and 2.0+.
 
 ## 10.2
 
