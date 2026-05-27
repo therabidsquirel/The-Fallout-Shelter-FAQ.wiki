@@ -90,13 +90,13 @@ If you can't get that to work, the other fix is reinstalling the game. You'll ha
 
 **Q:** *Why do some of my dwellers in power armor not wear helmets?*
 
-**A:** Some just don't, I'm not sure on the cause of this glitch or what you can do to fix it. At the very least it was introduced in one of the mobile-exclusive updates, so only Android and iOS are affected by this glitch.
+**A:** Some just don't, I'm not sure on the cause of this glitch or what you can do to fix it. At the very least it was introduced in one of the newer updates, so only Steam, Android, and iOS are affected by this glitch.
 
 ## 16.16
 
 **Q:** *I thought the single stage blue quests were finite, why am I seeing repeats?*
 
-**A:** One of the mobile-exclusive (Android and iOS) updates appears to have glitched two of the blue quests, Animal Rescue and Wonders of Technology, causing them to repeat infinitely. Other quests may be affected, I only know for sure that these two are.
+**A:** One of the newer updates (Steam, Android, iOS) appears to have glitched two of the blue quests, Animal Rescue and Wonders of Technology, causing them to repeat infinitely. Other quests may be affected, I only know for sure that these two are.
 
 ## 16.17
 
