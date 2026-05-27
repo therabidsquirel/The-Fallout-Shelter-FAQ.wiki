@@ -106,4 +106,4 @@ If that doesn't work, you'll have to use a save editor. Check **[15.2](#152)** f
 
 **Q:** *Is there anywhere I can find a dump of game data and IDs?*
 
-**A:** robot9706 has once again done a great job and done so **[here](http://robot9706.github.io/FSSE/game_data.html)**. It includes dwellers, weapons, outfits, pets, and quests. You can even sort by any of the columns. It was made in version 1.13 though, so it won't have any of the content from later mobile-exclusive updates.
+**A:** robot9706 has once again done a great job and done so **[here](http://robot9706.github.io/FSSE/game_data.html)**. It includes dwellers, weapons, outfits, pets, and quests. You can even sort by any of the columns. It was made in version 1.13 though, so it won't have any of the content from later Steam/mobile-exclusive updates.
