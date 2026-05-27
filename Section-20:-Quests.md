@@ -186,7 +186,7 @@ However, there is a limited method to control the target of enemies. A dweller w
 
 **Q:** *What random wasteland quests are worth it?*
 
-**A:** Check out my post **[here](https://www.reddit.com/r/foshelter/comments/4y3aia/random_wasteland_quests_detailed/)** for a loot summary for all of them, though this is dated to version 1.13. Android and iOS on version 1.22 have some new random quests and even new possible locations. I don't have a list of these unfortunately.
+**A:** Check out my post **[here](https://www.reddit.com/r/foshelter/comments/4y3aia/random_wasteland_quests_detailed/)** for a loot summary for all of them, though this is dated to version 1.13. Steam, Android, and iOS on version 2.0+ have some new random quests and even new possible locations. I don't have a list of these unfortunately.
 
 ## 20.17
 
@@ -234,7 +234,7 @@ There is however a guaranteed quest clue as one of the rewards at the very end o
 
 **Q:** *What weapons and outfits will I need for quest requirements?*
 
-**A:** User princetonwu made a nice list **[here](https://www.reddit.com/r/foshelter/comments/ujgs0w/list_of_armorsweapons_required_for_quests_so_you/)** of every required weapon and outfit for all the quests, though this is dated to version 1.13. Android and iOS on version 1.22 have a few extra requirements that I don't know specifically. As far as what you need when you just have daily and weekly quests left, I only recall seeing raider armor and radiation suits being required. In most cases variants are fine, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
+**A:** User princetonwu made a nice list **[here](https://www.reddit.com/r/foshelter/comments/ujgs0w/list_of_armorsweapons_required_for_quests_so_you/)** of every required weapon and outfit for all the quests, though this is dated to version 1.13. Steam, Android, and iOS on version 2.0+ have a few extra requirements that I don't know specifically. As far as what you need when you just have daily and weekly quests left, I only recall seeing raider armor and radiation suits being required. In most cases variants are fine, so if for example it specifies .32 pistol then anything from a rusty one to Wild Bill's Sidearm will work. Once in the quest you can freely swap weapons and outfits around with anything you find.
 
 ## 20.22
 
