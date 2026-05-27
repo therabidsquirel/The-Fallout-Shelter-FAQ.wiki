@@ -2,7 +2,7 @@
 
 **Q:** *Where can I find a list of pets?*
 
-**A:** The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter_pets)** has a good list of all the breeds and their legendary versions, plus the possible stat variance for each pet. You can check out **[this post](https://www.reddit.com/r/foshelter/comments/1hlbyv7/all_fallout_shelter_lists_update/)** (TheUndeterredAstral) to see what the completed VDSG looks like for version 1.22 (seasons content in 2.0 and up not included). Version 1.22 has 102 pets, version 1.13 has 99. The pet type Alien Drone and the legendary pets CX404 and Rollerbrain are the three exclusive to 1.22. For version 2.0 and up, the count is at least 102, and may be subject to change with new seasons.
+**A:** The **[Fallout wiki](http://fallout.wikia.com/wiki/Fallout_Shelter_pets)** has a good list of all the breeds and their legendary versions, plus the possible stat variance for each pet. You can check out **[this post](https://www.reddit.com/r/foshelter/comments/1hlbyv7/all_fallout_shelter_lists_update/)** (TheUndeterredAstral) to see what the completed VDSG looks like for version 1.22 (seasons content in 2.0 and up not included). Version 1.22 has 102 pets, version 1.13 has 99. The pet type Alien Drone and the legendary pets CX404 and Rollerbrain are the three exclusive to 1.22. For version 2.0 and up, the count is at least 102, and may be subject to change with new seasons. See **[section 23](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-23:-Experimental-Vaults)** to read more about seasons and experimental vaults.
 
 ## 8.2
 
