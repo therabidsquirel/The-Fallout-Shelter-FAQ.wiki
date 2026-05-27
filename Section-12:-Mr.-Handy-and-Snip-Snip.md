@@ -32,7 +32,7 @@
 
 **Q:** *How do I get Snip Snip? Can I get multiple?*
 
-**A:** Snip Snip was added in the Android and iOS exclusive 1.16 update, so other platforms are out of luck. He can be gotten in the Power Struggle questline 1.16 added based on the Fallout show. More can be gotten from Mr. Handy boxes, at a 92% chance for Mr. Handy and 8% chance for Snip Snip. I don't know if the rare card from lunchboxes can also be a Snip Snip.
+**A:** Snip Snip was added in the Steam, Android, and iOS exclusive 1.16 update, so other platforms are out of luck. He can be gotten in the Power Struggle questline 1.16 added based on the Fallout show. More can be gotten from Mr. Handy boxes, at a 92% chance for Mr. Handy and 8% chance for Snip Snip. I don't know if the rare card from lunchboxes can also be a Snip Snip.
 
 ## 12.7
 
