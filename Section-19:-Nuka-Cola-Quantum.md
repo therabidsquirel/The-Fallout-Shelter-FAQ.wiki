@@ -12,6 +12,8 @@
 
 - 3 Quantums per missing fragment to complete a theme recipe. This means it will take minimum 3 Quantums (8/9 recipe fragments found) and maximum 27 Quantums (0/9 recipe fragments found) to complete a recipe.
 
+- Quantums can be used to rank up seasonal passes, see **[23.2](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-23:-Experimental-Vaults#232)** for more info.
+
 ## 19.2
 
 **Q:** *How do I get Quantums?*
