@@ -2,7 +2,7 @@
 
 **Q:** *What version are ads on?*
 
-**A:** Watching ads for rewards was introduced in version 1.14, and as such is exclusive to Android and iOS.
+**A:** Watching ads for rewards was introduced in version 1.14, and as such is exclusive to Android and iOS. Steam is on the same version as Android/iOS, but it doesn't have any of the ad features. I believe this is the only difference currently between Steam and mobile.
 
 ## 22.2
 
