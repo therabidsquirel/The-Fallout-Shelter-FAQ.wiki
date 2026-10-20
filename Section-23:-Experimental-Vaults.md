@@ -42,7 +42,7 @@ At season end you can collect any unredeemed pass rewards in your regular vaults
 
 **Q:** *With all of these items exclusive to the battle passes, am I still able to complete the VDSG in my main vaults if I missed something from a season?*
 
-**A:** For most things yes, dwellers it seems you'll be out of luck on.
+**A:** For most things yes, though dwellers it seems you'll be out of luck on.
 
 When starting a new game, the VDSG hides some weapons and outfits from the total and in the actual spaces, likely because some items are difficult to get. Prior to the 2.0 update, the weapon, outfit, and dweller totals in a new game were 238/147/39 respectively. The actual totals were 239/160/39. Checking in version 2.4, it seems the totals in a fresh game are 238/148/58. Given multiple weapons and outfits have been added, it looks like it's not including any of the season-exclusive weapons/outfits until you find them (I'm not sure what the one extra included outfit is). Dwellers on the other hand are all included, so it looks like if you missed any you'll never be able to complete the dweller collection. There's rumors of being able to find the exclusive dwellers in lunchboxes after the season ends, but I haven't seen proof of that yet.
 
