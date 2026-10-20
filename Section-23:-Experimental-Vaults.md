@@ -40,7 +40,7 @@ At season end you can collect any unredeemed pass rewards in your regular vaults
 
 ## 23.6
 
-**Q:** *With all of these items exclusive to the battle passes, am I unable to complete the VDSG in my main vaults if I missed something from a season?*
+**Q:** *With all of these items exclusive to the battle passes, am I still able to complete the VDSG in my main vaults if I missed something from a season?*
 
 **A:** For most things yes, dwellers it seems you'll be out of luck on.
 
