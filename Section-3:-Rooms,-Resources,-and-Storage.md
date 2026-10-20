@@ -147,3 +147,9 @@ Merged rooms therefore have the benefit of greatly increasing the chance of succ
 As for charisma, the only thing it does is reduce the timer in the room. Upgrading a room doesn't change the timer, it just increases the chance of success. Through testing, charisma can at most reduce the timer by 60%. This is achieved with 20 charisma in a single room, 40 in a double, and 60 in a triple. More charisma will have no effect. Just like with every other room, how the charisma is allocated doesn't matter. In a single room for example you could hit the limit with either two 10C dwellers, or a 17C and 3C dweller.
 
 Having the room broadcast set to Vault means it can't generate signals, so the room only becomes good for happiness. See **[4.5](https://github.com/therabidsquirel/The-Fallout-Shelter-FAQ/wiki/Section-4:-Dweller-Happiness-and-Health#45)** for how happiness works with radio rooms. The timer is paused when you set it to Vault mode, and resumes when you set it to Wasteland mode.
+
+## 3.18
+
+**Q:** *Are there any resources to help with planning out all the rooms in my vault?*
+
+**A:** unknown-pdf has an excellent vault planner **[here](https://www.reddit.com/r/falloutshelter/comments/1x56ocn/vault_vault_planner_for_desktop_and_laptop/)**.
