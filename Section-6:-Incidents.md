@@ -26,7 +26,7 @@ Radscorpions are the exception to this though. They appear randomly like the oth
 
 **Q:** *I've heard people mentioning you can mole rat proof your vault, how do you do that?*
 
-**A:** First of all, this only seems to prevent mole rats from failed rushes, not from random spawns. I'm not sure when this change happened, so I'm not sure if platforms on older versions (anything other than Steam, Android, and iOS) will let you prevent random spawns too.
+**A:** First of all, this only prevents mole rats from failed rushes, not from random spawns. I'm not sure when this change happened, so I'm not sure if platforms on older versions (anything other than Steam, Android, and iOS) will let you prevent random spawns too.
 
 Mole rats can appear in any room that is touching any amount of dirt, **except** if it's the dirt that is above the buildable area of the vault. The room itself has to be directly touching dirt, so having elevators in the way blocks it (as incidents can't appear in elevators). Here's an **[example screenshot](http://i.stack.imgur.com/jEdwR.jpg)** (codyman144) of what that might look like.
 
